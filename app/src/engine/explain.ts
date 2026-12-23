@@ -25,13 +25,15 @@ export const genOf = (t: string) => t[4] as 'm' | 'f' | 'n'
 export const isClitic = (w: string, t?: string | 0) => !!t && (/^(sam|si|je|smo|ste|su|ću|ćeš|će|ćemo|ćete|bih|bi|bismo|biste|se|li|me|te|ga|mi|ti|mu|joj|nam|vam|im|ih|nas|vas|ju)$/i.test(w)) && !(/^(mi|vi|nas|vas|ti)$/i.test(w) && /^p:N/.test(t as string))
 
 /** "genitive plural, feminine noun" or "past form, he" */
+/** Kažem lends reći its present, and serves both aspects. */
+const says = (id: string, t: string) => id === 'reći' && t.startsWith('v:p')
 export function reading(t: string, l?: Lemma): string {
   if (isNominal(t)) {
     const c = CASE[t[2] as Case], g = G[t[4]], d = t[5]
     const kind = { n: 'noun', a: 'adjective', p: 'pronoun', t: 'participle' }[t[0] as 'n']
     return `${c.en} ${N[t[3]] ?? ''}${g ? `, ${g}` : ''} ${kind}${d === '2' ? ', comparative' : d === '3' ? ', superlative' : ''}`
   }
-  const k = t.slice(2), a = l?.asp === 'i' ? 'imperfective' : l?.asp === 'p' ? 'perfective' : l?.asp === 'b' ? 'both aspects' : ''
+  const k = t.slice(2), a = l && says(l.id, t) ? 'both aspects' : l?.asp === 'i' ? 'imperfective' : l?.asp === 'p' ? 'perfective' : l?.asp === 'b' ? 'both aspects' : ''
   const as = a ? `, ${a}` : ''
   if (t.startsWith('v:')) {
     const who = P[k.slice(1)] ?? ''
@@ -114,7 +116,7 @@ export function why(s: Sr, i: number, lx: Lexicon): { why: string; not?: string 
   if (t.startsWith('v:') && l) {
     const f = t.slice(2), pair = l.pair ? word(l.pair) : ''
     if (isClitic(k[0], t)) return { why: 'A helper with no stress of its own. It stands second in its clause.' }
-    const asp = !pair ? '' : l.asp === 'i' ? ` It is the line: a process or habit. The finished partner is "${pair}".` : l.asp === 'p' ? ` It is the dot: one finished whole. The process partner is "${pair}".` : ''
+    const asp = says(l.id, t) ? ' Kažem is both the line and the dot: I say, I am saying.' : !pair ? '' : l.asp === 'i' ? ` It is the line: a process or habit. The finished partner is "${pair}".` : l.asp === 'p' ? ` It is the dot: one finished whole. The process partner is "${pair}".` : ''
     if (f[0] === 'l') return { why: `The past form agrees with whoever did it: ${G[f[1]]} ${N[f[2]]}.${asp}` }
     if (f[0] === 'i') return { why: l.asp === 'p' ? 'A command for one finished act, so the perfective.' : 'A general or repeated instruction, or a "don\'t", so the imperfective.' }
     if (f[0] === 'p' || f[0] === 'N') return { why: `The ending says who: ${P[f.slice(1)]}.${asp}` }

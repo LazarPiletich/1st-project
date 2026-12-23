@@ -27,6 +27,9 @@ export const any = <T,>(a: readonly T[]): T => a[Math.floor(R() * a.length)]
 export const shuffle = <T,>(a: readonly T[]): T[] => { const b = [...a]; for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(R() * (i + 1));[b[i], b[j]] = [b[j], b[i]] } return b }
 
 let lx: Lexicon
+let sound = true
+/** Without a usable voice there is nothing to listen to, so those drills are left out. */
+export function setSound(on: boolean) { sound = on }
 export function setLexicon(l: Lexicon) { lx = l }
 
 // ───── word pools: "lemma=English", "~" marks an uncountable
@@ -194,7 +197,7 @@ function genPl(key: string, sr: string, en: string, test: (id: string, g: string
 }
 
 // ───── from a sentence to an activity
-const cased = (s: string, like: string) => (like[0] !== like[0].toLowerCase() ? cap(s) : s)
+const cased = (s: string, like: string) => (s && like[0] !== like[0].toLowerCase() ? cap(s) : s)
 const dOf = (kind: Kind, n: number): 1 | 2 | 3 | 4 => (kind === 'swap' || kind === 'aspect' || kind === 'hunt' ? (n > 9 ? 2 : 1) : kind === 'type' ? (n > 7 ? 4 : n > 4 ? 3 : 2) : n > 8 ? 3 : 2)
 export const wordsIn = (s: Sr) => s.k.filter((k) => /[\p{L}\d]/u.test(k[0]))
 
@@ -216,7 +219,8 @@ function options(k: Tk): string[] {
 const otherAspect = (k: Tk): string => {
   const l = lx.get(String(k[1])), p = l?.pair ? lx.get(l.pair) : undefined
   if (!p) return ''
-  return cased(lx.form(p.id, String(k[2])), k[0])
+  const f = lx.form(p.id, String(k[2])) // some partners have no such form: aorist, adverbs
+  return f ? cased(f, k[0]) : ''
 }
 const neighbourSame = (s: Sr, i: number) => s.k.some((k, j) => j !== i && k[0].toLowerCase() === s.k[i][0].toLowerCase())
 
@@ -228,9 +232,10 @@ export function make(kind: Kind, src: Src, i: number, point: string, cas?: Case)
     case 'swap': { if (!k?.[2]) return; const o = options(k); if (o.length < 3) return; return { ...base, kind, at: i, ask: 'Which form fits?', opts: shuffle(o), ans: k[0], work: work(sr, i, lx) } }
     case 'fill': { const l = lx.get(String(k?.[1])); if (!l || !k[2] || word(l.id).toLowerCase() === k[0].toLowerCase() && isNominal(k[2])) return; const show = /^(ja|ti|on|ona|mi|vi|oni|biti|hteti)$/.test(word(l.id)) && isClitic(k[0], k[2]) ? '' : word(l.id); if (!show) return; return { ...base, kind, at: i, ask: 'Write the right form', big: show, ans: k[0], alt: lx.forms(l.id).filter((x) => x[1] === k[2]).map((x) => x[0]), work: work(sr, i, lx) } }
     case 'type': return n > 14 ? undefined : { ...base, kind, ask: 'Say it in Serbian', ans: sr.s, alt, work: workAll(sr, lx) }
-    case 'listen': return n > 12 ? undefined : { ...base, kind, ask: 'Listen and write', ans: sr.s, work: workAll(sr, lx, 3) }
+    case 'listen': return !sound || n > 12 ? undefined : { ...base, kind, ask: 'Listen and write', ans: sr.s, work: workAll(sr, lx, 3) }
     case 'build': { if (n < 3 || n > 11 || /[„“"]/.test(sr.s)) return; return { ...base, kind, ask: 'Put the sentence together', ans: sr.s, alt, opts: shuffle(wordsIn(sr).map((x) => (x[0][0] !== x[0][0].toLowerCase() && !/^\p{Lu}/u.test(String(x[1] || 'x')) ? x[0][0].toLowerCase() + x[0].slice(1) : x[0]))), work: workAll(sr, lx, 3) } }
-    case 'aspect': { if (!k) return; const o = otherAspect(k); if (!o || o.toLowerCase() === k[0].toLowerCase()) return; const y = why(sr, i, lx); return { ...base, kind, at: i, ask: 'The line or the dot?', opts: shuffle([k[0], o]), ans: k[0], work: [y?.why ?? '', aspectClue(sr, i), `Not "${o}": that is the other half of the pair.`].filter(Boolean) } }
+    case 'aspect': { if (!k || /^kaž/i.test(k[0])) return; // kažem serves both halves
+      const o = otherAspect(k); if (!o || o.toLowerCase() === k[0].toLowerCase()) return; const y = why(sr, i, lx); return { ...base, kind, at: i, ask: 'The line or the dot?', opts: shuffle([k[0], o]), ans: k[0], work: [y?.why ?? '', aspectClue(sr, i), `Not "${o}": that is the other half of the pair.`].filter(Boolean) } }
     case 'hunt': { const c = base.cas; if (!c) return; const hit = sr.k.map((x, j) => (isNominal(x[2]) && (x[2] as string)[2] === c ? j : -1)).filter((j) => j >= 0); if (!hit.length || n < 3) return; return { ...base, kind, ask: `Tap every word in the ${CASE[c].en}`, ans: hit.join(','), work: hit.slice(0, 4).map((j) => `${sr.k[j][0]}: ${why(sr, j, lx)?.why ?? ''}`) } }
   }
 }
@@ -271,7 +276,7 @@ type Pick2<T, K extends keyof T> = { [P in K]: T[P] }
 export function gen(point: string, want?: Kind[], L?: Lesson): Drill | undefined {
   if (point === 'pairs' || point.startsWith('pairs:')) return L ? fromPairs(L) : undefined
   const sp = SPECS[point]; if (!sp) return
-  const kinds = (want ? (sp.kinds ?? DEF).filter((k) => want.includes(k)) : sp.kinds) ?? DEF
+  const kinds = ((want ? (sp.kinds ?? DEF).filter((k) => want.includes(k)) : sp.kinds) ?? DEF).filter((k) => sound || k !== 'listen')
   for (let tries = 0; tries < 30; tries++) {
     let d: Drill | undefined
     if (sp.own && (!sp.pick || R() < 0.45)) d = sp.own()

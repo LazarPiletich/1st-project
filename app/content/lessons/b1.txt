@@ -270,7 +270,7 @@ t|2|She said that she would come.|Rekla je da će doći. / Ona je rekla da će d
 t|2|They asked me where I live. (you, a man)|Pitali su me gde živim. / Oni su me pitali gde živim.
 t|2|She asked me whether I speak Serbian.|Pitala me je da li govorim srpski. / Pitala me je govorim li srpski. / Pitala me je da li pričam srpski.
 t|3|The doctor told me to drink more water.|Lekar mi je rekao da pijem više vode. / Doktor mi je rekao da pijem više vode. / Lekar mi je rekao da pijem više vodu. / Rekao mi je lekar da pijem više vode.
-t|3|He asked me to wait for him.|Zamolio me je da ga sačekam. / Zamolio me je da ga čekam. / Zamolio me je da ga pričekam.|A request, not a question, so *zamoliti*.
+t|3|He asked me to wait for him.|Zamolio me je da ga sačekam. / Zamolio me je da ga čekam.|A request, not a question, so *zamoliti*.
 t|2|I explained to them that it wasn't my fault. (you, a man)|Objasnio sam im da nije moja krivica. / Objasnio sam im da to nije moja krivica. / Objasnio sam im da nisam ja kriv. / Objasnio sam im da nisam kriv.
 write|Retell a phone call you had this week, sentence by sentence.
 speak|Pass on a message: what the boss said, asked and ordered.|Rekao je da kasni, pitao je ko je došao i zamolio nas da počnemo bez njega.|He said he's late, asked who had come and asked us to start without him.

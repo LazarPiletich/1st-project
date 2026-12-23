@@ -46,6 +46,7 @@ export default function rest({ ann, lessons, open, out, problems, read, rich, ro
     texts: texts.map((t: any) => ({ id: t.id, level: t.level, lesson: t.lesson, kind: t.kind, sr: t.sr.s, en: t.en, words: len(t) })),
   })
   for (const lv of ['A0', 'A1', 'A2', 'B1', 'B2', 'C1']) write(`level-${lv}.json`, { lessons: lessons.filter((l: any) => l.level === lv), texts: texts.filter((t: any) => t.level === lv) })
+  write('gens.json', lessons.map((L: any) => L.gen.map((g: string) => (g === 'pairs' ? `pairs:${L.id}` : g))))
   write('dialogues.json', dialogues); write('phrasebook.json', phrases); write('grammar.json', grammar)
 
   // curriculum/syllabus.json, for people who want to read the plan as data

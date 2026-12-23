@@ -326,7 +326,7 @@ export function analyse(text: string, lx: Lexicon): Sent {
     const isTime = T[head].cand.some((c) => TIME.has(c.l))
     let choice: { o: Opt; s: number; r: string }[] = []
     const cand = (o: Opt, s: number, r: string) => choice.push({ o, s, r })
-    const coord = last && i > 0 && last.j < i && (() => {
+    const coord: number | boolean | null | undefined = last && i > 0 && last.j < i && (() => {
       const mid = T.slice(last!.j + 1, i)
       return mid.length <= 2 && mid.length > 0 && mid.every((x) => x.w === ',' || /^(i|ili|ni|niti|a|pa|te|kao|nego|već|li)$/i.test(x.w))
     })()

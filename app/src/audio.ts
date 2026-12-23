@@ -4,15 +4,17 @@
  * (sentence → file); nothing else in the app has to change.
  */
 import { toCyr } from './engine/translit'
+import { setSound } from './engine/drills'
 import { settings } from './store'
 
 const CLIPS: Record<string, string> = {}
 let voices: SpeechSynthesisVoice[] = []
 const syn = typeof speechSynthesis === 'undefined' ? undefined : speechSynthesis
-const load = () => { voices = syn?.getVoices() ?? [] }
-load(); syn?.addEventListener?.('voiceschanged', load)
+const load = () => { voices = syn?.getVoices() ?? []; setSound(voices.some((v) => /^(sr|hr|bs)/i.test(v.lang))) }
+syn?.addEventListener?.('voiceschanged', load)
 
 const RANK = [/^sr/i, /^hr/i, /^bs/i]
+load()
 export const usable = () => { load(); return voices.filter((v) => RANK.some((r) => r.test(v.lang))).sort((a, b) => RANK.findIndex((r) => r.test(a.lang)) - RANK.findIndex((r) => r.test(b.lang)) || Number(/enhanced|premium|natural/i.test(b.name)) - Number(/enhanced|premium|natural/i.test(a.name))) }
 export const voice = () => { const u = usable(); return u.find((v) => v.voiceURI === settings().voice) ?? u[0] }
 export const voiceNote = () => { const v = voice(); return !v ? 'No Serbian or Croatian voice on this device' : /^sr/i.test(v.lang) ? `Serbian voice: ${v.name}` : `Croatian voice reading Serbian: ${v.name}` }

@@ -7,9 +7,9 @@ import type { Level, Sr } from './types'
 
 export interface Settings {
   lang: 'sr' | 'both' | 'en'; script: 'lat' | 'cyr' | 'both'; cases: boolean; only: Case | ''; theme: 'auto' | 'light' | 'dark'
-  newPerDay: number; voice: string; rate: number; variants: boolean; lastBackup: number; tour: boolean; size: number; start: number
+  newPerDay: number; voice: string; rate: number; variants: boolean; lastBackup: number; autoplay: boolean; size: number; start: number
 }
-const DEF: Settings = { lang: 'both', script: 'lat', cases: true, only: '', theme: 'auto', newPerDay: 10, voice: '', rate: 0.95, variants: true, lastBackup: 0, tour: false, size: 1, start: 0 }
+const DEF: Settings = { lang: 'both', script: 'lat', cases: true, only: '', theme: 'auto', newPerDay: 10, voice: '', rate: 0.95, variants: true, lastBackup: 0, autoplay: false, size: 1, start: 0 }
 const read = (): Settings => { try { return { ...DEF, ...JSON.parse(localStorage.getItem('ms') ?? '{}') } } catch { return DEF } }
 let S = read()
 const subs = new Set<() => void>()
@@ -135,7 +135,7 @@ export async function backup(withAudio = true): Promise<File> {
 export async function restore(f: File): Promise<string> {
   const o = JSON.parse(await f.text())
   if (o.app !== 'moj-srpski') throw new Error('This file is not a Moj srpski backup.')
-  const recs = await Promise.all((o.recordings ?? []).map(async (r: Recording & { blob: unknown }) => ({ ...r, blob: await (await fetch(r.blob as string)).blob() })))
+  const recs = await Promise.all((o.recordings ?? []).map(async (r: Omit<Recording, 'blob'> & { blob: string }) => ({ ...r, blob: await (await fetch(r.blob)).blob() })))
   await db.transaction('rw', db.tables, async () => {
     for (const t of ['answers', 'points', 'cards', 'lessons', 'tests', 'writings', 'time', 'kv'] as const) { await db.table(t).clear(); await db.table(t).bulkPut(o[t] ?? []) }
     await db.recordings.clear(); await db.recordings.bulkPut(recs)
@@ -143,3 +143,6 @@ export async function restore(f: File): Promise<string> {
   set({ ...o.settings })
   return `${o.answers?.length ?? 0} answers, ${o.cards?.length ?? 0} words, ${recs.length} recordings`
 }
+/** Placement test answers weigh more, so the map is readable after twenty minutes. */
+export const seed = async (id: string, v: number) => { for (let i = 0; i < 3; i++) await bump(id, v) }
+export const dueNow = async (id: string) => { const p = await db.points.get(id); if (p) await db.points.put({ ...p, due: 0 }) }

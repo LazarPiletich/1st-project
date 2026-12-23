@@ -93,7 +93,10 @@ export function check(input: string, sr: Sr, alt: string[] | undefined, lx: Lexi
   const same = acc.find((a) => key(a.split(' ')) === key(T) && !(/^(ja|mi|vi|oni) /.test(a) && T[0] !== a.split(' ')[0] && isCl(T[0])))
   if (same) {
     const c = cliticsOk(T)
-    const simple = !/[,;:]/.test(sr.s) && !/\b(da|koji|koja|koje|kad|ako|jer|što|a|ali|i|ne|nego|od|u|na|iz|s|sa|za|o|po|kod|do|bez|zbog|pre|posle)\b/.test(same)
+    // A preposition may move as long as it keeps its own word; clauses and lists may not be reshuffled.
+    const PREP = /^(od|u|na|iz|s|sa|za|o|po|kod|do|bez|zbog|pre|posle)$/, W = same.split(' ')
+    const prepsKept = W.every((w, i) => !PREP.test(w) || T.some((t, j) => t === w && T[j + 1] === W[i + 1])) && !PREP.test(T.at(-1)!)
+    const simple = !/[,;:]/.test(sr.s) && prepsKept && !/\b(da|koji|koja|koje|kad|ako|jer|što|a|ali|i|ne|nego)\b/.test(same)
     if (!c.ok) return { ok: false, err: 'clitic', best: same, msg: c.why === 'first' ? `"${T[0]}" cannot open a sentence. It leans on the first word.` : c.why === 'order' ? 'The right words, but the little words are out of order. Helper, dative, accusative, se, je.' : 'The right words, but the little words come too late. They stand second.' }
     if (simple && !opt.strictOrder) return { ok: true, msg: `Also correct. The most neutral order: ${sr.s}` }
     return { ok: false, err: 'order', best: same, msg: 'All the right words. The order is what differs.' }
@@ -112,6 +115,7 @@ export function check(input: string, sr: Sr, alt: string[] | undefined, lx: Lexi
   // starog/staroga, svom/svojem: the same form in two lengths
   const twin = (a: string, b: string) => { const k = sr.k[tokFor(b)]; if (!k?.[1] || !k[2] || /^a:[NA]sm/.test(k[2] as string)) return false; return lx.forms(k[1] as string).some((x) => x[1] === k[2] && fold(x[0]) === fold(a)) }
   if (diffs.every(([a, b]) => a && b && twin(a, b))) return { ok: true }
+  if (diffs.length > 2 && diffs.length > best.split(' ').length * 0.6) return { ...base, err: 'word', msg: 'Far off this time. Compare the two, word by word.' }
   for (const [a, b] of subs) {
     const i = tokFor(b!)
     const k = i >= 0 ? sr.k[i] : undefined
