@@ -73,7 +73,7 @@ export function cyrEnding(word: string, latinEnding: number): number {
 /** Strip diacritics so "zelim", "želim" and "zxelim" can meet in the middle. */
 export function fold(s: string): string {
   return toLat(s).toLowerCase().normalize('NFC')
-    .replace(/[čć]/g, 'c').replace(/š/g, 's').replace(/ž/g, 'z').replace(/đ/g, 'dj')
+    .replace(/[čć]/g, 'c').replace(/š/g, 's').replace(/ž/g, 'z').replace(/đ|dj/g, 'd')
 }
 
 /** US-keyboard shortcuts: cx→č, cy→ć, dj→đ, sx→š, zx→ž, dx→dž. */

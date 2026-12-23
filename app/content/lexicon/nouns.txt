@@ -1011,3 +1011,178 @@ plafon|m|ceiling|hr=strop
 grudi|f|chest|pl gp=grudi dp=grudima ap=grudi
 penicilin|m|penicillin|
 Stana|f|Stana (name)|sg
+# more words (B2, C1)
+oglas|m|advertisement|
+penjanje|n|climbing|sg
+brdo|n|hill|
+smeštaj|m|accommodation|
+grejanje|n|heating|sg
+ćutanje|n|silence, keeping quiet|sg
+mučenje|n|torment|sg
+popravljanje|n|repairing|sg
+razumevanje|n|understanding|sg
+objašnjenje|n|explanation|
+žaljenje|n|complaining, regret|sg
+hladnoća|f|cold|
+smejanje|n|laughing|sg
+car|m|emperor|an ov
+bajka|f|fairy tale|
+popis|m|inventory, census|
+lenjost|f|laziness|
+muva|f|fly|hr=muha
+slon|m|elephant|an ov
+sekira|f|axe|
+slučaj|m|case; chance|
+džak|m|sack|
+utisak|m|impression|st=utisk ov=-
+diploma|f|degree, diploma|
+gajba|f|crate; (slang) flat|
+ekipa|f|team; the gang|
+klopa|f|(slang) food|
+keva|f|(slang) mum|
+ćale|m|(slang) dad|an
+ludilo|n|madness; (slang) awesome|
+lova|f|(slang) money|sg
+kinta|f|(slang) money|
+gospoda|f|gentlemen|sg
+dama|f|lady|
+zahvalnost|f|gratitude|
+podrška|f|support|
+poverenje|n|trust|sg hr=povjerenje
+čekić|m|hammer|
+ekser|m|nail|hr=čavao
+kaiš|m|belt|
+pojas|m|belt; waist|
+meštanin|m|local, villager|an pst=meštan
+osnivač|m|founder|an
+navod|m|claim, allegation|
+auto-put|m|highway|
+sudar|m|collision|
+urednik|m|editor|an
+raspolaganje|n|disposal|sg
+mirovanje|n|rest|sg
+slanina|f|bacon|
+kontrola|f|check-up; control|
+zakupac|m|tenant|an st=zakupc
+zakupodavac|m|landlord|an st=zakupodavc
+zakup|m|lease, rent|
+overa|f|certification|
+novčić|m|coin|
+ostatak|m|remainder, rest|st=ostatk ov=-
+hrast|m|oak|ov
+datum|m|date|
+strpljenje|n|patience|sg
+zora|f|dawn|
+razmišljanje|n|thinking, reflection|
+projektor|m|projector|
+platno|n|canvas; screen|
+čaršav|m|bed sheet|
+ekonomista|m|economist|an
+parking|m|car park|
+informacija|f|information|
+tvrdnja|f|claim|
+tema|f|topic|
+salaš|m|farm (Vojvodina)|
+astal|m|table (Vojvodina)|
+fruštuk|m|breakfast (Vojvodina)|
+festival|m|festival|
+grom|m|thunder|ov
+dijalekt|m|dialect|hr=dijalekt
+Podgorica|f|Podgorica|sg
+Slavonija|f|Slavonia|sg
+patlidžan|m|aubergine; (regional) tomato|
+šupa|f|shed|
+naziv|m|name, title|
+alat|m|tool|
+ašov|m|spade|
+Mađar|m|Hungarian|an
+Turčin|m|Turk|an np=Turci gp=Turaka dp=Turcima ap=Turke
+odvijač|m|screwdriver|
+rupa|f|hole|
+pretpostavka|f|assumption|
+izgovor|m|pronunciation; excuse|
+pamćenje|n|memory|sg
+vežbanje|n|practising|sg
+uzrok|m|cause|
+posledica|f|consequence|hr=posljedica
+tačka|f|point; full stop|hr=točka
+poenta|f|point, punchline|
+nominativ|m|nominative|
+lokativ|m|locative|
+kreda|f|chalk|
+farba|f|paint|
+brzina|f|speed|
+uvod|m|introduction|
+budala|f|fool|
+ravnica|f|plain|
+kapija|f|gate|
+ples|m|dance|ov
+paor|m|peasant (Vojvodina)|an
+uloga|f|role|
+vila|f|villa; fairy|
+štrajk|m|strike|ov
+kupovina|f|shopping|hr=kupovina
+publika|f|audience|sg
+gledište|n|point of view|
+uvreda|f|insult|
+dom|m|home|ov
+pepeo|m|ash|st=pepel sg
+veština|f|skill|hr=vještina
+vrag|m|devil|an ov
+seoba|f|migration|
+tajna|f|secret|
+autor|m|author|an
+snimak|m|recording; scan|st=snimk ov=-
+pregovor|m|negotiation (usually plural)|
+sranje|n|(vulgar) crap|
+bes|m|rage|sg hr=bijes
+ton|m|tone|ov
+kralj|m|king|an
+obrazovanje|n|education|sg
+pečurka|f|mushroom|
+preporuka|f|recommendation|
+činjenica|f|fact|
+poplava|f|flood|
+kecelja|f|apron|
+citat|m|quotation|
+Hristos|m|Christ|an st=Hrist sg
+peć|f|stove|ins=peći/pećju
+osmeh|m|smile|hr=osmijeh
+gazdarica|f|landlady|
+lubenica|f|watermelon|
+šah|m|chess|ov sg
+brašno|n|flour|sg
+tiganj|m|frying pan|
+džem|m|jam|ov
+taksista|m|taxi driver|an
+brak|m|marriage|ov
+truba|f|trumpet|
+strofa|f|verse|
+krug|m|circle, round|ov
+mana|f|fault, weakness|
+iskrenost|f|honesty|
+šešir|m|hat|
+klavir|m|piano|
+savet|m|advice|hr=savjet
+stepenik|m|step|
+definicija|f|definition|
+šteta|f|damage; pity|
+led|m|ice|ov
+keš|m|cash|sg
+bankomat|m|cash machine|
+šestica|f|number six|
+sirup|m|syrup|
+supruga|f|wife (formal)|
+obraz|m|cheek; honour|
+ljutnja|f|anger|
+pranje|n|washing|sg
+slabost|f|weakness|
+sitnica|f|small thing, detail|
+anđeo|m|angel|an st=anđel
+oporavak|m|recovery|st=oporavk ov=-
+saučešće|n|condolences|sg
+toalet|m|toilet|
+peron|m|platform|
+Jović|m|Jović (surname)|an sg
+London|m|London|
+Sombor|m|Sombor|

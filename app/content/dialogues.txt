@@ -1,0 +1,309 @@
+@ kafana|A1|U restoranu|Ordering food|You are hungry, in a small restaurant in Belgrade.|Order, change your mind once, and pay.
+n 1
+>Konobar|Dobar dan. Izvolite?|Good day. What can I get you?
+* Dobar dan. Ćevape i salatu, molim.|Good day. Ćevapi and a salad, please.|n|2
+* Dobar dan. Ja bih ribu, ako imate.|Good day. I'd like fish, if you have it.|f|3
+* Daj mi nešto da jedem, brate.|Give me something to eat, bro.|s|4
+n 2
+>Konobar|Imamo i domaću supu. Hoćete li supu?|We also have home-made soup. Would you like soup?
+* Hoću, hvala. I hleb, molim.|Yes, thank you. And bread, please.|n|5
+* Ne, hvala. Samo ćevape.|No, thanks. Just the ćevapi.|n|5
+* Zavisi. Od čega je supa?|It depends. What is the soup made of?|n|6
+n 3
+>Konobar|Danas nema ribe. Imamo dobro meso.|There's no fish today. We have good meat.
+* Onda meso i salatu, molim vas.|Then the meat and a salad, please.|f|5
+* Šteta. A šta vi preporučujete?|A pity. What do you recommend?|f|6
+n 4
+>Konobar|Polako, prijatelju. Imamo ćevape i pasulj.|Easy, friend. We have ćevapi and beans.
+* Ćevape, molim, i jedno pivo.|Ćevapi, please, and a beer.|n|5
+* Izvinite, gladan sam. Pasulj, molim.|Sorry, I'm hungry. The beans, please.|n|5
+n 5
+>Konobar|A za piće?|And to drink?
+* Vodu bez leda, molim.|Water without ice, please.|n|7
+* Jedno domaće pivo.|One local beer.|n|7
+* Ništa, hvala. Samo račun na kraju.|Nothing, thanks. Just the bill at the end.|n|7
+n 6
+>Konobar|Domaća, od piletine. Baka je kuva.|Home-made, from chicken. My grandmother makes it.
+* Onda moram da je probam!|Then I have to try it!|n|5
+* Može. I malo hleba, molim.|All right. And some bread, please.|n|5
+n 7
+>Konobar|Prijatno! ... Je li bilo dobro?|Enjoy your meal! ... Was it good?
+* Odlično je bilo, hvala. Račun, molim.|It was excellent, thank you. The bill, please.|n|8
+* Sve je bilo savršeno. Mogu li da platim karticom?|Everything was perfect. Can I pay by card?|f|9
+n 8
+>Konobar|Hiljadu dvesta dinara.|One thousand two hundred dinars.
+* Izvolite. Hvala i prijatno.|Here you are. Thank you and goodbye.|n|end
+* Izvolite, kusur je za vas.|Here you are, keep the change.|n|end
+n 9
+>Konobar|Kartica ne radi danas. Samo keš.|Cards aren't working today. Cash only.
+* Nema problema, imam keš.|No problem, I have cash.|n|8
+* Gde je najbliži bankomat?|Where is the nearest cash machine?|n|8
+@ put|A1|Kako da stignem?|Asking for directions|You're lost near the Republic Square and your phone is dead.|Find the way to the station.
+n 1
+>|Prolazi jedna gospođa. Pitajte je.|A lady is walking by. Ask her.
+* Izvinite, gde je autobuska stanica?|Excuse me, where is the bus station?|n|2
+* Oprostite, možete li da mi pomognete?|Pardon me, could you help me?|f|3
+* E, gde je stanica?|Hey, where's the station?|s|4
+n 2
+>Gospođa|Idite pravo, pa levo kod banke.|Go straight, then left at the bank.
+* Je li daleko?|Is it far?|n|5
+* Pravo, pa levo. Hvala vam!|Straight, then left. Thank you!|n|6
+* Izvinite, malo sporije, molim vas.|Sorry, a bit slower, please.|n|7
+n 3
+>Gospođa|Naravno, sine. Šta tražite?|Of course, son. What are you looking for?
+* Tražim autobusku stanicu.|I'm looking for the bus station.|n|2
+* Izgubio sam se. Idem na stanicu.|I'm lost. I'm going to the station.|n|2
+n 4
+>Gospođa|Dobar dan i tebi, mladiću.|And good day to you, young man.
+* Izvinite, gospođo. Dobar dan. Gde je stanica?|I'm sorry, ma'am. Good day. Where is the station?|n|2
+n 5
+>Gospođa|Nije, deset minuta peške.|No, ten minutes on foot.
+* Odlično. Hvala vam mnogo.|Excellent. Thank you very much.|n|6
+* A ide li neki autobus?|And is there a bus?|n|8
+n 6
+>Gospođa|Nema na čemu. Odakle ste?|You're welcome. Where are you from?
+* Iz Amerike, ali moja baka je odavde.|From America, but my grandmother is from here.|n|9
+* Ja sam odavde, samo dugo nisam bio.|I'm from here, I just haven't been back for a long time.|n|9
+n 7
+>Gospođa|Idite pravo. Onda levo. Kod banke.|Go straight. Then left. At the bank.
+* Pravo, pa levo kod banke. Hvala!|Straight, then left at the bank. Thank you!|n|6
+n 8
+>Gospođa|Ide dvadeset šestica, ali pešice je brže.|Number 26 goes, but walking is faster.
+* Onda idem peške. Hvala!|Then I'll walk. Thank you!|n|6
+n 9
+>Gospođa|E, onda dobro došli kući!|Well then, welcome home!
+* Hvala! Prijatan dan!|Thank you! Have a nice day!|n|end
+@ baka|A1|Baka zove|Grandma calls|Your grandmother phones. She has questions.|Answer everything, promise something, get off the phone in under a day.
+n 1
+>Baka|Alo? Jesi li to ti, sine?|Hello? Is that you, dear?
+* Jesam, bako. Kako si?|It is, Grandma. How are you?|n|2
+* Ja sam, bakice! Baš sam mislio na tebe.|It's me, granny! I was just thinking of you.|n|2
+n 2
+>Baka|Dobro sam, hvala Bogu. Jesi li jeo?|I'm well, thank God. Have you eaten?
+* Jeo sam, bako. Jeo sam supu.|I have, Grandma. I had soup.|n|3
+* Nisam još. Nemam vremena.|Not yet. I don't have time.|n|4
+n 3
+>Baka|Samo supu? Supa nije ručak.|Only soup? Soup isn't lunch.
+* Znam, bako. Tvoj ručak je ručak.|I know, Grandma. Your lunch is a lunch.|n|5
+* Jeo sam i hleb i sir.|I had bread and cheese too.|n|5
+n 4
+>Baka|Kako nemaš vremena? Vreme je ručak!|What do you mean, no time? It's lunchtime!
+* Imaš pravo. Idem odmah da jedem.|You're right. I'll go and eat right away.|n|5
+* Izvini, bako. Mnogo radim.|Sorry, Grandma. I work a lot.|n|5
+n 5
+>Baka|A kad dolaziš kod mene?|And when are you coming to see me?
+* Dolazim u nedelju na ručak.|I'm coming on Sunday for lunch.|n|6
+* Ne znam još, ali dolazim uskoro.|I don't know yet, but I'm coming soon.|n|7
+n 6
+>Baka|U nedelju! Šta da ti skuvam?|On Sunday! What should I cook for you?
+* Volim tvoju sarmu.|I love your sarma.|n|8
+* Sve što ti skuvaš je dobro.|Everything you cook is good.|n|8
+n 7
+>Baka|Uskoro, uskoro. Ja nisam mlada.|Soon, soon. I'm not young.
+* Dobro, bako. Dolazim u subotu.|All right, Grandma. I'm coming on Saturday.|n|6
+n 8
+>Baka|Dobro, sine. Čuvaj se. I obuci jaknu!|All right, dear. Take care. And put on a jacket!
+* Hoću, bako. Volim te!|I will, Grandma. I love you!|n|end
+* Bako, leto je!|Grandma, it's summer!|n|9
+n 9
+>Baka|I leti duva!|It's windy in summer too!
+* Dobro, bako. Obući ću jaknu. Ćao!|All right, Grandma. I'll put on a jacket. Bye!|n|end
+@ prodavnica|A2|Vraćanje cipela|Returning shoes|You bought shoes yesterday. They hurt.|Get your money back or a bigger size.
+n 1
+>Prodavačica|Dobar dan, izvolite.|Good day, how can I help?
+* Dobar dan. Kupio sam juče ove cipele, ali su mi male.|Good day. I bought these shoes yesterday, but they're too small for me.|n|2
+* Dobar dan. Želeo bih da vratim ove cipele.|Good day. I'd like to return these shoes.|f|2
+n 2
+>Prodavačica|Imate li račun?|Do you have the receipt?
+* Imam, izvolite.|I do, here you are.|n|3
+* Nemam ga kod sebe, ali platio sam karticom.|I don't have it with me, but I paid by card.|n|4
+n 3
+>Prodavačica|Hoćete li veći broj ili da vam vratim novac?|Do you want a bigger size, or shall I refund you?
+* Dajte mi broj veće, molim vas.|Give me one size bigger, please.|n|5
+* Vratite mi novac, molim vas.|Please give me my money back.|n|6
+n 4
+>Prodavačica|Moram da pitam šeficu. Sačekajte malo.|I have to ask my boss. Wait a moment.
+* Nema problema, čekam.|No problem, I'll wait.|n|3
+* Hvala vam. Mogu da vam pokažem izvod iz banke.|Thank you. I can show you my bank statement.|f|3
+n 5
+>Prodavačica|Imamo samo crne u tom broju.|We only have black ones in that size.
+* Crne mi se još više sviđaju!|I like the black ones even more!|n|7
+* Šteta. Onda mi vratite novac.|A pity. Then give me my money back.|n|6
+n 6
+>Prodavačica|U redu. Potpišite ovde. Novac stiže za tri dana.|All right. Sign here. The money will arrive in three days.
+* Hvala na pomoći. Prijatno.|Thank you for your help. Goodbye.|n|end
+n 7
+>Prodavačica|Probajte ih. Kako vam stoje?|Try them on. How do they fit?
+* Odlično mi stoje. Uzimam ih.|They fit perfectly. I'll take them.|n|end
+* Malo me bole prsti.|My toes hurt a little.|n|8
+n 8
+>Prodavačica|Raširiće se za nedelju dana. Ili kupite čarape.|They'll stretch in a week. Or buy socks.
+* Dobro, verujem vam. Uzimam ih.|All right, I trust you. I'll take them.|n|end
+* Ne, hvala. Ipak bih novac.|No, thanks. I'd rather have the money after all.|n|6
+@ lekar|B1|Kod lekara|At the doctor|You've been coughing for a week.|Explain, answer, understand the therapy.
+n 1
+>Lekarka|Izvolite, sedite. Šta vas muči?|Please, sit down. What's troubling you?
+* Kašljem već nedelju dana i boli me grlo.|I've been coughing for a week and my throat hurts.|n|2
+* Ne osećam se dobro, doktorka.|I don't feel well, doctor.|n|3
+n 2
+>Lekarka|Imate li temperaturu?|Do you have a fever?
+* Imao sam juče, a danas nemam.|I had one yesterday, but not today.|n|4
+* Nisam merio, ali hladno mi je.|I haven't measured it, but I'm cold.|n|4
+n 3
+>Lekarka|Možete li da budete malo precizniji?|Could you be a little more precise?
+* Boli me glava i kašljem noću.|My head hurts and I cough at night.|n|2
+* Umoran sam i bole me leđa.|I'm tired and my back hurts.|n|2
+n 4
+>Lekarka|Jeste li alergični na neki lek?|Are you allergic to any medicine?
+* Alergičan sam na penicilin.|I'm allergic to penicillin.|n|5
+* Nisam, koliko znam.|No, as far as I know.|n|5
+n 5
+>Lekarka|Pijte ovaj sirup tri puta dnevno, posle jela.|Take this syrup three times a day, after meals.
+* Koliko dana treba da ga pijem?|For how many days should I take it?|n|6
+* Smem li da radim?|Am I allowed to work?|n|7
+n 6
+>Lekarka|Sedam dana. Ako ne prođe, dođite na kontrolu.|Seven days. If it doesn't pass, come for a check-up.
+* Hvala, doktorka. Prijatno.|Thank you, doctor. Goodbye.|n|end
+* Možete li to da mi napišete, molim vas?|Could you write that down for me, please?|f|end
+n 7
+>Lekarka|Bolje da ostanete kod kuće tri dana.|You'd better stay home for three days.
+* Onda mi treba potvrda za posao.|Then I need a certificate for work.|n|6
+* Dobro. A koliko dugo da pijem sirup?|All right. And how long should I take the syrup?|n|6
+@ roditelji|B1|Kod njenih roditelja|Meeting your girlfriend's parents|Sunday lunch. Her father opens the door.|Survive three courses and one interrogation.
+n 1
+>Otac|Dobar dan. Vi ste, znači, taj.|Good day. So you're the one.
+* Dobar dan, gospodine. Drago mi je što smo se upoznali.|Good day, sir. I'm glad to meet you.|f|2
+* Jesam. Ovo je za vašu suprugu, a ovo za vas.|I am. This is for your wife, and this is for you.|n|3
+* Ćao, ja sam taj, haha.|Hi, that's me, haha.|s|4
+n 2
+>Otac|Uđite, uđite. Skinite cipele. Ne, nemojte. Ipak skinite.|Come in, come in. Take your shoes off. No, don't. Actually do.
+* Naravno, nema problema.|Of course, no problem.|n|5
+* Kako vi kažete.|As you say.|f|5
+n 3
+>Otac|Rakija? Vidim da ste ozbiljan čovek.|Rakija? I see you're a serious man.
+* Domaća je. Deda ju je pravio.|It's home-made. My grandfather made it.|n|5
+* Rekli su mi da se bez toga ne dolazi.|They told me you don't come without it.|n|5
+n 4
+>Otac|Haha. ... Majka! Došao je!|Haha. ... Mother! He's here!
+* Izvinite, malo sam nervozan. Dobar dan.|I'm sorry, I'm a little nervous. Good day.|n|2
+n 5
+>Majka|Izvolite, probajte pitu. Šta vi radite u životu?|Here, try the pie. What do you do in life?
+* Radim kao urednik, a učim i dalje.|I work as an editor, and I'm still learning.|n|6
+* Pita je odlična! Ko vas je naučio da je pravite?|The pie is excellent! Who taught you to make it?|n|7
+n 6
+>Otac|A jeste li mislili da ostanete u Beogradu?|And have you thought of staying in Belgrade?
+* Jesam. Sve što volim je ovde.|I have. Everything I love is here.|n|8
+* Ako nađem stalan posao, ostajem.|If I find a permanent job, I'm staying.|n|8
+n 7
+>Majka|Moja svekrva. Bila je strašna žena, ali kakva pita!|My mother-in-law. She was a terrible woman, but what a pie!
+* Da sam znao, poneo bih kutiju.|Had I known, I would have brought a box.|n|6
+* Mogu li da dobijem još jedno parče?|Could I have another piece?|n|6
+n 8
+>Otac|Dobro. Ajde, popij jednu, pa da pređemo na ti{?}.|Good. Come on, have one, and let's switch to first names.
+* Živeli! Hvala vam na svemu.|Cheers! Thank you for everything.|n|end
+* Samo jednu, vozim. Živeli!|Just one, I'm driving. Cheers!|n|end
+@ svadja|B1|Svađa|An argument|Your flatmate ate your food. Again.|Say how you feel, listen, find a solution.
+n 1
+>Cimer|Šta je bilo? Zašto me tako gledaš?|What's up? Why are you looking at me like that?
+* Pojeo si moj ručak. Opet.|You ate my lunch. Again.|n|2
+* Moramo da razgovaramo.|We need to talk.|n|3
+* Ti stvarno nemaš obraza!|You really have no shame!|s|4
+n 2
+>Cimer|Mislio sam da je bačeno.|I thought it had been thrown out.
+* Bilo je u frižideru, s mojim imenom.|It was in the fridge, with my name on it.|n|5
+* Da si me pitao, dao bih ti pola.|If you'd asked me, I'd have given you half.|n|5
+n 3
+>Cimer|Kad tako kažeš, odmah znam da sam nešto pojeo.|When you say it like that, I know at once that I've eaten something.
+* Tačno. Moj ručak.|Correct. My lunch.|n|2
+n 4
+>Cimer|Hej, ne viči na mene!|Hey, don't shout at me!
+* U pravu si, izvini. Ali ovo je treći put.|You're right, sorry. But this is the third time.|n|5
+* Ne vičem. Samo sam gladan.|I'm not shouting. I'm just hungry.|n|5
+n 5
+>Cimer|Dobro, kriv sam. Šta sad?|All right, I'm to blame. What now?
+* Hajde da kuvamo zajedno, svako po jednu nedelju.|Let's cook together, one week each.|n|6
+* Kupi mi burek i sve je u redu.|Buy me a burek and everything's fine.|n|6
+* Sledeći put me pitaj. To je sve.|Next time ask me. That's all.|n|6
+n 6
+>Cimer|Dogovoreno. Izvini, stvarno.|Deal. Sorry, really.
+* Nema ljutnje. Idemo da jedemo.|No hard feelings. Let's go and eat.|n|end
+* Dobro. Ali pranje sudova je tvoje.|Fine. But the washing-up is yours.|n|end
+@ intervju|B2|Razgovor za posao|A job interview|A small Belgrade company. Three people, one chair.|Present yourself, answer the hard question, ask a good one.
+n 1
+>Direktorka|Hvala što ste došli. Recite nam nešto o sebi.|Thank you for coming. Tell us something about yourself.
+* Imam osam godina iskustva u radu sa tekstom.|I have eight years of experience working with text.|f|2
+* Radio sam u Americi, a sada živim ovde.|I worked in America, and now I live here.|n|2
+* Pa, ne znam, normalan sam lik.|Well, I don't know, I'm a normal guy.|s|3
+n 2
+>Direktorka|Zašto ste otišli sa prošlog posla?|Why did you leave your last job?
+* Želeo sam da radim na jeziku na kojem mislim da pripadam.|I wanted to work in the language I feel I belong to.|n|4
+* Firma se zatvorila, a ja sam dobio dobru preporuku.|The company closed, and I got a good reference.|n|4
+n 3
+>Direktorka|Dobro. A malo ozbiljnije?|Good. And a little more seriously?
+* Izvinite. Radim kao urednik već osam godina.|I'm sorry. I've been working as an editor for eight years.|n|2
+n 4
+>Direktorka|Koja je vaša najveća slabost?|What is your greatest weakness?
+* Previše dugo proveravam sitnice, pa sam naučio da postavim rok.|I spend too long checking details, so I've learned to set a deadline.|f|5
+* Ponekad pogrešim padež.|I sometimes get a case wrong.|n|6
+n 5
+>Direktorka|To nam treba. Imate li vi neko pitanje?|We need that. Do you have a question for us?
+* Šta bi za vas bio dobar rezultat posle tri meseca?|What would be a good result for you after three months?|f|7
+* Kakvi su uslovi rada i kad biste odlučili?|What are the working conditions, and when would you decide?|n|7
+n 6
+>Direktorka|I mi. A šta kad ne znate odgovor?|So do we. And what do you do when you don't know the answer?
+* Pitam. Brže je nego da se pravim da znam.|I ask. It's faster than pretending I know.|n|5
+n 7
+>Direktorka|Dobro pitanje. Javićemo vam se do petka.|Good question. We'll get back to you by Friday.
+* Hvala na razgovoru. Radujem se vašem odgovoru.|Thank you for the conversation. I look forward to your reply.|f|end
+* Hvala vama. Prijatno.|Thank you. Goodbye.|n|end
+@ slava|B2|Na slavi|At a slava|You enter a full house. It's Saint Nicholas.|Greet, take the žito, toast, and leave without insulting anyone.
+n 1
+>Domaćin|O, stigli ste! Uđite, uđite!|Oh, you've arrived! Come in, come in!
+* Srećna slava, domaćine!|Happy slava, host!|n|2
+* Dobro veče. Izvinite što kasnim. Srećna slava!|Good evening. Sorry I'm late. Happy slava!|f|2
+n 2
+>Domaćica|Izvolite žito.|Have some žito.
+* Hvala. Da ste živi i zdravi.|Thank you. May you be alive and well.|f|3
+* Hvala. Koliko se uzima?|Thank you. How much does one take?|n|4
+n 3
+>Domaćin|Sedite tu, pored strica. Šta pijete?|Sit here, next to my uncle. What are you drinking?
+* Jednu rakiju, da nazdravimo.|One rakija, so we can toast.|n|5
+* Vozim, pa bih samo sok.|I'm driving, so just a juice for me.|n|5
+n 4
+>Domaćica|Jedna kašika je dosta. Ali dve su bolje.|One spoon is enough. But two are better.
+* Onda dve. Hvala, domaćice.|Then two. Thank you, hostess.|n|3
+n 5
+>Stric|A čiji si ti, sinko?|And whose are you, son?
+* Unuk sam učitelja Dušana sa Tare.|I'm the grandson of Dušan, the teacher from Tara.|n|6
+* Došao sam sa Jelenom. Mi smo prijatelji kuće.|I came with Jelena. We're friends of the house.|n|6
+n 6
+>Stric|E, onda još jednu! Ne može se na jednoj nozi.|Well then, another one! You can't stand on one leg.
+* Hvala, striče, ali sutra radim.|Thank you, uncle, but I'm working tomorrow.|n|7
+* Može, ali poslednja!|All right, but the last one!|n|7
+n 7
+>Domaćin|Već idete? A sarma?|Leaving already? And the sarma?
+* Ostajemo, ostajemo. Kako da odbijem sarmu?|We're staying, we're staying. How could I refuse sarma?|n|end
+* Hvala na svemu. Dogodine kod nas!|Thank you for everything. Next year at ours!|f|end
+@ salter|B1|Na šalteru|At the counter|You need a certificate. You are missing one paper.|Get the certificate without raising your voice.
+n 1
+>Službenica|Sledeći!|Next!
+* Dobar dan. Treba mi uverenje o državljanstvu.|Good day. I need a certificate of citizenship.|n|2
+* Dobar dan. Izvinite, prvi put sam ovde. Možete li da mi pomognete?|Good day. Excuse me, it's my first time here. Could you help me?|f|3
+n 2
+>Službenica|Lična karta i izvod iz knjige rođenih.|ID card and birth certificate.
+* Imam pasoš, ali nemam izvod.|I have a passport, but no birth certificate.|n|4
+* Izvolite kartu. Gde mogu da dobijem izvod?|Here's the ID. Where can I get the certificate?|n|4
+n 3
+>Službenica|Naravno. Šta vam treba?|Of course. What do you need?
+* Uverenje o državljanstvu.|A certificate of citizenship.|n|2
+n 4
+>Službenica|Izvod dobijate na šalteru tri. Radi do jedan.|You get the birth certificate at counter three. It's open until one.
+* Sad je deset do jedan!|It's ten to one now!|n|5
+* Da li mogu da se vratim kod vas bez čekanja?|Can I come back to you without waiting in line?|f|6
+n 5
+>Službenica|Onda trčite. Čekam vas.|Then run. I'll wait for you.
+* Hvala vam! Vi ste anđeo!|Thank you! You're an angel!|n|6
+n 6
+>Službenica|Samo pokucajte. ... E, vidite, sve imate.|Just knock. ... There, you see, you have everything.
+* Hvala na strpljenju. Prijatan dan.|Thank you for your patience. Have a nice day.|f|end
+* Hvala! Kad će biti gotovo?|Thank you! When will it be ready?|n|end

@@ -292,3 +292,52 @@ matori|mator|old (slang)|def
 matični|matičn|registry (adj.)|def nocmp
 alergičan|alergičn|allergic|nocmp
 pomeren|pomeren|moved, postponed|nocmp
+štetan|štetn|harmful|
+poželjan|poželjn|desirable|
+obavezan|obavezn|compulsory|
+Stefanov|Stefanov|Stefan's|nocmp poss
+Radovanov|Radovanov|Radovan's|nocmp poss
+povređen|povređen|injured|nocmp
+lokalan|lokaln|local|nocmp
+tečan|tečn|fluent; liquid|
+precizan|precizn|precise|
+uredan|uredn|tidy; normal (test result)|
+povišen|povišen|raised|nocmp
+lagan|lagan|light, easy|
+otkazni|otkazn|notice (adj.)|def nocmp
+trinaesti|trinaest|thirteenth|def nocmp
+zapisan|zapisan|written down|nocmp
+urezan|urezan|carved|nocmp
+precrtan|precrtan|crossed out|nocmp
+zreo|zrel|ripe, mature|
+neobičan|neobičn|unusual|
+savršen|savršen|perfect|
+omiljeni|omiljen|favourite|def nocmp
+nem|nem|mute, silent|nocmp hr=nijem
+dužan|dužn|owing, due|nocmp
+pogođen|pogođen|hit, struck|nocmp
+ekavski|ekavsk|Ekavian|def nocmp
+bušan|bušn|with holes|nocmp
+pocepan|pocepan|torn|nocmp
+mnogi|mnog|many|def nocmp
+svakodnevan|svakodnevn|everyday|nocmp
+očuvan|očuvan|preserved|nocmp
+padežni|padežn|case (adj.)|def nocmp
+nestabilan|nestabiln|unstable|nocmp
+ispravan|ispravn|correct|nocmp
+susedni|susedn|neighbouring|def nocmp hr=susjedni
+zlatan|zlatn|golden|nocmp
+nespretan|nespretn|clumsy|
+poštovani|poštovan|respected; Dear (in letters)|def nocmp
+svet|svet|holy, saint|nocmp
+tuđ|tuđ|someone else's|nocmp soft
+žestok|žestok|fierce, serious|cmp=žešći
+gladak|glatk|smooth|cmp=glađi
+kandidatov|kandidatov|the candidate's|nocmp poss
+izgovoren|izgovoren|spoken, pronounced|nocmp
+bivši|bivš|former|def nocmp soft
+rušen|rušen|demolished|nocmp
+privremen|privremen|temporary|nocmp
+autobuski|autobusk|bus (adj.)|def nocmp
+stalan|staln|permanent, constant|nocmp
+sit|sit|full, not hungry|nocmp

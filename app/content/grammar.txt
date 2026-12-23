@@ -1,0 +1,92 @@
+@ N|case|Nominativ|Nominative|The one doing it, and whatever "is" points at
+use|Who does it|The subject. The verb agrees with it.|Moja sestra radi.|My sister works.
+use|What something is|Both sides of *biti* stay nominative.|Marko je moj brat.|Marko is my brother.
+use|What you like|With *sviđa mi se* the thing you like is the subject.|Sviđa mi se tvoja jakna.|I like your jacket.
+trap|This is the dictionary form, so it is the one you reach for when unsure. After any preposition it is nearly always wrong.
+@ G|case|Genitiv|Genitive|Of, from, without, none of, how many
+use|Belonging|Two nouns in a row: the second is the owner.|To je kuća moje bake.|That is my grandmother's house.
+use|Nema|Things that are absent.|Nema mleka.|There is no milk.
+use|Quantity|After *mnogo, malo, koliko, pet* and up, *čaša, kilogram*.|Imam mnogo posla.|I have a lot of work.
+use|From, out of, until|*Iz, od, do, sa* when something leaves or ends.|Dolazim iz Beograda.|I come from Belgrade.
+use|Without, next to, because of|The biggest group of prepositions.|Kafa bez šećera, molim.|Coffee without sugar, please.
+use|Dates and "last week"|Bare genitive tells when.|Došao sam prošle godine.|I came last year.
+trap|2, 3 and 4 take a form that looks like genitive singular. From 5 up it is genitive plural.
+@ D|case|Dativ|Dative|The receiver, and the one who feels it
+use|To whom|Giving, telling, writing, sending.|Dajem bratu ključ.|I am giving my brother the key.
+use|Feelings|*Hladno mi je, žao mi je, dosadno mi je.*|Hladno mi je.|I'm cold.
+use|Verbs that ask for it|*Pomoći, verovati, nedostajati, zahvaliti, smetati.*|Pomažem majci.|I am helping my mother.
+use|Whose, softly|A short *mi, ti, mu* often means "my, your, his".|Brat mi je u Beogradu.|My brother is in Belgrade.
+use|Towards|*K, ka, prema, uprkos.*|Idemo prema reci.|We are going towards the river.
+trap|Endings match the locative. If there is no preposition, it is dative.
+@ A|case|Akuzativ|Accusative|What the action hits, and where you are heading
+use|Direct object|What you see, buy, love, want.|Vidim staru kuću.|I see an old house.
+use|Motion|*U* and *na* with movement: where to?|Idem u školu.|I am going to school.
+use|For and through|*Za, kroz, uz, niz.*|Ovo je za tebe.|This is for you.
+use|Days and how long|On Monday, all day, for an hour.|Dolazim u subotu.|I'm coming on Saturday.
+use|Pain and boredom|*Boli me, zanima me*: you are what it hits.|Boli me glava.|My head hurts.
+trap|Masculine: living things change (*vidim brata*), things do not (*vidim grad*). Feminine -a always becomes -u.
+@ V|case|Vokativ|Vocative|Calling someone
+use|Names and people|You call, so the ending changes.|Marko, dođi!|Marko, come here!
+use|Masculine -e or -u|*Brate, sine, gospodine; prijatelju.*|Brate, gde si?|Brother, where are you?
+use|Feminine -o|*Mama* stays, but *baba, ženo, sestro*.|Ženo, šta radiš?|Woman, what are you doing?
+use|In letters|*Poštovani, Draga, Dragi.*|Draga Ana, pišem ti iz Niša.|Dear Ana, I am writing to you from Niš.
+trap|Two-syllable names such as *Ana, Jelena* often stay the same in Belgrade. Masculine names nearly never do.
+@ I|case|Instrumental|Instrumental|With whom and by what means
+use|A tool goes bare|By bus, with a pen, by hand.|Idem autobusom.|I go by bus.
+use|Company takes sa|With a person or side dish.|Idem sa sestrom.|I am going with my sister.
+use|Standing places|*Pred, nad, pod, među, za* when nothing moves.|Pas je pod stolom.|The dog is under the table.
+use|What you do|*Baviti se* and being proud, being satisfied.|Bavim se sportom.|I do sports.
+use|Repeated time|On Fridays, for days.|Petkom idemo u grad.|On Fridays we go to town.
+trap|"Pišem sa olovkom" makes the pencil your companion. Tools never take *sa*.
+@ L|case|Lokativ|Locative|Where it is and what it is about
+use|Place|*U* and *na* with no movement: where?|Živim u Beogradu.|I live in Belgrade.
+use|About|*O* for the topic.|Pričamo o tebi.|We're talking about you.
+use|Around, along, by|*Po.*|Šetam po gradu.|I walk around the city.
+use|At, beside, on one's person|*Pri*, rare and formal.|Nemam novca pri sebi.|I have no money on me.
+trap|It never appears without a preposition. If you moved to get there, it is accusative instead.
+@ aspekt|topic|Glagolski vid|Verb aspect|One action, two verbs: the line and the dot
+use|Right now is always the line|A perfective present never means "now".|Čitam knjigu.|I am reading a book.
+use|Finished is the dot|The result is there.|Pročitao sam knjigu.|I read the whole book.
+use|Habit is the line|Every day, often, always.|Svaki dan pijem kafu.|Every day I drink coffee.
+use|Kad, ako, čim take the dot|For one future event.|Kad dođem, zvaću te.|When I come, I'll call you.
+use|Don't takes the line|Negative commands use the imperfective.|Ne otvaraj prozor!|Don't open the window!
+trap|Solid underline marks imperfective verbs in this app, dashed marks perfective.
+@ klitike|topic|Enklitike|Clitics|The little words that always stand second
+use|Never first|They lean on the first word or phrase.|Video sam ga juče.|I saw him yesterday.
+use|Fixed order|*li*, helper, dative, accusative, *se*, *je*.|Dao sam mu ga.|I gave it to him.
+use|Je goes last|The only helper at the back of the train.|Dala mi ga je.|She gave it to me.
+use|After da, kad, jer|They count as the first word.|Hoću da ga vidim.|I want to see him.
+use|Se swallows je|*Vratila se*, not "vratila se je".|Vratila se kući.|She came back home.
+trap|After a comma the count starts again.
+@ brojevi|topic|Brojevi|Numbers with nouns|The number decides the form of the noun
+use|1 is an adjective|It agrees like *nov*.|Imam jednu sestru.|I have one sister.
+use|2, 3, 4|A special form that looks like genitive singular.|Imam dva brata.|I have two brothers.
+use|5 and up|Genitive plural.|Ima deset godina.|He is ten years old.
+use|21, 22, 25|Only the last digit matters, but 11 to 14 count as 5 and up.|Februar ima dvadeset osam dana.|February has twenty-eight days.
+use|Children and mixed groups|*Dvoje, troje, četvoro.*|Imaju troje dece.|They have three children.
+trap|After 5 and up the verb is usually neuter singular: *Došlo je pet ljudi.*
+@ vremena|topic|Vremena|Tenses|Four you use, two you recognise
+use|Present|Six endings, three families: *-am, -im, -em*.|Radim u centru.|I work in the centre.
+use|Past|*Sam, si, je* plus *-o, -la, -lo*, agreeing with the speaker.|Radio sam u centru.|I worked in the centre.
+use|Future|*Ću* second, or glued to the verb.|Radiću u centru.|I will work in the centre.
+use|Conditional|*Bih, bi, bismo, biste* plus the past form.|Radio bih u centru.|I would work in the centre.
+use|Aorist|One quick word, alive in speech.|Odoh ja!|I'm off!
+use|Imperfect|Only in old texts and in *kako se beše zoveš*.|Beše to davno.|That was long ago.
+trap|You are a man: *bio sam, radio sam, došao sam*. The *-la* you hear from your mother is hers.
+@ zamenice|topic|Zamenice|Pronouns|Long forms for weight, short forms for flow
+use|Short after the first word|*Me, te, ga, je, nas, vas, ih; mi, ti, mu, joj, nam, vam, im.*|Vidim ga.|I see him.
+use|Long after prepositions|*Za mene, od tebe, bez njega.*|Ovo je za njega.|This is for him.
+use|Long for contrast|When it's *him* and not someone else.|Zovem njega, a ne tebe.|I'm calling him, not you.
+use|Svoj|When the owner is the subject.|Volim svoju porodicu.|I love my family.
+trap|"Volim moju porodicu" is common in families abroad. If the subject owns it, use *svoj*.
+@ red|topic|Red reči|Word order|Known things first, news last
+use|Neutral|Subject, verb, object.|Marko je kupio auto.|Marko bought a car.
+use|News at the end|Who? Put them last.|Auto je kupio Marko.|It was Marko who bought the car.
+use|Drop ja|The verb already says who.|Idem kući.|I'm going home.
+trap|Freedom ends at the clitics. They keep second place however you shuffle the rest.
+@ poređenje|topic|Poređenje|Comparison|Three endings and four rebels
+use|-iji|Most longer adjectives.|Ovaj film je zanimljiviji.|This film is more interesting.
+use|-ji with a softened sound|*Jak, jači; mlad, mlađi; brz, brži.*|Moj brat je mlađi.|My brother is younger.
+use|Naj-|Superlative goes on the comparative.|To je najbolja kafa u gradu.|That's the best coffee in town.
+use|Od or nego|*Od* plus genitive before a noun, *nego* before everything else.|Viši sam od brata.|I'm taller than my brother.
+trap|*Dobar, bolji; loš, gori; velik, veći; mali, manji.*

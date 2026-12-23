@@ -38,7 +38,7 @@ const PRIOR: Record<string, string> = {
   budi: 'biti', budite: 'biti', piti: 'piti', pila: 'piti', sela: 'selo', sedi: 'sedeti', beži: 'bežati', vodi: 'voditi', vode: 'voda', para: 'pare', pare: 'pare', dela: 'deo', stoji: 'stajati#2', stoje: 'stajati#2', stajao: 'stajati#2', stajala: 'stajati#2', stajali: 'stajati#2', staje: 'stajati',
   doma: 'dom', stane: 'stati', stan: 'stan', stani: 'stati', stari: 'star', mene: 'ja', kaže: 'reći', dobro: 'dobro', može: 'moći', srpski: 'srpski', engleski: 'engleski', oka: 'oko', kraj: 'kraj', loše: 'loše', najbolje: 'najbolje', cela: 'ceo', zna: 'znati', drugi: 'drugi', drugo: 'drugi', prvo: 'prvo',
   srećno: 'srećno', malo: 'malo', mnogo: 'mnogo', više: 'mnogo', sela_: 'selo', hvala: 'hvala', nas: 'mi', vas: 'vi', nam: 'mi', vam: 'vi', im: 'oni', ih: 'oni', joj: 'ona', mu: 'on', njih: 'oni', njega: 'on', njemu: 'on', njim: 'on', bića: 'biti', biću: 'biti', nemoj: 'nemoj', sećam: 'sećati', slaže: 'slagati#2', slažem: 'slagati#2', slažu: 'slagati#2', slažemo: 'slagati#2', bude: 'biti', budem: 'biti', budu: 'biti', budeš: 'biti', budemo: 'biti', budete: 'biti',
-  ocu: 'otac', samo: 'samo', čisti: 'čistiti', selo: 'selo', vuče: 'Vuk', vuka: 'Vuk', pošto: 'pošto', mora: 'morati', bol: 'bol', gosti: 'gost', posle: 'posle', godine: 'godina', dugo: 'dugo', najviše: 'najviše', domaći: 'domaći', domaće: 'domaći#2', domaća: 'domaći#2', vrlo: 'vrlo', polako: 'polako', najbolji: 'dobar', bolje: 'dobro', gleda: 'gledati', čeka: 'čekati', čas: 'čas', moli: 'moliti', molim: 'moliti', sada_: 'sada', gotovo: 'gotov', peče: 'peći', tuđi: 'tuđ', pola: 'pola', milo: 'mio', znači: 'značiti', oko: 'oko',
+  ocu: 'otac', samo: 'samo', nema: 'nemati', bole: 'boleti', čisti: 'čistiti', selo: 'selo', vuče: 'Vuk', vuka: 'Vuk', pošto: 'pošto', mora: 'morati', bol: 'bol', gosti: 'gost', posle: 'posle', godine: 'godina', dugo: 'dugo', najviše: 'najviše', domaći: 'domaći', domaće: 'domaći#2', domaća: 'domaći#2', vrlo: 'vrlo', polako: 'polako', najbolji: 'dobar', bolje: 'dobro', gleda: 'gledati', čeka: 'čekati', čas: 'čas', moli: 'moliti', molim: 'moliti', sada_: 'sada', gotovo: 'gotov', peče: 'peći', tuđi: 'tuđ', pola: 'pola', milo: 'mio', znači: 'značiti', oko: 'oko',
 }
 
 const caseOf = (t: string) => t[2] as Case
@@ -368,7 +368,7 @@ export function analyse(text: string, lx: Lexicon): Sent {
           if (lw === 'koji' && i > 0) {
             const mine = T.filter((x) => x.cl === T[head].cl)
             const fin = mine.find((x) => /^v:[pNfbc]/.test(x.t ?? ''))
-            const other = mine.some((x, k) => x !== T[head] && !x.punct && x.cand.some((c) => /^[np]:N/.test(c.t)) && (!x.cand.some((c) => /^[np]:A/.test(c.t)) || k === 1))
+            const other = mine.some((x, k) => x !== T[head] && !x.punct && x.t?.[0] !== 'v' && x.cand.some((c) => /^[np]:N/.test(c.t)) && (!x.cand.some((c) => /^[np]:A/.test(c.t)) || k === 1))
             if (fin && fin.t![3] === '3' && fin.t![4] === o.n && !other) s += 9
           }
           if (vl === 'biti' && headIsAdj && (T[head].cand.some((c) => c.t[0] !== 'p') || used[n1])) { r = 'B'; s += 2 }
@@ -507,4 +507,11 @@ export function analyse(text: string, lx: Lexicon): Sent {
 /** Compact debugging view: "Idem u školu/As(PA:1)". */
 export function show(s: Sent, reasons = false): string {
   return s.toks.map((t, i) => (t.s ? '' : ' ') + t.w + (t.t && 'napt'.includes(t.t[0]) && t.t[1] === ':' ? '/' + t.t.slice(2, 4) + (reasons ? `(${t.r ?? ''})` : '') + (s.unsure.includes(i) ? '?' + t.a?.[0]?.split(' ')[1]?.slice(2, 4) : '') : reasons && t.t?.[0] === 'v' ? '/' + t.t.slice(2) : '')).join('').trim()
+}
+
+/** Runtime counterpart of the build step: any Serbian text to the packed form the screens use. */
+export function pack(text: string, lx: Lexicon): { s: string; k: [string][]; p?: [number, number, Case][]; unknown: string[] } {
+  const a = analyse(text, lx)
+  const k = a.toks.map((t) => { const x: unknown[] = [t.w, t.l ?? 0, t.t ?? 0, t.e ?? 0, t.r ?? 0, t.s ?? 0, t.a ?? 0]; while (x.length > 1 && !x[x.length - 1]) x.pop(); return x as [string] })
+  return { s: text.replace(/\{[^}]*\}/g, ''), k, ...(a.pp.length ? { p: a.pp } : {}), unknown: a.unknown }
 }

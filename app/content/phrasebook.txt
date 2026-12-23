@@ -1,0 +1,180 @@
+# Pozdravi|Greetings
+Hello|Zdravo|Dobar dan|Ćao
+Good morning|Dobro jutro||Jutro
+Good evening|Dobro veče||
+Good night|Laku noć||
+Goodbye|Do viđenja|Prijatno|Ajde, ćao
+See you|Vidimo se||Vidimo se, brate
+See you tomorrow|Vidimo se sutra||
+How are you?|Kako si?|Kako ste?|Šta ima?
+I'm fine, thanks. And you?|Dobro sam, hvala. A ti?|Dobro sam, hvala. A vi?|Evo, nije loše. Ti?
+Nice to meet you|Drago mi je|Drago mi je što smo se upoznali|
+Welcome!|Dobro došao!|Dobro došli!|
+What's your name?|Kako se zoveš?|Kako se zovete?|
+My name is...|Zovem se...||
+Long time no see!|Dugo se nismo videli!||Gde si ti, čoveče?
+Give my regards to your parents|Pozdravi svoje|Pozdravite porodicu|
+# Ljubaznost|Politeness
+Please|Molim te|Molim vas|
+Thank you|Hvala|Zahvaljujem|Hvala ti, brate
+Thank you very much|Hvala mnogo|Mnogo vam hvala|
+You're welcome|Nema na čemu|Molim|Ma ništa
+Sorry|Izvini|Izvinite|
+Excuse me (to get attention)|Izvini|Izvinite|E
+No problem|Nema problema|U redu je|Ma sve okej
+Here you are|Izvoli|Izvolite|Evo
+Congratulations!|Čestitam!|Čestitam vam!|
+Good luck!|Srećno!||
+Bless you!|Nazdravlje!||
+Enjoy your meal!|Prijatno!||
+Cheers!|Živeli!||
+Get well soon|Brzo ozdravi|Želim vam brz oporavak|
+My condolences|Primi moje saučešće|Primite moje saučešće|
+# Kad ne razumem|When I don't understand
+I don't understand|Ne razumem||Ne kapiram
+Can you repeat that?|Možeš li da ponoviš?|Možete li da ponovite?|
+Slower, please|Sporije, molim te|Malo sporije, molim vas|
+What does that mean?|Šta to znači?||
+How do you say this in Serbian?|Kako se ovo kaže na srpskom?||
+Can you write that down?|Možeš li da napišeš?|Možete li to da mi napišete?|
+I speak a little Serbian|Govorim malo srpski||
+Did I say that right?|Jesam li dobro rekao?||
+Please correct me when I make a mistake|Ispravi me kad pogrešim|Molim vas, ispravite me kad pogrešim|
+Please don't switch to English|Nemoj da prelaziš na engleski|Molim vas, nemojte da prelazite na engleski|
+# Restoran i kafić|Restaurant and café
+A table for two, please|Sto za dvoje, molim||
+The menu, please|Jelovnik, molim||
+I'd like a coffee|Ja bih kafu|Želeo bih kafu|Daj jednu kafu
+Coffee with milk|Kafa s mlekom||
+Tap water, please|Običnu vodu, molim||
+What do you recommend?|Šta preporučuješ?|Šta preporučujete?|
+I'm vegetarian|Ne jedem meso||
+Without onion, please|Bez luka, molim||
+Is it spicy?|Je li ljuto?||
+It was delicious|Bilo je odlično||Prste da poližeš
+The bill, please|Račun, molim|Mogu li da dobijem račun?|
+This is on me|Ja plaćam|Dozvolite da ja platim|Ja častim
+Keep the change|U redu je tako||
+# Put i prevoz|Getting around
+Where is...?|Gde je...?|Možete li da mi kažete gde je...?|
+Where is the toilet?|Gde je toalet?||Gde je vece?
+How do I get to the centre?|Kako da stignem do centra?||
+Left, right, straight|Levo, desno, pravo||
+Is it far?|Je li daleko?||
+One ticket to Novi Sad|Jednu kartu za Novi Sad||
+When does the next bus leave?|Kad ide sledeći autobus?|Kada polazi sledeći autobus?|
+Which platform?|Koji peron?||
+Is this seat free?|Je li slobodno?||
+Stop here, please|Stani ovde|Stanite ovde, molim vas|
+I'm getting off at the next stop|Silazim na sledećoj||
+How much is it to the airport?|Koliko je do aerodroma?||
+I'm lost|Izgubio sam se||
+# Kupovina|Shopping
+How much is this?|Koliko košta ovo?||Pošto ovo?
+That's too expensive|Preskupo je||
+Do you have a bigger size?|Imate li veći broj?||
+Can I try it on?|Mogu li da probam?||
+I'm just looking|Samo gledam||
+I'll take it|Uzimam||
+Can I pay by card?|Mogu li da platim karticom?||
+I'd like to return this|Hteo bih da vratim ovo|Želeo bih da vratim ovo|
+A kilo of tomatoes, please|Kilogram paradajza, molim||
+Do you have a bag?|Imate li kesu?||
+# Porodica|Family
+How is the family?|Kako su tvoji?|Kako je porodica?|
+I miss you|Nedostaješ mi||Fališ mi
+I love you|Volim te||
+Come over for lunch|Dođi na ručak|Dođite na ručak|
+What are you cooking?|Šta kuvaš?||
+I'm full, really|Sit sam, stvarno||Puk'o sam
+Who does he look like?|Na koga liči?||
+How old is she?|Koliko ima godina?||
+Tell me about when you were young|Pričaj mi o tome kad si bila mlada||
+Call me when you arrive|Javi se kad stigneš|Javite se kad stignete|
+Say hi to grandma|Pozdravi baku||
+I'm proud of you|Ponosan sam na tebe||
+# Zdravlje|Health
+I don't feel well|Nije mi dobro|Ne osećam se dobro|
+My head hurts|Boli me glava||
+I have a fever|Imam temperaturu||
+I'm allergic to...|Alergičan sam na...||
+I need a doctor|Treba mi lekar||
+Where is the nearest pharmacy?|Gde je najbliža apoteka?||
+Call an ambulance!|Zovite hitnu pomoć!||
+How often do I take this?|Koliko puta dnevno ovo pijem?||
+I feel better|Bolje mi je||
+# Telefon i poruke|Phone and messages
+Can you hear me?|Čuješ li me?|Čujete li me?|
+I can't hear you|Ne čujem te|Ne čujem vas dobro|
+I'll call you later|Zvaću te kasnije|Javiću vam se kasnije|
+Talk to you soon|Čujemo se||
+Can I speak to Mr Jović?{?}|Je li tu Jović?|Mogu li da dobijem gospodina Jovića?|
+Can I leave a message?|Mogu li da ostavim poruku?||
+Wrong number|Pogrešan broj||
+I'm on my way|Stižem|Krenuo sam|Evo me za pet minuta
+I'm running late|Kasnim|Izvinite, kasnim|
+# Mišljenje|Opinions
+I agree|Slažem se||Tako je, brate
+I don't agree|Ne slažem se|Ne bih se složio|Ma kakvi
+I think that...|Mislim da...|Smatram da...|
+You're right|U pravu si|U pravu ste|
+It depends|Zavisi||
+I don't care|Svejedno mi je||Baš me briga
+Really?|Stvarno?|Zaista?|Ozbiljno?
+Of course|Naravno|Svakako|Normalno
+Maybe|Možda||
+No way!|Nema šanse!||
+That makes sense|To ima smisla||
+On the other hand|S druge strane||
+It doesn't matter|Nema veze|Nije važno|
+# Osećanja|Feelings
+I'm tired|Umoran sam||Mrtav sam
+I'm sleepy|Spava mi se||
+I'm hungry|Gladan sam||Umirem od gladi
+I'm cold|Hladno mi je||
+I'm bored|Dosadno mi je||Smorio sam se
+I'm glad|Drago mi je||
+I'm sorry to hear that|Žao mi je|Veoma mi je žao|
+I'm nervous|Nervozan sam||
+Leave me alone|Pusti me na miru|Molim vas, ostavite me|Iskuliraj
+Don't worry|Ne brini|Ne brinite|Opušteno
+# Izlazak|Going out
+What are you doing tonight?|Šta radiš večeras?||Šta se radi večeras?
+Shall we go for a coffee?|Hoćemo na kafu?|Da li biste popili kafu sa mnom?|
+Where shall we meet?|Gde se nalazimo?||
+At eight in front of the theatre|U osam ispred pozorišta||
+I'd love to|Vrlo rado||Može!
+I can't tonight|Ne mogu večeras|Nažalost, večeras ne mogu|
+You look nice|Lepo izgledaš|Lepo izgledate|
+Would you like to dance?|Hoćeš li da plešemo?||
+Can I have your number?|Daj mi svoj broj|Mogu li da dobijem vaš broj?|
+I had a great time|Bilo mi je super||Ludilo je bilo
+Get home safe|Srećan put kući||
+# Posao i šalter|Work and offices
+I work as a...|Radim kao...||
+I have a meeting at ten|Imam sastanak u deset||
+I'll send it by Friday|Šaljem do petka|Poslaću vam do petka|
+What's the deadline?|Do kad?|Koji je rok?|
+I need this document|Treba mi ovaj dokument|Potreban mi je ovaj dokument|
+Where do I sign?|Gde potpisujem?||
+Who is last in line?|Ko je poslednji?||
+What else do I need?|Šta mi još treba?||
+Thank you for your understanding|Hvala na razumevanju||
+Yours sincerely|Pozdrav|S poštovanjem|
+# Praznici|Holidays
+Happy birthday!|Srećan rođendan!||
+Merry Christmas!|Srećan Božić!|Hristos se rodi!|
+(answer) Indeed He is born|Vaistinu se rodi!||
+Happy Easter! Christ is risen|Hristos vaskrse!||
+(answer) Indeed He is risen|Vaistinu vaskrse!||
+Happy New Year!|Srećna Nova godina!||Srećna Nova!
+Happy slava!|Srećna slava!|Srećna slava, domaćine!|
+Enjoy the holidays|Srećni praznici!||
+# Hitno|Emergencies
+Help!|Upomoć!||
+Call the police!|Zovite policiju!||
+I've lost my passport|Izgubio sam pasoš||
+My wallet was stolen|Ukrali su mi novčanik||
+Watch out!|Pazi!|Pazite!|
+Is everyone all right?|Jesu li svi dobro?||
+I need help|Treba mi pomoć||

@@ -14,9 +14,11 @@ export class Lexicon {
   constructor(open: Lemma[], index = true) {
     for (const l of open) this.lemmas.set(this.key(l), l)
     for (const { l, f } of closedClass()) { const k = this.key(l); this.lemmas.set(k, l); this.extra.set(k, f) }
-    if (index) for (const k of this.lemmas.keys()) this.indexOne(k)
+    if (index) this.build()
     this.phrases = [...this.lemmas.keys()].filter((k) => word(k).includes(' ')).map((k) => word(k).toLowerCase().split(' '))
   }
+  /** Fills the reverse index (every form to its readings). Slow enough to do after first paint. */
+  build() { if (!this.idx.size) for (const k of this.lemmas.keys()) this.indexOne(k); return this }
   /** Two words that share a spelling but not a part of speech get distinct keys. */
   private key(l: Lemma) {
     if (l.id && !this.lemmas.has(l.id)) return l.id

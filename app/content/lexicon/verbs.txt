@@ -586,3 +586,69 @@ kriti|krijem|i|to hide|p=sakriti gov=A
 udahnuti|udahnem|p|to breathe in|p=udisati
 disati|dišem|i|to breathe|pp=-
 hraniti|hranim|i|to feed|p=nahraniti gov=A
+žaliti|žalim|i|to regret; to complain (se)|gov=A
+preživeti|preživim|p|to survive|gov=A lm=preživeo ls=preživel hr=preživjeti
+pokvariti|pokvarim|p|to break, spoil|p=kvariti gov=A
+dignuti|dignem|p|to lift|p=dizati gov=A lm=digao ls=digl
+dizati|dižem|i|to be lifting|p=dignuti gov=A
+zabadati|zabadam|i|to stick in|p=zabosti gov=A pp=-
+gnjaviti|gnjavim|i|to bother|gov=A
+izraziti|izrazim|p|to express|p=izražavati gov=A
+pružati|pružam|i|to offer, extend|p=pružiti gov=A
+udariti|udarim|p|to hit|p=udarati gov=A
+podići|podignem|p|to raise|p=podizati gov=A lm=podigao ls=podigl pp=podignut
+izumirati|izumirem|i|to die out|pp=-
+izgovarati|izgovaram|i|to pronounce|p=izgovoriti gov=A pp=-
+poskupeti|poskupim|p|to go up in price|p=poskupljivati lm=poskupeo ls=poskupel pp=-
+saopštiti|saopštim|p|to announce|p=saopštavati gov=A hr=priopćiti
+podržati|podržim|p|to support|p=podržavati gov=A
+pohađati|pohađam|i|to attend|gov=A pp=-
+dopisati|dopišem|p|to add in writing|p=dopisivati gov=A
+obavezivati|obavezujem|i|to oblige; to undertake (se)|p=obavezati gov=A pp=-
+overiti|overim|p|to certify|p=overavati gov=A hr=ovjeriti
+raskidati|raskidam|i|to be terminating|p=raskinuti gov=A pp=-
+raskinuti|raskinem|p|to terminate, break off|p=raskidati gov=A pp=raskinut
+propustiti|propustim|p|to miss, let through|p=propuštati gov=A
+drhtati|drhtim|i|to tremble|pp=-
+pući|puknem|p|to crack, snap|p=pucati lm=pukao ls=pukl pp=-
+farbati|farbam|i|to paint, dye|p=ofarbati gov=A
+tucati|tucam|i|to knock (eggs)|gov=A pp=-
+praštati|praštam|i|to forgive|p=oprostiti pp=-
+optuživati|optužujem|i|to accuse|p=optužiti gov=A pp=-
+spasti|spasem|p|to save|p=spasavati gov=A lm=spasao ls=spasl
+prikazivati|prikazujem|i|to show, screen|p=prikazati gov=A pp=-
+pojačati|pojačam|p|to turn up, strengthen|p=pojačavati gov=A
+utišati|utišam|p|to turn down, quieten|p=utišavati gov=A
+isplatiti|isplatim|p|to pay out; to be worth it (se)|p=isplaćivati gov=A
+svratiti|svratim|p|to drop in|p=svraćati pp=-
+bežati|bežim|i|to flee|p=pobeći pp=- hr=bježati
+odustati|odustanem|p|to give up|p=odustajati pp=-
+valjati|valjam|i|to be good, be worth|pp=-
+razmatrati|razmatram|i|to examine, consider|p=razmotriti gov=A pp=-
+pretpostaviti|pretpostavim|p|to assume|p=pretpostavljati gov=A
+ispitivati|ispitujem|i|to investigate|p=ispitati gov=A pp=-
+preuzimati|preuzimam|i|to take on|p=preuzeti gov=A pp=-
+proveriti|proverim|p|to check|p=proveravati gov=A hr=provjeriti
+ponuditi|ponudim|p|to offer|p=nuditi gov=A
+sumirati|sumiram|b|to sum up|gov=A
+tresti|tresem|i|to shake|gov=A lm=tresao ls=tresl
+obavestiti|obavestim|p|to inform|p=obaveštavati gov=A hr=obavijestiti
+uporediti|uporedim|p|to compare|p=upoređivati gov=A hr=usporediti
+oprostiti|oprostim|p|to forgive|p=praštati gov=A
+iznositi|iznosim|i|to amount to; to carry out|gov=A pp=-
+izabrati|izaberem|p|to choose|p=birati gov=A lm=izabrao ls=izabral
+ubiti|ubijem|p|to kill|p=ubijati gov=A
+goreti|gorim|i|to burn|pp=- lm=goreo ls=gorel hr=gorjeti
+zagrejati|zagrejem|p|to heat up|p=zagrevati gov=A hr=zagrijati
+premazati|premažem|p|to spread, coat|p=premazivati gov=A
+kupati|kupam|i|to bathe, swim (se)|p=okupati
+poklanjati|poklanjam|i|to give away|p=pokloniti gov=A pp=-
+zapisati|zapišem|p|to write down|p=zapisivati gov=A
+preskočiti|preskočim|p|to skip, jump over|p=preskakati gov=A
+raširiti|raširim|p|to spread, stretch|p=širiti gov=A
+proveravati|proveravam|i|to check|p=proveriti gov=A pp=- hr=provjeravati
+nazdraviti|nazdravim|p|to toast|p=nazdravljati
+ozdraviti|ozdravim|p|to get well|p=ozdravljati pp=-
+ličiti|ličim|i|to resemble|pp=-
+plesati|plešem|i|to dance|p=otplesati
+ukrasti|ukradem|p|to steal|p=krasti gov=A lm=ukrao ls=ukral

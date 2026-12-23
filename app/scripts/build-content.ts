@@ -29,7 +29,7 @@ const strip = (s: string) => s.replace(/\{[^}]*\}/g, '')
 /** Annotated sentence, packed: [w, lemma, tag, ending, reason, glue, alternatives] */
 type Packed = { s: string; k: unknown[][]; p?: [number, number, string][] }
 const cache = new Map<string, Packed>()
-export function ann(text: string, where: string, quiet = false): Packed {
+function ann(text: string, where: string, quiet = false): Packed {
   text = text.trim()
   const hit = cache.get(text)
   if (hit) return hit
@@ -57,7 +57,7 @@ function rich(s: string, where: string): (string | Packed)[] {
   })
 }
 /** "(Ja) idem / Idem ja" → main answer and every accepted variant. */
-export function variants(s: string): string[] {
+function variants(s: string): string[] {
   const all: string[] = []
   for (const v of s.split(' / ')) {
     let list = [v.trim()]
@@ -79,7 +79,6 @@ interface Item { id: string; d: number; en: string; sr: Packed; alt?: string[]; 
 const lessons: any[] = []
 const texts: any[] = []
 const sentences: { sr: Packed; en: string; src: string }[] = []
-const ADDED: Record<string, string> = {}
 
 for (const file of ['a0', 'a1', 'a2', 'b1', 'b2', 'c1']) {
   if (!exists(`lessons/${file}.txt`)) continue
@@ -120,7 +119,8 @@ for (const file of ['a0', 'a1', 'a2', 'b1', 'b2', 'c1']) {
       if (f[4]) it.note = rich(f[4], where)
       L.items.push(it)
       sentences.push({ sr: it.sr, en: it.en, src: `l${L.n}` })
-    } else if (k === 'write') L.write = f[1]
+    } else if (k === 'pairs') L.pairs = { q: f[1], p: f[2].split(';').map((x) => x.split('=').map((y) => y.trim())) }
+    else if (k === 'write') L.write = f[1]
     else if (k === 'speak') L.speak = { p: f[1], sr: ann(f[2], where), en: f[3] }
     else if (k === 'life') L.life = f[1]
     else if (k === 'gen') L.gen = f[1].split(' ')
@@ -135,9 +135,8 @@ for (const L of lessons) {
   if (L.steps[0]?.k !== 'dia') problems.push(`L${L.n}: must open with a diagram`)
 }
 
-export { lx, problems, report, only, read, exists, rich, texts, sentences, lessons, out, root, strip, open, ADDED }
 const extra = path.join(import.meta.dirname, 'build-rest.ts')
-if (fs.existsSync(extra)) await (await import('./build-rest')).default()
+if (fs.existsSync(extra)) await (await import('./build-rest')).default({ ann, lessons, open, out, problems, read, rich, root, texts })
 
 console.log(`${lessons.length} lessons, ${texts.length} texts, ${nSent} sentences, ${nTok} words tagged, ${nUnsure} marked ambiguous`)
-if (problems.length) { console.log(`\n${problems.length} problems:`); console.log(problems.slice(0, 200).join('\n')) }
+if (problems.length) { console.log(`\n${problems.length} problems:`); console.log(problems.slice(0, 900).join('\n')) }

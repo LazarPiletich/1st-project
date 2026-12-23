@@ -1,0 +1,543 @@
+@ 73|verbal-nouns|B2|Glagolske imenice|Verbal nouns
+can|I can turn an action into a thing: čitanje, putovanje, učenje.
+field|navike i delatnosti
+words|čitanje pušenje učenje putovanje pitanje rešenje pisanje spavanje kupovina rad
+dia|chain|čita-|nje
+card|Verb to noun|Imperfective verbs give *-nje*: *čitati, čitanje; pušiti, pušenje; spavati, spavanje*. All neuter, all regular: *čitanja, čitanju, čitanjem*. English says "reading" and "smoking".
+ex|Pušenje je štetno.|Smoking is harmful.
+ex|Hvala na čekanju.|Thank you for waiting.
+card|After a preposition you need it|Where English says "after eating", Serbian needs either a noun or a clause: *posle ručavanja* sounds stiff, *posle ručka* or *pošto ručam* sounds human. *Pre spavanja* is perfectly normal.
+ex|Pijem čaj pre spavanja.|I drink tea before going to sleep.
+card|Results have their own words|Perfective verbs give the result: *rešenje, obećanje, pitanje, objašnjenje*. These have a normal plural and live as ordinary nouns.
+dia|cols|process:učenje;pisanje;putovanje|result:rešenje;obećanje;objašnjenje
+ex|Imam jedno rešenje.|I have one solution.
+text|Oglas|The advertisement
+>|Vuk je sam napisao oglas za školu.|Vuk wrote the advertisement for the school by himself.
+>Vuk|„Tražimo učitelja. Iskustvo: poželjno. Penjanje uz brdo: obavezno.|"Teacher wanted. Experience: desirable. Climbing uphill: compulsory.
+>Vuk|Nudimo: smeštaj, grejanje na drva i ćutanje planine.“|We offer: lodging, wood heating and the silence of the mountain."
+>Milica|Ćutanje planine? Ko će da se javi na to?|The silence of the mountain? Who'll reply to that?
+>|Javilo se četrdeset ljudi.|Forty people replied.
+>Milica|Izbor je tvoje mučenje, ne moje.|Choosing is your torment, not mine.
+>Vuk|Čitanje prijava traje duže od popravljanja krova.|Reading the applications takes longer than repairing the roof.
+q|Koliko ljudi se javilo?|How many people replied?|Četrdeset.|Četiri.|Niko.
+t|1|Smoking is forbidden.|Pušenje je zabranjeno. / Zabranjeno je pušenje.
+t|2|I read before going to sleep.|Čitam pre spavanja. / Pre spavanja čitam.
+t|2|Learning a language takes time.|Učenje jezika traje. / Za učenje jezika treba vremena. / Učenje jezika traži vreme. / Učenje jezika zahteva vreme.
+t|2|Thank you for your understanding.|Hvala na razumevanju. / Hvala vam na razumevanju.|*Hvala na* plus locative.
+t|3|His explanation was longer than the question.|Njegovo objašnjenje je bilo duže od pitanja. / Njegovo objašnjenje bilo je duže od pitanja.
+t|3|Instead of complaining, find a solution. (to a friend)|Umesto žaljenja, nađi rešenje. / Umesto da se žališ, nađi rešenje. / Umesto što se žališ, nađi rešenje.
+write|Write an advertisement for the least attractive job in the world, full of -nje nouns.
+speak|List what is forbidden, compulsory and recommended in your flat.|Pušenje je zabranjeno, spavanje obavezno, a kuvanje se preporučuje.|Smoking is forbidden, sleeping compulsory, and cooking is recommended.
+life|Name three hobbies as nouns: putovanje, čitanje, kuvanje.
+gen|vnoun
+
+@ 74|aorist|B2|Aorist u govoru|The aorist, alive and well
+can|I can understand and use odoh, rekoh, dođe and pade.
+field|brze radnje
+words|otići reći doći pasti videti ostati stići umreti pojesti nestati
+dia|time|otišao sam:line:I left, calmly|odoh:point:I'm off!
+card|One quick word|The aorist is a past without a helper: *odoh, reče, padosmo*. Endings: *-h, -, -, -smo, -ste, -še*. *Ja rekoh, on reče, oni rekoše*. Books use it to tell stories. The street uses it for speed.
+ex|Odoh ja, zdravo!|I'm off, bye!
+card|Just now, or any second|In speech it means "this very moment", even slightly in the future. *Odoh* is said while you are still putting on your shoes. *Pogibosmo!* means "we're done for!", said by someone alive. *Umreh od smeha.*
+dia|cols|ja:odoh;rekoh;vidoh|on:ode;reče;vide|oni:odoše;rekoše;videše
+ex|Ode voz!|There goes the train!
+card|Texting loves it|*Stigoh. Ne videh poruku. Zaspah.* Short, no auxiliary, no gender. Young people brought it back because it saves letters. You are not being old-fashioned.
+ex|Stigoh kući.|I just got home.
+text|Poruke|Messages
+>Jelena|Stiže li?|Did you get there?
+>Vuk|Stigoh. Umreh od hladnoće. Ode grejanje.|Just got here. Dying of cold. The heating's gone.
+>Jelena|Kako ode?|What do you mean, gone?
+>Vuk|Milan reče „popraviću“ i popravi ga.|Milan said "I'll fix it" and he fixed it.
+>Jelena|Jao. Ostadoste bez ičega?|Ouch. You were left with nothing?
+>Vuk|Ostadosmo sa rakijom. Preživesmo.|We were left with rakija. We survived.
+>Jelena|Odoh da spavam. Čuvaj se.|I'm off to sleep. Take care.
+>Vuk|Rekoh li ti da te volim?|Did I tell you that I love you?
+>Jelena|Sad reče.|You just did.
+q|Šta se pokvarilo?|What broke?|Grejanje.|Telefon.|Krov.
+t|1|I'm off! (one word, aorist)|Odoh! / Odoh ja!
+t|2|There goes the bus! (we just missed it)|Ode autobus! / Ode nam autobus!
+t|2|I just got home. (aorist, in a message)|Stigoh kući. / Upravo stigoh kući. / Stigoh.
+t|3|He said nothing and left. (as in a story, aorist)|Ne reče ništa i ode. / On ne reče ništa i ode. / Ništa ne reče i ode.
+t|3|We saw them, but they did not see us. (aorist)|Videsmo ih, ali oni nas ne videše. / Mi ih videsmo, ali oni nas ne videše. / Videsmo ih, ali nas oni ne videše. / Videsmo ih, a oni nas ne videše.
+t|2|I died laughing. (aorist)|Umreh od smeha. / Umreh od smejanja.
+write|Turn a real chat of yours into aorist: ten messages, no helper verbs.
+speak|Tell a joke with the aorist: Uđe čovek u kafanu...|Uđe čovek u kafanu, sede, popi kafu i ode bez reči.|A man walks into a kafana, sits down, drinks a coffee and leaves without a word.
+life|Announce your next exit with "Odoh!"
+gen|aorist
+
+@ 75|imperfect|B2|Imperfekat: prepoznavanje|The imperfect: recognition only
+can|I can recognise beše, bejah and govoraše in books and songs.
+field|stare priče
+words|biti imati kralj car zlatan selo bajka narod vila reka
+dia|time|govoraše:line:he used to say|reče:point:he said
+card|A museum tense|The imperfect paints duration in one word: *bejah, beše, behu; imađaše; govoraše*. Nobody says it, except in epics, prayers, fairy tales and jokes. Your only job is to recognise it.
+ex|Beše to davno.|That was long ago.
+card|What survived|*Beše* is still used in living talk: *Kako se beše zoveš?* means "what was your name again?" *Šta ono beše?* "What was it again?" It is worth learning for that alone.
+ex|Kako se ono beše zove?|What's it called again?
+card|Telling it from the aorist|Imperfective verb plus a long ending in *-še* or *-hu* points to the imperfect: *pevaše, pevahu*. The aorist is short and quick: *reče, dođe*.
+dia|cols|aorist: quick:reče;dođe;pade|imperfect: long:govoraše;iđaše;beše
+ex|Beše jednom jedan car.|Once upon a time there was an emperor.
+text|Bajka o učitelju|The tale of the teacher
+>|Radovan priča deci bajku.|Radovan is telling the children a fairy tale.
+>Radovan|Beše jednom jedan učitelj koji imaše tri đaka i nijedan dinar.|Once there was a teacher who had three pupils and not a single dinar.
+>Radovan|Reka beše hladna, put dug, a sneg do kolena.|The river was cold, the road long, and the snow knee-deep.
+>Radovan|Dođe car i reče: „Zatvori školu.“|The emperor came and said: "Close the school."
+>Radovan|A učitelj reče: „Dođite sutra. Danas učimo slovo Š{?}.“|And the teacher said: "Come tomorrow. Today we're learning the letter Š."
+>Dete|I šta je bilo?|And what happened?
+>Radovan|Car dođe sutra. Učili su slovo T{?}.|The emperor came the next day. They were learning the letter T.
+>Dete|A kako se beše zvao učitelj?|And what was the teacher's name again?
+>Radovan|Zvao se kao ova škola.|He was called the same as this school.
+q|Koliko đaka je imao učitelj?|How many pupils did the teacher have?|Tri.|Jednog.|Trideset.
+t|2|What was your name again? (friendly, with beše)|Kako se beše zoveš? / Kako se ono beše zoveš? / Kako se zoveš beše?
+t|2|Once upon a time there was an emperor. (with beše)|Beše jednom jedan car. / Jednom beše jedan car.
+t|2|What was it again? (with beše)|Šta ono beše? / Šta beše ono? / Šta to beše?
+t|3|Say it in normal modern Serbian: Beše dobar čovek.|Bio je dobar čovek. / Bio je to dobar čovek.
+t|3|Say it in normal modern Serbian: Oni pevahu celu noć.|Pevali su celu noć. / Oni su pevali celu noć. / Celu noć su pevali.
+t|3|Say it in normal modern Serbian: Imaše tri sina.|Imao je tri sina. / On je imao tri sina. / Imala je tri sina.
+write|Begin a fairy tale about your own family with Beše jednom...
+speak|Ask for a forgotten name, place and film title, all with beše.|Kako se beše zvao onaj film? Gde beše ona kafana?|What was that film called again? Where was that kafana again?
+life|Forget a name on purpose and ask: Kako se beše zoveš?
+gen|imperfect aorist
+
+@ 76|all-prepositions|B2|Svi predlozi po padežima|Every preposition by case
+can|I can pick the right case after any preposition.
+field|odnosi u prostoru i vremenu
+words|zbog radi uprkos prema između preko umesto osim tokom među
+dia|cols|G:od;do;iz;s;bez;kod;zbog;pored|D:k, ka;prema;uprkos|A:kroz;niz;uz;za|I:s;pred;nad;pod;među|L:o;po;pri
+card|The big map|Genitive has the largest army: *od, do, iz, bez, kod, zbog, radi, posle, pre, oko, pored, ispred, iza, između, umesto, osim, tokom, protiv, preko*. When unsure, genitive is the best bet.
+ex|Umesto kafe pijem čaj.|Instead of coffee I drink tea.
+card|Zbog is not radi|*Zbog* looks back at a cause: *zbog kiše*. *Radi* looks forward to a goal: *radi zdravlja*. *Uprkos* takes dative: *uprkos svemu*. In talk *zbog* does the work of both.
+dia|fork|Cause or goal?|yes:cause behind you: zbog kiše:G|no:goal ahead: radi zdravlja:G
+ex|Kasnimo zbog kiše.|We are late because of the rain.
+card|Four that switch|*U, na, za, pred, nad, pod, među* depend on motion. *S, sa* takes genitive for "off, down from": *sa stola*, and instrumental for company: *sa Anom*. *Za* takes accusative for "for", instrumental for "at": *za stolom*.
+dia|move|Skini sa stola:G|Sedi za stolom:I
+ex|Uprkos svemu, ostali su.|Despite everything, they stayed.
+text|Popis|The inventory
+>|Pred zimu Vuk pravi popis svega što imaju.|Ahead of winter Vuk makes an inventory of everything they have.
+>Vuk|Iza škole: drva do proleća. Ispod stepenica: krompir i miševi.|Behind the school: wood until spring. Under the stairs: potatoes and mice.
+>Vuk|Između prozora: slika Dušana. Pored nje: slika Garova.|Between the windows: a picture of Dušan. Next to it: a picture of Garov.
+>Milan|A nasuprot vratima?|And opposite the door?
+>Vuk|Klupa na kojoj ti sediš umesto da radiš.|The bench you sit on instead of working.
+>Milan|Sedim radi{=radi} zdravlja, a ne zbog lenjosti.|I sit for my health, not out of laziness.
+>Vuk|Uprkos svemu, imamo sve osim interneta.|Despite everything, we have everything except the internet.
+>Milan|Bez toga se živelo hiljadu godina.|People lived without that for a thousand years.
+q|Šta im nedostaje?|What are they missing?|Internet.|Drva.|Krompir.
+t|2|We are late because of the rain.|Kasnimo zbog kiše. / Zbog kiše kasnimo.
+t|2|Despite everything, I'm happy. (you, a man)|Uprkos svemu, srećan sam. / Srećan sam uprkos svemu. / Uprkos svemu sam srećan.|*Uprkos* is one of the few that take dative: *svemu*.
+t|2|Everyone except me knows that.|Svi osim mene to znaju. / To znaju svi osim mene. / Svi sem mene to znaju.
+t|2|Instead of coffee I drink tea.|Umesto kafe pijem čaj. / Pijem čaj umesto kafe.
+t|2|The bank is between the school and the park.|Banka je između škole i parka.|*Između* takes genitive, for both neighbours.
+t|3|Take the book off the table and put it under the chair. (to a friend)|Uzmi knjigu sa stola i stavi je pod stolicu. / Uzmi knjigu sa stola i stavi je ispod stolice. / Skini knjigu sa stola i stavi je pod stolicu. / Skini knjigu sa stola i stavi je ispod stolice.
+t|2|During the summer I live with my grandmother.|Tokom leta živim kod bake. / Preko leta živim kod bake. / Leti živim kod bake. / Tokom leta živim s bakom. / Tokom leta živim sa bakom.
+write|Describe a room using fifteen different prepositions.
+speak|Guide someone through a flat blindfolded.|Idi pored stola, između stolica, do prozora. Pazi, pred tobom je pas.|Go past the table, between the chairs, to the window. Careful, there's a dog in front of you.
+life|Pick five prepositions today and say each with a real noun in its case.
+gen|preps-all
+
+@ 77|idioms|B2|Idiomi|Idioms
+can|I can understand and use twenty everyday idioms.
+field|izreke
+words|glava nos ruka oko srce mačka džak voda zub jezik
+dia|cols|head:gubiti glavu;imati glavu na ramenima|nose:zabadati nos;vući za nos|hand:imati sreću u rukama;dići ruke
+card|Bodies tell stories|*Dići ruke od nečega*: give up. *Vući nekoga za nos*: lead someone on. *Zabadati nos*: be nosy. *Prsti da se poližu*: delicious. *Gubiti glavu*: panic, or fall in love.
+ex|Digao sam ruke od svega.|I gave up on everything.
+card|Animals and food|*Kupiti mačku u džaku*: buy a pig in a poke. *Praviti od muve slona*: make a mountain out of a molehill. *Pala mu sekira u med*: he struck gold. *Ispeći zanat*: learn a trade well.
+ex|Ne pravi{i2s} od muve slona.|Don't make an elephant out of a fly.
+card|How to use them|Cases inside an idiom stay frozen in place, but the verb moves: *digao je ruke, dižem ruke*. Don't stack them. One well-placed idiom is worth more than ten.
+dia|slots|Vučeš:-:you're pulling|me:A:me|za nos:A:by the nose
+ex|Vučeš me za nos.|You're pulling my leg.
+pairs|What does it mean?|dići ruke=to give up;vući za nos=to fool someone;zabadati nos=to be nosy;kupiti mačku u džaku=to buy without checking;praviti od muve slona=to exaggerate;pala sekira u med=to get very lucky;gubiti glavu=to panic;prsti da se poližu=delicious;držati jezik za zubima=to keep a secret;imati putera na glavi=to have something to hide;doći na svoje=to get what one deserves;biti na konju=to be in a good position;tražiti dlaku u jajetu=to nitpick;prosuti pamet=to say something foolish as if wise;kao grom iz vedra neba=out of the blue
+text|Sekira u med|The axe in the honey
+>|Stefanu je pala sekira u med. Dobio je veliki slučaj.|Stefan struck gold. He got a big case.
+>Stefan|Dižem ruke od malih klijenata.|I'm giving up on small clients.
+>Vuk|Mi smo tvoji mali klijenti.|We are your small clients.
+>Stefan|Vi ste porodica. Vama{Dp} ne naplaćujem, samo zabadam nos.|You're family. I don't charge you, I just stick my nose in.
+>Vuk|Nemoj da gubiš glavu. Jesi li pročitao ugovor?|Don't lose your head. Have you read the contract?
+>Stefan|Nisam još.|Not yet.
+>Vuk|Znači, kupio si mačku u džaku.|So you bought a cat in a sack.
+>|Stefan je pročitao ugovor. Mačka je bila velika.|Stefan read the contract. It was a big cat.
+q|Šta Stefan nije uradio?|What didn't Stefan do?|Nije pročitao ugovor.|Nije dobio slučaj.|Nije platio račun.
+t|2|Don't make a mountain out of a molehill. (idiom, to a friend)|Ne pravi{i2s} od muve slona{As}. / Nemoj da praviš od muve slona. / Nemoj praviti od muve slona.
+t|2|He gave up on everything. (idiom)|Digao je ruke od svega. / On je digao ruke od svega.
+t|2|You're pulling my leg! (idiom, to a friend)|Vučeš me za nos! / Ti me vučeš za nos!
+t|3|She struck gold. (idiom with an axe)|Pala joj je sekira u med. / Pala joj sekira u med. / Njoj je pala sekira u med.
+t|3|Did you buy a pig in a poke? (idiom, to a male friend)|Jesi li kupio mačku u džaku? / Da li si kupio mačku u džaku?
+t|2|Don't stick your nose into other people's things. (to a friend)|Ne zabadaj nos u tuđe stvari. / Nemoj da zabadaš nos u tuđe stvari. / Ne zabadaj nos u tuđa posla. / Nemoj zabadati nos u tuđe stvari.
+write|Write a short scene where four idioms are used correctly and one completely wrongly.
+speak|Explain an English idiom in Serbian, then offer a Serbian equivalent.|Na engleskom se kaže „praviti planinu“. Mi pravimo slona od muve.|In English you "make a mountain". We make an elephant out of a fly.
+life|Ask an older relative for their favourite saying and write it down.
+gen|pairs
+
+@ 78|collocations|B2|Kolokacije|Collocations: words that live together
+can|I can choose the verb a native would choose.
+field|glagol i imenica
+words|odluka greška pažnja korak briga utisak doneti voditi praviti skrenuti
+dia|hub|odluka|doneti:make|promeniti:change|odložiti:postpone|pogrešna:wrong|teška:hard
+card|The verb is not free|English makes decisions. Serbian *brings* them: *doneti odluku*. You don't make mistakes, you *build* them: *praviti greške*. You *lead* care: *voditi računa*. Learn noun and verb in one piece.
+ex|Doneo sam odluku.|I have made a decision.
+card|Ten that give you away|*Doneti odluku, obratiti pažnju, ostaviti utisak, voditi računa, postaviti pitanje, dati primer, praviti društvo, imati u vidu, doći do izražaja, steći iskustvo.* Not "napraviti odluku", not "platiti pažnju".
+ex|Obrati pažnju na put.|Pay attention to the road.
+card|Adjectives also choose|*Jaka kafa, jak čaj*, but *teška hrana*. *Gust saobraćaj*, thick traffic. *Duboko poštovanje. Gola istina. Mrtav umoran.*
+dia|cols|not:napraviti odluku;platiti pažnju;pitati pitanje|but:doneti odluku;obratiti pažnju;postaviti pitanje
+ex|Postavila je dobro pitanje.|She asked a good question.
+pairs|Choose the partner|doneti=odluku;obratiti=pažnju;postaviti=pitanje;voditi=računa;ostaviti=utisak;steći=iskustvo;dati=primer;praviti=greške;napraviti=korak;preuzeti=odgovornost;gust=saobraćaj;jaka=kafa;teška=hrana;zubna=pasta;hitna=pomoć
+text|Učiteljica|The teacher
+>|Posle četrdeset prijava, Vuk je doneo odluku.|After forty applications, Vuk made a decision.
+>Vuk|Ona je postavila najbolje pitanje na razgovoru.|She asked the best question at the interview.
+>Milica|Koje?|Which one?
+>Vuk|„Šta radite kad deca ne dođu?“|"What do you do when the children don't come?"
+>Milica|I šta si odgovorio?|And what did you answer?
+>Vuk|Da idemo po njih.|That we go and get them.
+>|Nova učiteljica je ostavila dobar utisak čak i na Milana.|The new teacher made a good impression even on Milan.
+>Milan|Vodi{i2s} računa o peći{=peć}. To je važnije od diplome.|She takes care of the stove. That's more important than a degree.
+q|Zašto je Vuk izabrao baš nju?|Why did Vuk choose her?|Zbog dobrog pitanja.|Zbog diplome.|Zbog iskustva.
+t|2|I made a decision. (you, a man)|Doneo sam odluku. / Ja sam doneo odluku.|*Doneti odluku*. A decision is brought, never made.
+t|2|Pay attention! (to a friend)|Obrati pažnju! / Pazi!
+t|2|She asked a question.|Postavila je pitanje. / Ona je postavila pitanje.
+t|2|Everybody makes mistakes.|Svi prave greške. / Svi greše. / Svako greši. / Svako pravi greške.
+t|2|Take care of yourself. (to a friend, with "računa")|Vodi{i2s} računa o sebi. / Vodi{i2s} računa.
+t|3|He made a good impression on my parents.|Ostavio je dobar utisak na moje roditelje. / On je ostavio dobar utisak na moje roditelje.
+write|Write about a decision that cost you something. Use six collocations from this lesson.
+speak|Give advice to someone starting a business.|Vodi{i2s} računa o novcu, ne pravi dugove i postavljaj pitanja.|Look after the money, don't run up debts and ask questions.
+life|Catch one English-shaped phrase in your Serbian and find its real partner verb.
+gen|pairs
+
+@ 79|slang|B2|Sleng|Slang
+can|I can understand a conversation between friends in Belgrade.
+field|ulica
+words|brat lik kul ekipa gajba keva ćale cimati blejati kapirati
+dia|scale|novac:standard|pare:everyday|lova:slang|kinta:deep slang
+card|The basics|*Brate, bre, matori, tebra* open sentences. *Lik* is a guy, *riba* a girl, a bit rude. *Gajba* flat, *keva* mum, *ćale* dad, *lova* money, *klopa* food, *cirka* booze, *ekipa* the gang.
+ex|Gde si, brate, šta ima?|Hey bro, what's up?
+card|Šatrovački|Belgrade flips syllables: *brate, tebra; pivo, vopi; dobro, brodo; žena, nažê*. You need to hear it, not speak it. If you use three flipped words in one sentence, everyone knows you learned them yesterday.
+dia|cols|normal:brate;pivo;dobro;para|flipped:tebra;vopi;brodo;rapa
+card|Verbs of the street|*Blejati*: hang out. *Cimati*: bother or call. *Smarati*: bore. *Kapirati*: get it. *Iskulirati*: ignore. *Provaliti*: figure out. *Ne cimaj se* means don't bother.
+ex|Blejimo kod mene na gajbi.|We're hanging out at my place.
+ex|Ne smaraj, brate.|Don't be a pain, bro.
+pairs|What does it mean?|gajba=flat;keva=mum;ćale=dad;lova=money;klopa=food;lik=guy;ekipa=group of friends;blejati=to hang out;smarati=to bore;cimati=to bother;kapirati=to understand;iskulirati=to ignore;provaliti=to figure out;tebra=brother;vopi=beer;ludilo=awesome;bedak=a bummer;žešće=seriously, very
+text|Bleja|Hanging out
+>Stefan|Gde si, matori? Dođi do gajbe, ekipa je tu.|Hey, man. Come over to my place, the gang's here.
+>Vuk|Ima li klope?|Is there any food?
+>Stefan|Ima. Keva je pravila sarmu, žešću.|There is. My mum made sarma, serious stuff.
+>Vuk|A ko je sve tu?|And who's there?
+>Stefan|Onaj lik iz opštine. Čuvar. Kapiraš?|That guy from the municipality. The guard. You get it?
+>Vuk|Ozbiljno?|Seriously?
+>Stefan|Brate, čovek je ludilo. Smara samo kad priča o arhivi.|Bro, the man's awesome. He's only boring when he talks about the archive.
+>Vuk|Stižem. Da ponesem nešto?|On my way. Should I bring something?
+>Stefan|Ponesi samo sebe, ne cimaj se.|Just bring yourself, don't bother.
+q|Šta je Stefanova mama napravila?|What did Stefan's mum make?|Sarmu.|Pitu.|Burek.
+t|2|We're hanging out at my place. (slang)|Blejimo kod mene. / Blejimo na gajbi. / Blejimo kod mene na gajbi. / Blejimo na mojoj gajbi.
+t|2|I don't get it. (slang)|Ne kapiram. / Ja ne kapiram.
+t|2|Don't be a pain! (slang, to a friend)|Ne smaraj! / Nemoj da smaraš! / Nemoj smarati!
+t|2|I have no money. (slang)|Nemam love{=lova}. / Nemam lovu. / Nemam kinte. / Nemam kintu.
+t|3|Now to a professor: Ćale mi je lik koji nikad nema lovu.|Moj otac je čovek koji nikad nema novca. / Moj otac je čovek koji nikad nema novac. / Moj otac je čovek koji nikada nema novca. / Moj otac nikad nema novca.
+t|3|Now to a professor: Ne kapiram, što me smarate?|Ne razumem, zašto me gnjavite? / Ne razumem zašto me gnjavite. / Izvinite, ne razumem zašto me zadržavate. / Ne razumem zašto mi dosađujete. / Ne razumem, zašto mi dosađujete?
+write|Write the same invitation twice: to the gang and to a colleague of your father's.
+speak|Tell what you did last night in slang, then retell it to your grandmother.|Blejali smo na gajbi do tri. Bako, sedeli smo kod druga i razgovarali.|We hung out at the flat till three. Grandma, we sat at a friend's and talked.
+life|Watch five minutes of a Belgrade podcast and note three words you can't find in a dictionary.
+gen|pairs register
+
+@ 80|formal|B2|Formalni registar|Formal register
+can|I can sound educated without sounding like a form.
+field|zvaničan govor
+words|poštovani izraziti zahvalnost povodom ukoliko međutim naime stoga predložiti obavestiti
+dia|scale|ako:everyday|ukoliko:formal|u slučaju da:official
+card|Upgrade the connectors|*Ako, ukoliko; zato, stoga; ali, međutim; jer, budući da; o, u vezi sa*. One upgrade per sentence is elegant, three is a parody.
+ex|Ukoliko imate pitanja, javite se.|If you have questions, get in touch.
+card|Upgrade the verbs|*Reći, navesti; dati, uručiti; pitati, uputiti pitanje; pomoći, pružiti pomoć; kupiti, nabaviti*. Office language stretches one verb into verb plus noun. Know it, but don't overdo it.
+dia|cols|spoken:reći;pomoći;zvati;treba|formal:navesti;pružiti pomoć;obratiti se;potrebno je
+ex|Obraćam vam se povodom oglasa.|I am writing to you regarding the advertisement.
+card|Politeness by distance|Conditional, *Vi* with a capital in letters, passives and *molim*. *Bio bih vam zahvalan ukoliko biste...* is the top floor. *Zamolio bih vas da...* is the comfortable middle.
+ex|Bio bih vam zahvalan na odgovoru.|I would be grateful for your answer.
+pairs|Match everyday and formal|ako=ukoliko;zato=stoga;ali=međutim;jer=budući da;reći=navesti;dati=uručiti;pomoći=pružiti pomoć;javiti=obavestiti;posle=nakon;za=namenjen;treba=potrebno je;sad=trenutno;tražiti=zahtevati;početak=uvod;kraj=zaključak
+text|Govor u opštini|A speech at the municipality
+>|Predsednik opštine je došao na otvaranje.|The mayor came to the opening.
+>Predsednik|Poštovani građani, poštovana gospodo, dragi đaci!|Dear citizens, ladies and gentlemen, dear pupils!
+>Predsednik|Povodom otvaranja škole želim da izrazim zahvalnost svima{Dp}.|On the occasion of the opening of the school I wish to express my gratitude to everyone.
+>Predsednik|Opština je, naime, od početka pružala podršku ovom projektu.|The municipality has, namely, supported this project from the start.
+>|Vuk i Jelena su se pogledali. Čuvar iz podruma je kašljao.|Vuk and Jelena looked at each other. The guard from the basement coughed.
+>Predsednik|Stoga verujem da će saradnja biti nastavljena.|I therefore believe that the cooperation will be continued.
+>Milan|Šta je rekao?|What did he say?
+>Mira|Da je pomagao.|That he helped.
+>Milan|A, znači, to je taj formalni jezik.|Ah, so that's this formal language.
+q|Ko je kašljao?|Who coughed?|Čuvar.|Milan.|Predsednik.
+t|2|If you have questions, contact us. (formal)|Ukoliko imate pitanja, obratite nam se. / Ukoliko imate pitanja, javite nam se. / Ako imate pitanja, obratite nam se.
+t|2|I am writing to you regarding the advertisement. (formal)|Obraćam vam se povodom oglasa. / Pišem vam povodom oglasa. / Obraćam Vam se povodom oglasa. / Pišem vam u vezi sa oglasom. / Obraćam vam se u vezi sa oglasom.
+t|3|I would be grateful if you answered by Friday. (formal; you, a man)|Bio bih vam zahvalan{Ns} ukoliko biste odgovorili do petka. / Bio bih vam zahvalan ako biste odgovorili do petka. / Bio bih Vam zahvalan ukoliko biste odgovorili do petka. / Bio bih vam zahvalan kada biste odgovorili do petka.
+t|3|However, we do not have enough time.|Međutim, nemamo dovoljno vremena. / Mi, međutim, nemamo dovoljno vremena. / Nemamo, međutim, dovoljno vremena.
+t|2|I want to express my gratitude to everyone.|Želim da izrazim zahvalnost svima{Dp}. / Želim svima da izrazim zahvalnost. / Želim da svima izrazim zahvalnost.
+t|3|Say it simply, as to a friend: Ukoliko ste u mogućnosti, molim Vas da pružite pomoć.|Ako možeš, pomozi mi. / Ako možeš, pomozi. / Ako možeš, molim te pomozi mi. / Pomozi mi ako možeš.
+write|Write a complaint to a company: polite, precise, and with a clear request at the end.
+speak|Give a one-minute speech of thanks in formal Serbian.|Dame{Vp} i gospodo, zahvaljujem vam na podršci i poverenju.|Ladies and gentlemen, I thank you for your support and trust.
+life|Rewrite one of your messages as if you were sending it to a minister.
+gen|pairs register
+
+@ 81|swearing|B2|Psovke: razumevanje|Swearing: understanding it
+can|I can tell a joke from a threat, and swear softly without shocking anyone.
+field|emocije i ton
+words|psovka bes vrag dođavola sranje budala ton uvreda šala
+dia|scale|Au, bre:mild|Dođavola:annoyed|Sranje:vulgar|psovka na majku:stop
+card|Why you need this|Serbian swears richly and often, mostly out of habit. You need to understand it, not perform it. From a heritage speaker a heavy swear word sounds twice as loud, because people hear every word you choose.
+ex|Pusti ga, ljut je.|Let him be, he's angry.
+card|Tone is grammar|The same verb between friends is a comma, between strangers it is a fight. Listen for three things: who it is aimed at, whether the mother is mentioned, and whether anyone is laughing.
+dia|fork|Is everyone laughing?|yes:it's punctuation|no:step back, say: Nema problema
+ex|Nije mislio ozbiljno.|He didn't mean it seriously.
+card|Soft versions that work|*Dođavola, bestraga, sto mu gromova, jao meni, ma daj, pobogu, idi begaj, nosi se.* All of these are usable in front of a grandmother. She'll use stronger ones.
+ex|Ma daj, pobogu!|Oh come on, for heaven's sake!
+pairs|How strong is it, or what does it mean?|dođavola=damn, mild;ma daj=come on, harmless;pobogu=for heaven's sake;nosi se=get lost, rude;budala=fool, insult;sranje=crap, vulgar;sto mu gromova=old-fashioned, comic;bestraga=to hell, mild;idi begaj=get out of here, joking;majke mi=I swear, cross my heart;jao meni=poor me;baš me briga=I don't care
+text|Milan i ekser|Milan and the nail
+>|Milan je udario čekićem po prstu.|Milan hit his finger with a hammer.
+>|Rekao je rečenicu od jedanaest reči. Jedna je bila „ekser“.|He said a sentence of eleven words. One was "nail".
+>|Deca su ćutala. Učiteljica je podigla ruku.|The children went silent. The teacher raised her hand.
+>Učiteljica|Gospodine Milane, danas učimo rečenice sa „bih“.|Mr Milan, today we're learning sentences with "would".
+>Milan|Ja bih, dakle... udario taj ekser još jednom.|I would, then... hit that nail once more.
+>Dete|A šta znači ona prva rečenica?|And what does that first sentence mean?
+>Radovan|To je stari dijalekat, dušo. Izumire.|That's an old dialect, sweetheart. It's dying out.
+>|Milan se smejao dok ga prst nije opet zaboleo.|Milan laughed until his finger hurt again.
+q|Šta je Milan udario?|What did Milan hit?|Prst.|Sto.|Psa.
+t|1|Oh come on! (mild)|Ma daj! / Ma, daj!
+t|2|He didn't mean it seriously.|Nije mislio ozbiljno. / Nije to mislio ozbiljno. / Nije ozbiljno mislio. / On nije mislio ozbiljno.
+t|2|I don't care. (colloquial, with briga)|Baš me briga. / Briga me. / Nije me briga.|*Briga* takes the person in accusative: *me, te, ga*.
+t|2|I swear! (colloquial, with "mother")|Majke{Gs} mi! / Majke mi moje!
+t|3|Don't swear in front of the children! (to a friend)|Ne psuj pred decom! / Nemoj da psuješ pred decom! / Nemoj psovati pred decom!
+t|2|I apologise, I overreacted. (you, a man)|Izvinjavam se, preterao sam. / Izvini, preterao sam. / Izvinite, preterao sam.
+write|Rewrite an angry message so that it stays angry but could be read by your grandmother.
+speak|React to three disasters: you missed the train, you broke a glass, your phone is dead.|Jao meni! Ma ne mogu da verujem! Dođavola i telefon!|Poor me! I can't believe it! Damn this phone!
+life|Listen to how your family softens swear words and learn one version.
+gen|pairs
+
+@ 82|accents|B2|Četiri akcenta|The four pitch accents
+can|I can hear the difference between grȁd and grȃd and know the rules.
+field|izgovor
+words|grad luk žena ruka kuća voda kupiti pas noga selo
+dia|accent|kȕća:short falling|žèna:short rising|grȃd:long falling|rúka:long rising
+card|Two questions|Is the stressed vowel short or long? Does the voice fall or rise? That gives four accents. You make them already without knowing. This lesson gives names to what your ear does.
+ex|Ruka me boli.|My arm hurts.
+card|Pairs that matter|*grȁd* is hail, *grȃd* is city. *lȕk* is an onion, *lȗk* a bow. *kȕpiti* is to gather, *kúpiti* to buy. *pȁs* is a dog, *pȃs* is a belt. Context saves you, but Serbs hear it.
+dia|cols|short:grȁd = hail;lȕk = onion;pȁs = dog|long:grȃd = city;lȗk = bow;pȃs = belt
+card|Three rules to keep|The last syllable of a longer word is never stressed. Falling accents live only on the first syllable. And after the stress a vowel may stay long: that is why *žena* in *pet žēnā* sounds different from *žena*.
+ex|Znam pet žena.|I know five women.
+pairs|Which meaning?|grȁd=hail;grȃd=city;lȕk=onion;lȗk=bow, arch;pȁs=dog;pȃs=belt;kȕpiti=to gather;kúpiti=to buy
+text|Učiteljica i glas|The teacher and the voice
+>Učiteljica|Vuče, vi govorite lepo. Ali reč „televizor“ govorite kao da žurite.|Vuk, you speak beautifully. But you say "televizor" as if you were in a hurry.
+>Vuk|Tako je govorila moja mama.|That's how my mother said it.
+>Učiteljica|Mama je sigurno iz istočne Srbije.|Your mum must be from eastern Serbia.
+>Vuk|Baka jeste. Kako ste znali?|My grandmother is. How did you know?
+>Učiteljica|Po naglasku. Naglasak je mapa.|From the accent. An accent is a map.
+>Vuk|A šta kaže moja mapa?|And what does my map say?
+>Učiteljica|Beograd, pa avion, pa kuhinja vaše bake.|Belgrade, then a plane, then your grandmother's kitchen.
+>|Vuk je prvi put poželeo da ne izgubi naglasak.|For the first time Vuk wished not to lose his accent.
+q|Šta je naglasak, po učiteljici?|What is an accent, according to the teacher?|Mapa.|Greška.|Pesma.
+t|2|Accent is a map.|Naglasak je mapa. / Akcenat je mapa.
+t|2|Hail fell in the city.|U gradu je pao grad. / Pao je grad u gradu. / Grad je pao u gradu. / U gradu je padao grad.|Two *grad* in one sentence: short is the hail, long is the city.
+t|2|The dog has no belt.|Pas nema pas. / Pas nema kaiš. / Pas nema pojas.
+t|3|I recognised her by her voice. (you, a man)|Prepoznao sam je po glasu. / Po glasu sam je prepoznao.
+t|2|You speak beautifully. (polite)|Govorite lepo. / Vi govorite lepo. / Lepo govorite. / Vi lepo govorite.
+t|3|People from different regions pronounce the same word differently.|Ljudi iz različitih krajeva različito izgovaraju istu reč. / Ljudi iz različitih krajeva izgovaraju istu reč različito. / Ljudi iz različitih krajeva istu reč izgovaraju različito.
+write|Describe the voices of three people in your family.
+speak|Record these four words, then listen: kuća, žena, grad, ruka. Which one rises?|Kuća, žena, grad, ruka.|House, woman, city, arm.
+life|Listen to one older relative and note a word they stress differently from TV.
+gen|pairs
+
+@ 83|news|B2|Vesti|The language of the news
+can|I can read a news article and see what it doesn't say.
+field|mediji
+words|vest izvor vlada izjaviti navodno prema saopštiti sudar poplava štrajk
+dia|chain|naslov|izvor|činjenica|izjava|pozadina
+card|Headlines drop words|The helper vanishes: *Uhapšen lopov. Poskupeo hleb. Otvorena škola.* Add *je* back and you have a sentence: *Uhapšen je lopov.* Titles are passive and perfective.
+ex|Poskupeo je hleb.|Bread has become more expensive.
+card|Who says so?|*Prema rečima*, *kako navodi*, *kako saznajemo*, *navodno*, *izjavio je*, *saopštila je policija*. *Navodno* means "allegedly": the paper is stepping back from the claim.
+dia|scale|navodno:rumour|prema izvorima:someone said|saopštila je policija:official
+ex|Policija je saopštila da nema povređenih.|The police announced there are no injured.
+card|Vocabulary that repeats|*Vlada, skupština, ministar, izbori, štrajk, protest, sudar, požar, poplava, povređeni, poginuli, osumnjičeni.* Fifty words cover most front pages.
+pairs|What does it mean?|navodno=allegedly;izjaviti=to state;saopštiti=to announce;vlada=government;skupština=parliament;izbori=elections;osumnjičeni=the suspect;povređeni=the injured;požar=fire;poplava=flood;sudar=collision;štrajk=strike;poskupeti=to go up in price;izvor=source;uhapsiti=to arrest
+ex|Izbori su u nedelju.|The elections are on Sunday.
+text|Škola na planini|A school on the mountain
+>|Na Tari otvorena najmanja škola u Srbiji|Smallest school in Serbia opens on Tara
+>|U selu na Tari juče je, posle više od trideset godina, ponovo otvorena škola.|In a village on Tara a school was reopened yesterday after more than thirty years.
+>|Prema rečima meštana, zgradu je kupio učitelj Dušan zajedno sa selom.|According to the locals, the building was bought by the teacher Dušan together with the village.
+>|„Nismo tražili pomoć, samo decu“, izjavio je Milan, jedan od osnivača.|"We didn't ask for help, only for children," said Milan, one of the founders.
+>|Opština je saopštila da je projekat podržala od početka.|The municipality announced that it had supported the project from the start.
+>|Navodno, lokalna firma je ranije htela da na istom mestu napravi hotel.|Allegedly, a local company had earlier wanted to build a hotel on the same spot.
+>|Školu trenutno pohađa pet đaka i jedan pas.|The school is currently attended by five pupils and one dog.
+q|Koliko đaka pohađa školu?|How many pupils attend the school?|Pet.|Tri.|Trideset.
+t|2|Make it a full sentence: Otvorena nova bolnica.|Otvorena je nova bolnica. / Nova bolnica je otvorena.|Headlines swallow *je*. Put it back in second place.
+t|2|Bread has gone up in price.|Poskupeo je hleb. / Hleb je poskupeo.
+t|2|According to the police, nobody was injured.|Prema rečima policije, niko nije povređen. / Prema policiji, niko nije povređen. / Prema navodima policije, niko nije povređen.
+t|3|The minister stated that the elections would be held in spring.|Ministar je izjavio da će izbori biti održani{Np} na proleće. / Ministar je izjavio da će izbori biti na proleće. / Ministar je izjavio da će se izbori održati na proleće. / Ministar je izjavio da će izbori biti održani u proleće.
+t|2|Allegedly, he knew everything.|Navodno, on je znao sve. / Navodno je sve znao. / Navodno je znao sve. / On je navodno sve znao.
+t|3|There was a collision on the highway this morning.|Jutros se na auto-putu dogodio sudar. / Jutros je na auto-putu bio sudar. / Jutros se dogodio sudar na auto-putu. / Na auto-putu se jutros dogodio sudar.
+write|Write a news report about yesterday in your home, with a headline, a source and one "navodno".
+speak|Read the evening news about your own day, in a newsreader's voice.|Dobro veče. Prema rečima komšija, večera je i danas zakasnila.|Good evening. According to the neighbours, dinner was late again today.
+life|Read one headline a day this week and put the missing je back.
+gen|pairs passive
+
+@ 84|letters-cv|B2|Formalno pismo i biografija|Formal letters and the CV
+can|I can apply for a job in writing.
+field|konkurs
+words|biografija iskustvo obrazovanje veština prijava poštovanje preporuka diploma jezik radni
+dia|chain|Poštovani,|razlog|iskustvo|molba|S poštovanjem,
+card|The frame|Open with *Poštovani* or *Poštovana gospođo Ilić*, followed by a comma, and start the next line with a small letter or a capital, both are seen. Close with *S poštovanjem* and your name. No "Dragi" to people you don't know.
+ex|S poštovanjem, Vuk.|Yours sincerely, Vuk.
+card|Four sentences are enough|*Prijavljujem se za radno mesto... Imam pet godina iskustva u... Posebno me zanima... Stojim vam na raspolaganju za razgovor.* Verbs, not adjectives. Numbers, not praise.
+ex|Prijavljujem se za radno mesto vozača.|I am applying for the position of driver.
+card|The CV in nouns|A CV avoids *ja* and avoids verbs: *vođenje tima, izrada izveštaja, rad sa klijentima*. This is where your verbal nouns earn their living. *Maternji jezik, engleski: tečno.*
+dia|cols|not:Ja sam vodio tim;Ja znam engleski|but:Vođenje tima;Engleski: tečno
+ex|Govorim tečno engleski i srpski.|I speak English and Serbian fluently.
+pairs|What does it mean?|radna biografija=CV;propratno pismo=cover letter;radno iskustvo=work experience;obrazovanje=education;veštine=skills;preporuka=reference;maternji jezik=native language;stojim na raspolaganju=I am available;u prilogu=attached;radno mesto=position;probni rad=trial period;stalni posao=permanent job
+text|Prijava|The application
+>|Vuk piše firmi „Most“.|Vuk is writing to the company "Most".
+>Vuk|„Poštovana gospođo, javljam se na vaš konkurs za urednika.|"Dear Madam, I am responding to your opening for an editor.
+>Vuk|Imam osam godina iskustva i govorim dva jezika, a treći učim.|I have eight years of experience and speak two languages, and I'm learning a third.
+>Vuk|U prilogu šaljem biografiju. Stojim vam na raspolaganju za razgovor.|I'm attaching my CV. I am available for an interview.
+>Vuk|S poštovanjem.“|Yours sincerely."
+>Jelena|Treći jezik? Koji{Ns}?|A third language? Which one?
+>Vuk|Srpski. Pravi. Sa svih sedam padeža.|Serbian. The real one. With all seven cases.
+>Jelena|Napiši to. To će da zapamte.|Write that. They'll remember that.
+q|Za koji posao se Vuk javlja?|What job is Vuk applying for?|Za urednika.|Za učitelja.|Za vozača.
+t|2|I am applying for the position of teacher. (you, a man)|Prijavljujem se za radno mesto učitelja. / Prijavljujem se za mesto učitelja. / Prijavljujem se za posao učitelja. / Prijavljujem se za radno mesto nastavnika.
+t|2|I am attaching my CV. (formal)|U prilogu šaljem biografiju. / U prilogu vam šaljem biografiju. / U prilogu šaljem radnu biografiju. / U prilogu vam šaljem svoju biografiju. / U prilogu šaljem svoju biografiju. / U prilogu vam šaljem radnu biografiju.
+t|2|I have eight years of experience in working with children.|Imam osam godina iskustva u radu sa decom. / Imam osam godina iskustva u radu s decom.
+t|1|Yours sincerely|S poštovanjem / Sa poštovanjem
+t|3|I look forward to your reply. (formal; "radovati se")|Radujem se vašem odgovoru. / Radujem se Vašem odgovoru.|*Radovati se* takes dative: *odgovoru*.
+t|2|She speaks German fluently.|Tečno govori nemački. / Ona tečno govori nemački. / Govori tečno nemački. / Ona govori tečno nemački. / Govori nemački tečno. / Ona govori nemački tečno.
+write|Write your real one-page CV in Serbian and a cover letter of six sentences.
+speak|Introduce yourself at an interview in one minute.|Radim već osam godina kao urednik. Volim precizan rad i kratke sastanke.|I've been working as an editor for eight years. I like precise work and short meetings.
+life|Put one line of Serbian in your real CV.
+gen|formulas-work
+
+@ 85|medical-docs|B2|Medicinska dokumentacija|Medical documents
+can|I can read a discharge letter and know what to ask.
+field|nalazi
+words|nalaz dijagnoza terapija uput bolnica krv snimak operacija kontrola alergija
+dia|chain|uput|pregled|nalaz|dijagnoza|terapija|kontrola
+card|The papers|*Uput* is the referral, *nalaz* the findings or test result, *otpusna lista* the discharge letter, *izveštaj lekara specijaliste* the specialist's report, *terapija* what you take and how. *Dg.* is the diagnosis, *Th.* the therapy.
+ex|Nalaz je uredan.|The result is normal.
+card|Words that hide good news|*Uredan nalaz* does not mean tidy: it means normal. *Bez osobitosti*: nothing unusual. *Stanje stabilno. Negativan* is usually good. *Povišen* is raised, *snižen* lowered.
+dia|cols|good:uredan;bez osobitosti;negativan;stabilno|ask:povišen;suspektno;hitno;kontrola
+ex|Pritisak je povišen.|The blood pressure is raised.
+card|Questions to ask|*Šta to znači? Je li ozbiljno? Šta mogu da jedem? Koliko dugo da pijem lek? Kad da dođem na kontrolu? Možete li to da mi napišete?* The last one is the best.
+ex|Možete li to da mi napišete?|Could you write that down for me?
+pairs|What does it mean?|uput=referral;nalaz=test result;otpusna lista=discharge letter;uredan nalaz=normal result;povišen=raised;snižen=lowered;bez osobitosti=nothing unusual;krvna slika=blood count;snimak=scan, X-ray;kontrola=check-up;zakazati=to book an appointment;vaditi krv=to have blood taken;pritisak=blood pressure;našte srca=on an empty stomach;hitna pomoć=emergency service
+text|Otpusna lista|The discharge letter
+>|Milan je ležao tri dana u bolnici. Mira čita papir naglas.|Milan spent three days in hospital. Mira is reading the paper aloud.
+>Mira|„Pacijent primljen zbog bola u grudima. Nalaz krvi uredan{Ns}.“|"Patient admitted due to chest pain. Blood results normal."
+>Milan|Naravno da je uredan. Ja sam uredan čovek.|Of course it's tidy. I'm a tidy man.
+>Mira|„Preporučuje se mirovanje i lagana hrana.“|"Rest and light food are recommended."
+>Milan|Piše li nešto o slanini?|Does it say anything about bacon?
+>Mira|Piše „kontrola za mesec dana“. I dole, rukom: „Bez slanine.“|It says "check-up in a month". And below, by hand: "No bacon."
+>Milan|To si ti dopisala.|You added that.
+>Mira|Dokaži.|Prove it.
+q|Kad Milan ide na kontrolu?|When does Milan go for his check-up?|Za mesec dana.|Sutra.|Za tri dana.
+t|2|The result is normal. (test result)|Nalaz je uredan. / Rezultat je uredan. / Nalaz je dobar. / Nalaz je normalan.
+t|2|Could you write that down for me? (polite)|Možete li to da mi napišete? / Možete li da mi to napišete? / Da li biste mi to napisali? / Možete li mi to napisati? / Da li možete to da mi napišete?
+t|2|How long do I have to take this medicine?|Koliko dugo moram da pijem ovaj lek? / Koliko dugo treba da pijem ovaj lek? / Koliko dugo da pijem ovaj lek? / Koliko moram da pijem ovaj lek?
+t|3|He was admitted to hospital because of chest pain.|Primljen je u bolnicu zbog bola u grudima. / Primljen je u bolnicu zbog bolova u grudima. / Primili su ga u bolnicu zbog bola u grudima. / Primili su ga u bolnicu zbog bolova u grudima.
+t|3|Come for a check-up in ten days. (polite)|Dođite na kontrolu za deset dana. / Dođite za deset dana na kontrolu.
+t|2|Is it serious, doctor? (to a female doctor)|Je li ozbiljno, doktorka? / Da li je ozbiljno, doktorka? / Je l' ozbiljno, doktorka? / Je li to ozbiljno, doktorka? / Da li je to ozbiljno, doktorka?
+write|Write a clear summary of an illness, as if for a doctor who has two minutes.
+speak|Explain an imaginary test result to a worried relative.|Nalaz je dobar. Samo je šećer malo povišen, pa manje kolača.|The result is good. Only the sugar is slightly raised, so fewer cakes.
+life|Learn how to say your blood type and any allergy in Serbian. It is worth it.
+gen|pairs formulas-doctor
+
+@ 86|legal-docs|B2|Pravna dokumentacija|Legal documents
+can|I can read a contract and find the sentence that matters.
+field|ugovori
+words|ugovor član strana potpis rok obaveza pravo vlasnik zakup overiti
+dia|chain|strane|predmet|cena|rokovi|raskid|potpisi
+card|How a contract talks|*Ugovorne strane su saglasne da... Zakupac se obavezuje da... U slučaju spora nadležan je sud u...* Present tense, third person, nobody is called *ja*. *Zakupac* rents, *zakupodavac* owns. Read those two words slowly.
+ex|Zakupac se obavezuje da plaća zakup.|The tenant undertakes to pay the rent.
+card|Dangerous little words|*Osim ako, najkasnije do, bez obzira na, u roku od, prećutno se produžava*. The last one means it renews by itself. *Unazad* means backwards in time. Always look for *raskid*: how do I get out?
+dia|cols|deadline:najkasnije do;u roku od|exception:osim ako;izuzev|exit:raskid;otkazni rok
+ex|Otkazni rok je mesec dana.|The notice period is one month.
+card|Notary and stamp|*Overiti potpis* means to have a signature certified by a *javni beležnik*, a notary. *Punomoćje* is power of attorney: someone signs for you while you are abroad. Useful for every heritage family with a house nobody has registered.
+ex|Treba da overim potpis.|I need to have my signature certified.
+pairs|What does it mean?|ugovor=contract;zakupac=tenant;zakupodavac=landlord;kupac=buyer;prodavac=seller;raskid=termination;otkazni rok=notice period;punomoćje=power of attorney;javni beležnik=notary;overiti=to certify;nadležan sud=competent court;u roku od=within;najkasnije do=no later than;bez obzira na=regardless of;nasledstvo=inheritance
+text|Ugovor za deset dinara|A contract for ten dinars
+>|Vlasnici daju školu selu u zakup. Stefan čita.|The owners are leasing the school to the village. Stefan reads.
+>Stefan|„Član 1. Vlasnici daju zgradu u zakup na sto godina.|"Article 1. The owners lease the building for a hundred years.
+>Stefan|Član 2. Zakup iznosi deset dinara i jednu flašu godišnje.|Article 2. The rent is ten dinars and one bottle a year.
+>Stefan|Član 3. Zakupac se obavezuje da škola radi dok ima makar jedno dete.“|Article 3. The tenant undertakes that the school will operate as long as there is even one child."
+>Radovan|A ako nema nijedno?|And if there are none?
+>Stefan|„Član 4. U tom slučaju čeka se.“|"Article 4. In that case, one waits."
+>|Mira je potpisala prva. Radovan je potpisao latinicom, pa ćirilicom, za svaki slučaj.|Mira signed first. Radovan signed in Latin script, then in Cyrillic, just in case.
+q|Koliko godina traje zakup?|How many years does the lease last?|Sto.|Deset.|Jednu.
+t|2|The notice period is one month.|Otkazni rok je mesec dana. / Otkazni rok je jedan mesec. / Otkazni rok iznosi mesec dana.
+t|2|I need to have my signature certified.|Treba da overim potpis. / Moram da overim potpis. / Treba mi overa potpisa.
+t|3|The tenant undertakes to pay the rent by the fifth of the month.|Zakupac se obavezuje da plaća zakup do petog u mesecu. / Zakupac se obavezuje da zakup plaća do petog u mesecu. / Zakupac se obavezuje da plati zakup do petog u mesecu. / Zakupac se obavezuje da plaća kiriju do petog u mesecu.
+t|2|Where do I sign?|Gde se potpisujem? / Gde da potpišem? / Gde da se potpišem? / Gde treba da potpišem? / Gde potpisujem?
+t|3|The contract is valid regardless of the price.|Ugovor važi bez obzira na cenu.
+t|3|If the buyer does not pay within ten days, the contract is terminated.|Ako kupac ne plati u roku od deset dana, ugovor se raskida. / Ukoliko kupac ne plati u roku od deset dana, ugovor se raskida. / Ako kupac ne plati u roku od deset dana, ugovor je raskinut. / Ukoliko kupac ne plati u roku od deset dana, ugovor je raskinut.
+write|Write a contract between you and yourself about learning Serbian. Five articles and a way out.
+speak|Explain to a relative in plain words what they are about to sign.|Ovde piše da kuća ostaje tvoja, a da on plaća struju i vodu.|It says here that the house stays yours, and that he pays for electricity and water.
+life|Ask whether your family has any land, house or grave registered in Serbia, and in whose name.
+gen|pairs
+
+@ 87|slava|B2|Slava i kumstvo|Slava and godparenthood
+can|I can walk into a slava and know exactly what to do.
+field|običaji
+words|slava domaćin svetac sveća kolač žito kum kuma gost čestitati
+dia|chain|Srećna slava, domaćine!|žito|kolač|čaša|ručak do ponoći
+card|What it is|*Slava* is the day of the family's patron saint, handed down from father to son. The most common is *Sveti Nikola*, on 19 December. You are not invited to a slava. It is known when it is, and you come.
+ex|Srećna slava, domaćine!|Happy slava, host!
+card|What you do|You enter and say *Srećna slava*. First you take a spoon of *žito*, cross yourself if you are a believer, then sip. The *slavski kolač* is turned and broken, the candle burns all day. You never blow it out.
+dia|cols|say:Srećna slava;Nazdravlje;Hvala, domaćine|don't:gasiti sveću;odbiti žito;doći bez ičega
+ex|Slava se ne slavi, ona se nosi.|A slava isn't celebrated, it's carried.
+card|Kum|*Kum* is the witness at a wedding or a child's godparent, and through that becomes family. *Kum nije dugme*: a kum is not a button. You don't refuse, and you don't marry into that family. *Kum, kume, kuma, kumo.*
+ex|Hoćeš li da mi budeš kum?|Will you be my best man?
+pairs|What does it mean?|slava=family patron saint's day;domaćin=host;žito=boiled sweet wheat;slavski kolač=ritual bread;sveća=candle;svetac=saint;kum=best man, godfather;kumstvo=bond of godparenthood;posna slava=slava with no meat or dairy;mrsna slava=slava with meat;prota=priest (senior);nazdravlje=cheers;badnjak=Christmas oak branch;čestitati=to congratulate
+text|Sveti Nikola|Saint Nicholas
+>|Kod bake je slava. Sto je posan, a kuća puna.|It's slava at Grandma's. The table is Lenten and the house is full.
+>Stefan|Srećna slava, domaćice!|Happy slava, hostess!
+>Baka|Hvala, sine. Uzmi žito. Dve kašike, mršav si.|Thank you, dear. Take some žito. Two spoonfuls, you're thin.
+>|Prvi put posle pedeset godina, na zidu je Dušanova slika.|For the first time in fifty years, Dušan's picture is on the wall.
+>Baka|Vuče, ove godine ti lomiš kolač.|Vuk, this year you break the bread.
+>Vuk|Ja? Zar nije na redu ujak?|Me? Isn't it Uncle's turn?
+>Zoran|Ja sam ga lomio trideset puta. Ti si ga trideset puta propustio.|I've broken it thirty times. You've missed it thirty times.
+>|Vuk je uzeo kolač. Ruke su mu drhtale, a sveća nije.|Vuk took the bread. His hands trembled, but the candle didn't.
+q|Ko lomi kolač ove godine?|Who breaks the bread this year?|Vuk.|Zoran.|Stefan.
+t|1|Happy slava, host!|Srećna slava, domaćine!
+t|2|Will you be my best man? (to a friend)|Hoćeš li da mi budeš kum? / Hoćeš li mi biti kum? / Hoćeš li biti moj kum? / Hoćeš li da budeš moj kum? / Da li hoćeš da mi budeš kum?
+t|2|What is your family slava? (to a friend)|Koja ti je slava? / Koja vam je slava? / Koju slavu slavite? / Šta slavite? / Koja je tvoja slava? / Šta slaviš?
+t|2|We celebrate Saint Nicholas.|Slavimo Svetog Nikolu. / Mi slavimo Svetog Nikolu.|A saint is a living masculine, and *Nikola* bends like a feminine: *Nikolu*.
+t|2|The candle burns all day.|Sveća gori{=goreti} ceo dan. / Ceo dan gori sveća.
+t|3|You don't get invited to a slava, you just come.|Na slavu se ne zove, na slavu se dolazi. / Na slavu se ne poziva, samo se dođe. / Na slavu te ne zovu, samo dođeš. / Na slavu se ne zove, samo se dođe.
+write|Write what a slava looks, smells and sounds like, for someone who has never been to one.
+speak|Raise a toast at a slava.|Domaćine, srećna slava! Da ste živi i zdravi i da se opet ovako skupimo.|Host, happy slava! May you be alive and well, and may we gather like this again.
+life|Find out your family's slava and its date. Call someone on that day.
+gen|pairs
+
+@ 88|holidays|B2|Praznici i kulturne reference|Holidays and cultural references
+can|I can greet people on holidays and get the jokes everyone gets.
+field|kultura
+words|Božić Uskrs jaje praznik pesma film običaj ples muzika citat
+dia|cols|greeting:Hristos se rodi!;Hristos vaskrse!|answer:Vaistinu se rodi!;Vaistinu vaskrse!
+card|The year in greetings|Orthodox Christmas is 7 January: *Hristos se rodi*, answered with *Vaistinu se rodi*. For Easter: *Hristos vaskrse, Vaistinu vaskrse*, and red eggs knocked together. New Year: *Srećna Nova*. The Serbian New Year is on 13 January, in the evening.
+ex|Srećan Božić!|Merry Christmas!
+card|Films as language|*Ko to tamo peva* (1980), *Maratonci trče počasni krug* (1982), *Balkanski špijun* (1984). Whole families speak in their lines. If the room laughs at an ordinary sentence, someone just quoted a film. Ask: *Iz kog je to filma?*
+ex|Iz kog je to filma?|Which film is that from?
+card|Music and shared memory|*Starogradska, sevdalinka, narodna, turbofolk, novi talas.* EKV, Riblja Čorba, Bajaga, Đorđe Balašević. Balašević's name in a room is a password: people of a certain age go quiet.
+dia|hub|kafana|starogradske pesme:old town songs|sevdalinke:Bosnian love songs|novi talas:80s new wave|trubači:brass bands
+ex|Ovu pesmu svi znaju napamet.|Everyone knows this song by heart.
+pairs|What do you answer, or what is it?|Hristos se rodi=Vaistinu se rodi;Hristos vaskrse=Vaistinu vaskrse;Srećna slava=Hvala, domaćin zahvaljuje;Prijatno (at table)=Hvala, takođe;badnjak=oak branch burned on Christmas Eve;česnica=Christmas bread with a coin;tucanje jajima=Easter egg knocking;Vidovdan=28 June, Kosovo battle day;Exit=music festival in Novi Sad;Guča=brass festival;trubači=brass band;starogradska pesma=old town song
+text|Novčić|The coin
+>|Božić je. Svi drže česnicu i svako{Ns} vuče{=vući} na svoju stranu.|It's Christmas. Everyone is holding the česnica and each pulls to their own side.
+>Baka|Hristos se rodi{?}!|Christ is born!
+>|„Vaistinu se rodi{?}!“, rekli su svi u glas.|"Indeed He is born!" everyone said at once.
+>|Hleb je pukao. Svi su tražili novčić.|The bread broke. Everyone looked for the coin.
+>Milan|Nije kod mene. Kod mene nikad nije.|I haven't got it. I never do.
+>Jelena|Nije ni kod mene.|I haven't got it either.
+>|Radovan je dugo gledao u svoje parče.|Radovan looked at his piece for a long time.
+>Radovan|Trideset osam Božića sam bio sam u Nemačkoj. A ovo... ovo je novčić.|Thirty-eight Christmases I was alone in Germany. And this... this is the coin.
+>|Garov je pojeo ostatak hleba. Niko se nije ljutio.|Garov ate the rest of the bread. Nobody was angry.
+q|Kod koga je bio novčić?|Who had the coin?|Kod Radovana.|Kod Milana.|Kod Garova.
+t|1|Merry Christmas!|Srećan Božić! / Hristos se rodi{?}!
+t|1|Answer: Hristos vaskrse!|Vaistinu vaskrse{?}!
+t|2|Which film is that from?|Iz kog je to filma? / Iz kojeg je to filma? / Iz kog filma je to? / Iz kojeg filma je to?
+t|2|Everyone knows this song by heart.|Ovu pesmu svi znaju napamet. / Svi znaju ovu pesmu napamet. / Svi ovu pesmu znaju napamet. / Ovu pesmu svi znaju naizust.
+t|3|At Easter we dye eggs and knock them together.|Za Uskrs farbamo jaja i tucamo se. / Za Uskrs farbamo jaja i kucamo se njima. / Na Uskrs farbamo jaja i tucamo se. / Za Uskrs farbamo jaja i kucamo se.
+t|3|Serbian New Year is celebrated on the thirteenth of January.|Srpska Nova godina se slavi trinaestog januara. / Srpska Nova godina slavi se trinaestog januara. / Srpsku Novu godinu slavimo trinaestog januara.
+write|Describe one family holiday through smells, arguments and one song.
+speak|Explain Christmas in your family, and say what is Serbian and what is not.|Slavimo dva Božića. Prvi je zbog poklona, a drugi zbog bake.|We celebrate two Christmases. The first is for the presents, the second for Grandma.
+life|Watch one of the three films with a relative and ask about the lines they laugh at.
+gen|pairs

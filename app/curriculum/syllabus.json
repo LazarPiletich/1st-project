@@ -1,0 +1,2645 @@
+[
+ {
+  "lesson": 1,
+  "week": 1,
+  "day": "Tuesday",
+  "level": "A0",
+  "titleSr": "Latinica i pravopis",
+  "titleEn": "Alphabet and spelling",
+  "canDo": "I can write any Serbian word I hear, with the right letters.",
+  "vocabularyField": "školske stvari",
+  "words": [
+   "škola",
+   "đak",
+   "čaša",
+   "šolja",
+   "žena",
+   "ključ",
+   "knjiga",
+   "nedelja",
+   "džemper",
+   "reč"
+  ],
+  "drills": [
+   "spell",
+   "nom-sg"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 2,
+  "week": 1,
+  "day": "Thursday",
+  "level": "A0",
+  "titleSr": "Pozdravi, ti i vi",
+  "titleEn": "Greetings, ti and vi",
+  "canDo": "I can greet anyone without insulting or flattering them by accident.",
+  "vocabularyField": "pozdravi",
+  "words": [
+   "dan",
+   "jutro",
+   "veče",
+   "noć",
+   "gospođa",
+   "gospodin",
+   "baka",
+   "komšija",
+   "prijatelj",
+   "hvala"
+  ],
+  "drills": [
+   "tivi",
+   "greet"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 3,
+  "week": 2,
+  "day": "Tuesday",
+  "level": "A0",
+  "titleSr": "Glagol biti: jesam, sam, nisam",
+  "titleEn": "To be: long, short and negative",
+  "canDo": "I can say who I am and who I am not.",
+  "vocabularyField": "ljudi i poslovi",
+  "words": [
+   "biti",
+   "student",
+   "profesor",
+   "lekar",
+   "vozač",
+   "Amerikanac",
+   "Srbin",
+   "umoran",
+   "gladan",
+   "spreman"
+  ],
+  "drills": [
+   "biti"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 4,
+  "week": 2,
+  "day": "Thursday",
+  "level": "A0",
+  "titleSr": "Rod imenica",
+  "titleEn": "Noun gender",
+  "canDo": "I can tell a noun's gender from its last letter.",
+  "vocabularyField": "kuća",
+  "words": [
+   "sto",
+   "stolica",
+   "soba",
+   "prozor",
+   "vrata",
+   "kuća",
+   "selo",
+   "more",
+   "grad",
+   "kafa"
+  ],
+  "drills": [
+   "gender",
+   "adj-nom"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 5,
+  "week": 3,
+  "day": "Tuesday",
+  "level": "A0",
+  "titleSr": "Nominativ: ovo je, to je",
+  "titleEn": "Nominative: this is, that is",
+  "canDo": "I can point at things and people and name them.",
+  "vocabularyField": "porodica",
+  "words": [
+   "ovaj",
+   "taj",
+   "majka",
+   "otac",
+   "brat",
+   "sestra",
+   "porodica",
+   "slika",
+   "kutija",
+   "čovek"
+  ],
+  "drills": [
+   "nom-sg",
+   "gender"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 6,
+  "week": 3,
+  "day": "Thursday",
+  "level": "A0",
+  "titleSr": "Vokativ: dozivanje",
+  "titleEn": "Vocative: calling people",
+  "canDo": "I can call people by name the way natives do.",
+  "vocabularyField": "porodica",
+  "words": [
+   "sestra",
+   "brat",
+   "sin",
+   "drug",
+   "gospodin",
+   "gospođa",
+   "komšija",
+   "učiteljica",
+   "prijatelj",
+   "srce"
+  ],
+  "drills": [
+   "voc"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 7,
+  "week": 4,
+  "day": "Tuesday",
+  "level": "A0",
+  "titleSr": "Brojevi i koliko je sati",
+  "titleEn": "Numbers and telling time",
+  "canDo": "I can count to a thousand and tell the time.",
+  "vocabularyField": "brojevi",
+  "words": [
+   "broj",
+   "sat",
+   "minut",
+   "sto#2",
+   "hiljada",
+   "jedan",
+   "pola",
+   "četvrt",
+   "autobus",
+   "sada"
+  ],
+  "drills": [
+   "num",
+   "clock"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 8,
+  "week": 4,
+  "day": "Thursday",
+  "level": "A0",
+  "titleSr": "Imati i nemati",
+  "titleEn": "To have and not have",
+  "canDo": "I can say what I have, what I lack, and what there is.",
+  "vocabularyField": "svakodnevne stvari",
+  "words": [
+   "imati",
+   "nemati",
+   "vreme",
+   "novac",
+   "pas",
+   "mačka",
+   "telefon",
+   "karta",
+   "posao",
+   "pitanje"
+  ],
+  "drills": [
+   "imati",
+   "acc-sg"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 9,
+  "week": 5,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "Ćirilica, prvi deo",
+  "titleEn": "Cyrillic, first 15 letters",
+  "canDo": "I can read signs built from the first fifteen Cyrillic letters.",
+  "vocabularyField": "natpisi u gradu",
+  "words": [
+   "ćirilica",
+   "slovo",
+   "azbuka",
+   "mama",
+   "tata",
+   "kafa",
+   "most",
+   "voda",
+   "pekara",
+   "ulica"
+  ],
+  "drills": [
+   "cyr"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 10,
+  "week": 5,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Ćirilica, drugi deo",
+  "titleEn": "Cyrillic, the other 15 letters",
+  "canDo": "I can read all thirty letters, in print, italics and handwriting.",
+  "vocabularyField": "pisma",
+  "words": [
+   "pismo",
+   "učitelj",
+   "ljubav",
+   "prijatelj",
+   "konj",
+   "džep",
+   "noć",
+   "čovek",
+   "život",
+   "šuma"
+  ],
+  "drills": [
+   "cyr"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 11,
+  "week": 6,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "Sadašnje vreme: -am",
+  "titleEn": "Present tense: -am verbs",
+  "canDo": "I can say what I do every day with the most common verb type.",
+  "vocabularyField": "dan u gradu",
+  "words": [
+   "gledati",
+   "čitati",
+   "imati",
+   "znati",
+   "slušati",
+   "kuvati",
+   "čekati",
+   "šetati",
+   "pevati",
+   "igrati"
+  ],
+  "drills": [
+   "pres-am"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 12,
+  "week": 6,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Sadašnje vreme: -im; hteti",
+  "titleEn": "Present tense: -im verbs, and hteti",
+  "canDo": "I can talk about work and say what I want.",
+  "vocabularyField": "posao i želje",
+  "words": [
+   "raditi",
+   "govoriti",
+   "učiti",
+   "voleti",
+   "misliti",
+   "hteti",
+   "misao",
+   "posao",
+   "jezik",
+   "firma"
+  ],
+  "drills": [
+   "pres-im",
+   "hteti"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 13,
+  "week": 7,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "Sadašnje vreme: -em",
+  "titleEn": "Present tense: -em verbs",
+  "canDo": "I can use the verbs whose stem changes: pisati, piti, ići, zvati.",
+  "vocabularyField": "navike",
+  "words": [
+   "pisati",
+   "piti",
+   "jesti",
+   "ići",
+   "zvati",
+   "kupovati",
+   "putovati",
+   "razumeti",
+   "čuti",
+   "moći"
+  ],
+  "drills": [
+   "pres-em"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 14,
+  "week": 7,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Akuzativ: živo i neživo",
+  "titleEn": "Accusative: living and non-living",
+  "canDo": "I can say what I see, want, buy and love.",
+  "vocabularyField": "grad i ljudi",
+  "words": [
+   "videti",
+   "tražiti",
+   "kupiti",
+   "brat",
+   "pas",
+   "grad",
+   "prijatelj",
+   "knjiga",
+   "konj",
+   "muškarac"
+  ],
+  "drills": [
+   "acc-sg",
+   "acc-an"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 15,
+  "week": 8,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "Akuzativ kretanja: u, na, kroz, za",
+  "titleEn": "Accusative of motion",
+  "canDo": "I can say where I am going.",
+  "vocabularyField": "mesta u gradu",
+  "words": [
+   "u",
+   "na",
+   "za",
+   "kroz",
+   "škola",
+   "pošta",
+   "posao",
+   "more",
+   "pozorište",
+   "centar"
+  ],
+  "drills": [
+   "motion",
+   "prep-A"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 16,
+  "week": 8,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Množina: nominativ i akuzativ",
+  "titleEn": "Plural: nominative and accusative",
+  "canDo": "I can talk about more than one of anything.",
+  "vocabularyField": "kupovina i ljudi",
+  "words": [
+   "grad",
+   "sin",
+   "žena",
+   "selo",
+   "jabuka",
+   "cipela",
+   "prozor",
+   "čovek",
+   "roditelj",
+   "ključ"
+  ],
+  "drills": [
+   "nom-pl",
+   "acc-pl"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 17,
+  "week": 9,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "Slaganje prideva",
+  "titleEn": "Adjective agreement",
+  "canDo": "I can describe anyone and anything without breaking agreement.",
+  "vocabularyField": "izgled i osobine",
+  "words": [
+   "velik",
+   "mali",
+   "lep",
+   "nov",
+   "star",
+   "visok",
+   "crn",
+   "plav",
+   "ljubazan",
+   "pametan"
+  ],
+  "drills": [
+   "adj-nom",
+   "adj-acc"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 18,
+  "week": 9,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Lokativ: u, na, o, po, pri",
+  "titleEn": "Locative",
+  "canDo": "I can say where things are and what I am talking about.",
+  "vocabularyField": "gde je šta",
+  "words": [
+   "u",
+   "soba",
+   "ulica",
+   "sto",
+   "posao",
+   "Beograd",
+   "planina",
+   "more",
+   "knjiga",
+   "razgovor"
+  ],
+  "drills": [
+   "loc",
+   "about"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 19,
+  "week": 10,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "U školu ili u školi?",
+  "titleEn": "To school or at school?",
+  "canDo": "I never mix up going there with being there.",
+  "vocabularyField": "kretanje i mesto",
+  "words": [
+   "ići",
+   "biti",
+   "stanica",
+   "voz",
+   "autobus",
+   "soba",
+   "kuhinja",
+   "selo",
+   "trg",
+   "banka"
+  ],
+  "drills": [
+   "motion-loc"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 20,
+  "week": 10,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Genitiv: pripadanje",
+  "titleEn": "Genitive: possession",
+  "canDo": "I can say whose something is and what something is part of.",
+  "vocabularyField": "porodica i vlasništvo",
+  "words": [
+   "kuća",
+   "brat",
+   "sestra",
+   "ime",
+   "kraj",
+   "centar",
+   "ulica",
+   "početak",
+   "Srbija",
+   "vlasnik"
+  ],
+  "drills": [
+   "gen-sg",
+   "poss-gen"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 21,
+  "week": 11,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "Genitiv s predlozima: od, iz, do, bez, kod",
+  "titleEn": "Genitive prepositions",
+  "canDo": "I can say where I come from, whose place I am at, and what I do without.",
+  "vocabularyField": "putovanje",
+  "words": [
+   "iz",
+   "od",
+   "do",
+   "bez",
+   "kod",
+   "posle",
+   "pre",
+   "blizu",
+   "ispred",
+   "iza"
+  ],
+  "drills": [
+   "gen-prep"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 22,
+  "week": 11,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Genitiv količine: mnogo, malo, nema",
+  "titleEn": "Genitive of quantity",
+  "canDo": "I can say how much, how little and how much is missing.",
+  "vocabularyField": "količine",
+  "words": [
+   "mnogo",
+   "malo",
+   "nemati",
+   "čaša",
+   "kilo",
+   "flaša",
+   "vreme",
+   "novac",
+   "hleb",
+   "voda"
+  ],
+  "drills": [
+   "gen-qty"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 23,
+  "week": 12,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "Perfekat: prošlo vreme",
+  "titleEn": "Past tense",
+  "canDo": "I can tell someone what happened, as myself and not as my mother.",
+  "vocabularyField": "juče",
+  "words": [
+   "raditi",
+   "biti",
+   "ići",
+   "reći",
+   "videti",
+   "doći",
+   "kupiti",
+   "juče",
+   "sinoć",
+   "nedavno"
+  ],
+  "drills": [
+   "past",
+   "past-me"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 24,
+  "week": 12,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Negacija i dvostruka negacija",
+  "titleEn": "Negation and double negatives",
+  "canDo": "I can say nobody, nothing, never and nowhere the Serbian way.",
+  "vocabularyField": "svakodnevni razgovor",
+  "words": [
+   "niko",
+   "ništa",
+   "nikad",
+   "nigde",
+   "nikako",
+   "ne",
+   "nijedan",
+   "nemati",
+   "znati",
+   "čuti"
+  ],
+  "drills": [
+   "neg"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 25,
+  "week": 13,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "Lične zamenice: duge i kratke",
+  "titleEn": "Personal pronouns: long and short",
+  "canDo": "I can say him, her, me and them in the right short form and the right spot.",
+  "vocabularyField": "ljudi oko mene",
+  "words": [
+   "ja",
+   "ti",
+   "on",
+   "ona",
+   "mi",
+   "vi",
+   "oni",
+   "zvati",
+   "čekati",
+   "pomagati"
+  ],
+  "drills": [
+   "pron-short",
+   "pron-long"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 26,
+  "week": 13,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Upitne i prisvojne reči; svoj, sebe",
+  "titleEn": "Questions, possessives, svoj and sebe",
+  "canDo": "I can ask any question and say whose anything is.",
+  "vocabularyField": "pitanja",
+  "words": [
+   "ko",
+   "šta",
+   "gde",
+   "kada",
+   "zašto",
+   "kako",
+   "koliko",
+   "čiji",
+   "svoj",
+   "sebe"
+  ],
+  "drills": [
+   "qwords",
+   "poss",
+   "svoj"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 27,
+  "week": 14,
+  "day": "Tuesday",
+  "level": "A1",
+  "titleSr": "Vreme, dani, meseci",
+  "titleEn": "Time, days, months, seasons",
+  "canDo": "I can make plans: day, date, time, weather.",
+  "vocabularyField": "kalendar",
+  "words": [
+   "ponedeljak",
+   "sreda",
+   "petak",
+   "mesec",
+   "godina",
+   "jutro",
+   "proleće",
+   "zima",
+   "sneg",
+   "sutra"
+  ],
+  "drills": [
+   "days",
+   "dates",
+   "time-acc"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 28,
+  "week": 14,
+  "day": "Thursday",
+  "level": "A1",
+  "titleSr": "Hrana i kupovina",
+  "titleEn": "Food and shopping",
+  "canDo": "I can shop, order, pay and refuse a third helping.",
+  "vocabularyField": "hrana",
+  "words": [
+   "hleb",
+   "meso",
+   "sir",
+   "voće",
+   "račun",
+   "jelovnik",
+   "cena",
+   "popust",
+   "konobar",
+   "ukusan"
+  ],
+  "drills": [
+   "food",
+   "gen-qty"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 29,
+  "week": 15,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Dativ: kome?",
+  "titleEn": "Dative: to whom",
+  "canDo": "I can give, say, buy and send things to people.",
+  "vocabularyField": "porodica i pokloni",
+  "words": [
+   "dati",
+   "kupiti",
+   "poslati",
+   "sestra",
+   "otac",
+   "deda",
+   "poklon",
+   "poruka",
+   "pokazati",
+   "svoj"
+  ],
+  "drills": [
+   "dat"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 30,
+  "week": 15,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Glagoli s dativom; k, ka, prema; sviđa mi se, boli me",
+  "titleEn": "Dative verbs, liking and hurting",
+  "canDo": "I can say what I like, what suits me, and what hurts.",
+  "vocabularyField": "telo i osećaji",
+  "words": [
+   "sviđati",
+   "pomoći",
+   "boleti",
+   "glava",
+   "stomak",
+   "leđa",
+   "zub",
+   "hladno",
+   "nedostajati",
+   "verovati"
+  ],
+  "drills": [
+   "dat-verbs",
+   "boleti"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 31,
+  "week": 16,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Instrumental: čime?",
+  "titleEn": "Instrumental: by what means",
+  "canDo": "I can say how I travel, what I do things with, and when.",
+  "vocabularyField": "prevoz i alat",
+  "words": [
+   "autobus",
+   "voz",
+   "auto",
+   "olovka",
+   "nož",
+   "ruka",
+   "telefon",
+   "novac",
+   "put",
+   "noć"
+  ],
+  "drills": [
+   "ins-means"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 32,
+  "week": 16,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Instrumental: s kim? s ili sa",
+  "titleEn": "Instrumental: company, and s vs sa",
+  "canDo": "I can say who I do things with and where things stand next to each other.",
+  "vocabularyField": "društvo",
+  "words": [
+   "s",
+   "drug",
+   "brat",
+   "porodica",
+   "kafa",
+   "mleko",
+   "pred",
+   "nad",
+   "pod",
+   "među"
+  ],
+  "drills": [
+   "ins-sa",
+   "ins-pos"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 33,
+  "week": 17,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Genitiv množine: nastavak -a",
+  "titleEn": "Genitive plural: the regular -a",
+  "canDo": "I can say how many of almost anything.",
+  "vocabularyField": "broj stvari",
+  "words": [
+   "grad",
+   "žena",
+   "selo",
+   "kuća",
+   "student",
+   "prozor",
+   "pismo",
+   "godina",
+   "jabuka",
+   "soba"
+  ],
+  "drills": [
+   "gen-pl-a"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 34,
+  "week": 17,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Genitiv množine: umetnuto a",
+  "titleEn": "Genitive plural: the inserted a",
+  "canDo": "I can handle sestara, pisama, devojaka and friends.",
+  "vocabularyField": "ljudi i stvari",
+  "words": [
+   "sestra",
+   "pismo",
+   "devojka",
+   "momak",
+   "lekcija",
+   "staklo",
+   "zemlja",
+   "pesma",
+   "ovca",
+   "igra"
+  ],
+  "drills": [
+   "gen-pl-ins"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 35,
+  "week": 18,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Genitiv množine: -i i posebne reči",
+  "titleEn": "Genitive plural: -i and the odd ones",
+  "canDo": "I can finish the genitive plural: noći, ljudi, prstiju, meseci.",
+  "vocabularyField": "voće, povrće i telo",
+  "words": [
+   "noć",
+   "stvar",
+   "čovek",
+   "mesec",
+   "voće",
+   "povrće",
+   "cveće",
+   "reč",
+   "minut",
+   "sat"
+  ],
+  "drills": [
+   "gen-pl-i",
+   "fem-cons"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 36,
+  "week": 18,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Brojevi 1–4 s imenicama",
+  "titleEn": "Numbers 1 to 4 with nouns",
+  "canDo": "I can count two, three and four of anything without using the plural.",
+  "vocabularyField": "kafana",
+  "words": [
+   "jedan",
+   "dva",
+   "tri",
+   "četiri",
+   "pivo",
+   "kafa",
+   "sat",
+   "put",
+   "brat",
+   "sestra"
+  ],
+  "drills": [
+   "num-paucal"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 37,
+  "week": 19,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Brojevi od pet naviše",
+  "titleEn": "Numbers five and up",
+  "canDo": "I can count any amount, and people and children too.",
+  "vocabularyField": "statistika i porodica",
+  "words": [
+   "pet",
+   "deset",
+   "dvadeset",
+   "sto#2",
+   "hiljada",
+   "milion",
+   "dete",
+   "deca",
+   "godina",
+   "dinar"
+  ],
+  "drills": [
+   "num-5",
+   "num-mix",
+   "deca"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 38,
+  "week": 19,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Glagolski vid: šta je par",
+  "titleEn": "Aspect: what a pair is",
+  "canDo": "I can tell a process from a result.",
+  "vocabularyField": "rad i gotovo",
+  "words": [
+   "pisati",
+   "napisati",
+   "čitati",
+   "pročitati",
+   "raditi",
+   "uraditi",
+   "kupovati",
+   "kupiti",
+   "jesti",
+   "pojesti"
+  ],
+  "drills": [
+   "aspect",
+   "aspect-pairs"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 39,
+  "week": 20,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Građenje parova: prefiksi i nastavci",
+  "titleEn": "Building pairs with prefixes",
+  "canDo": "I can guess the partner of a verb I have never paired before.",
+  "vocabularyField": "glagoli u parovima",
+  "words": [
+   "kuvati",
+   "skuvati",
+   "piti",
+   "popiti",
+   "otvoriti",
+   "otvarati",
+   "dati",
+   "davati",
+   "učiti",
+   "naučiti"
+  ],
+  "drills": [
+   "aspect-pairs"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 40,
+  "week": 20,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Vid u prošlom vremenu",
+  "titleEn": "Aspect in the past",
+  "canDo": "I can tell a story in which some things last and others happen.",
+  "vocabularyField": "priča",
+  "words": [
+   "spavati",
+   "zaspati",
+   "zvati",
+   "pozvati",
+   "čekati",
+   "sačekati",
+   "ulaziti",
+   "ući",
+   "dugo",
+   "odjednom"
+  ],
+  "drills": [
+   "aspect-past",
+   "aspect"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 41,
+  "week": 21,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Futur: radiću, ići ću",
+  "titleEn": "Future tense",
+  "canDo": "I can make promises, plans and threats.",
+  "vocabularyField": "planovi",
+  "words": [
+   "hteti",
+   "raditi",
+   "ići",
+   "doći",
+   "biti",
+   "sutra",
+   "uskoro",
+   "putovati",
+   "leto",
+   "plan"
+  ],
+  "drills": [
+   "future"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 42,
+  "week": 21,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Vid u budućem vremenu",
+  "titleEn": "Aspect in the future",
+  "canDo": "I can say whether I will be doing it or get it done.",
+  "vocabularyField": "obećanja",
+  "words": [
+   "završiti",
+   "završavati",
+   "pisati",
+   "napisati",
+   "zvati",
+   "učiti",
+   "kad",
+   "ako",
+   "čim",
+   "biti"
+  ],
+  "drills": [
+   "aspect-future",
+   "future"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 43,
+  "week": 22,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Imperativ i nemoj",
+  "titleEn": "Commands and don'ts",
+  "canDo": "I can tell people what to do, politely or not.",
+  "vocabularyField": "kuhinja i naređenja",
+  "words": [
+   "reći",
+   "dati",
+   "uzeti",
+   "sesti",
+   "čekati",
+   "slušati",
+   "doći",
+   "ići",
+   "nemoj",
+   "hajde"
+  ],
+  "drills": [
+   "imperative"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 44,
+  "week": 22,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Povratno i bezlično se",
+  "titleEn": "Reflexive and impersonal se",
+  "canDo": "I can use se for myself, for each other and for nobody in particular.",
+  "vocabularyField": "svakodnevica",
+  "words": [
+   "se",
+   "zvati",
+   "bojati",
+   "sećati",
+   "smejati",
+   "osećati",
+   "vratiti",
+   "pušiti",
+   "kako",
+   "umoriti"
+  ],
+  "drills": [
+   "se"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 45,
+  "week": 23,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Modalni glagoli: moći, morati, smeti, trebati",
+  "titleEn": "Modal verbs",
+  "canDo": "I can say must, may, should, know how to and don't have to.",
+  "vocabularyField": "obaveze",
+  "words": [
+   "moći",
+   "morati",
+   "smeti",
+   "trebati",
+   "umeti",
+   "želeti",
+   "obaveza",
+   "posao",
+   "odmor",
+   "pravo#2"
+  ],
+  "drills": [
+   "modals"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 46,
+  "week": 23,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Glagoli kretanja: ići i doći",
+  "titleEn": "Motion verbs: going and coming",
+  "canDo": "I can say going, coming, leaving and arriving with the right verb and case.",
+  "vocabularyField": "dolasci i odlasci",
+  "words": [
+   "ići",
+   "doći",
+   "dolaziti",
+   "otići",
+   "odlaziti",
+   "stići",
+   "poći",
+   "vratiti",
+   "kuća",
+   "posao"
+  ],
+  "drills": [
+   "motion-verbs"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 47,
+  "week": 24,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Prefiksi kretanja: ući, izaći, proći, preći",
+  "titleEn": "Motion prefixes",
+  "canDo": "I can enter, exit, cross, pass, drop by and go down.",
+  "vocabularyField": "kretanje po gradu",
+  "words": [
+   "ući",
+   "izaći",
+   "proći",
+   "preći",
+   "prići",
+   "sići",
+   "obići",
+   "ulica",
+   "most",
+   "lift"
+  ],
+  "drills": [
+   "motion-prefix"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 48,
+  "week": 24,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Poređenje: bolji, najbolji; prilozi",
+  "titleEn": "Comparatives, superlatives and adverbs",
+  "canDo": "I can compare anything to anything and rank it.",
+  "vocabularyField": "osobine",
+  "words": [
+   "dobar",
+   "loš",
+   "velik",
+   "mali",
+   "lep",
+   "dug",
+   "brz",
+   "jak",
+   "visok",
+   "pametan"
+  ],
+  "drills": [
+   "compare"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 49,
+  "week": 25,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Određeni i neodređeni vid; -ov, -in, -ski",
+  "titleEn": "Definite, indefinite and possessive adjectives",
+  "canDo": "I can say bratov, sestrin, beogradski, and choose nov or novi.",
+  "vocabularyField": "pripadanje i poreklo",
+  "words": [
+   "bratov",
+   "sestrin",
+   "mamin",
+   "srpski",
+   "beogradski",
+   "zubni",
+   "nov",
+   "star",
+   "školski",
+   "gradski"
+  ],
+  "drills": [
+   "poss-adj",
+   "adj-nom"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 50,
+  "week": 25,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Enklitike: drugo mesto",
+  "titleEn": "Clitics: second position",
+  "canDo": "I can put the little words where natives put them.",
+  "vocabularyField": "razgovor",
+  "words": [
+   "biti",
+   "hteti",
+   "ja",
+   "on",
+   "ona",
+   "dati",
+   "videti",
+   "reći",
+   "juče",
+   "zašto"
+  ],
+  "drills": [
+   "clitic"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 51,
+  "week": 26,
+  "day": "Tuesday",
+  "level": "A2",
+  "titleSr": "Enklitike: li, sam, mu, ga",
+  "titleEn": "Clitics: the order in the train",
+  "canDo": "I can stack three little words in the right order.",
+  "vocabularyField": "davanje i govorenje",
+  "words": [
+   "dati",
+   "pokazati",
+   "poslati",
+   "vratiti",
+   "objasniti",
+   "kupiti",
+   "ja",
+   "on",
+   "ona",
+   "oni"
+  ],
+  "drills": [
+   "clitic-stack"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 52,
+  "week": 26,
+  "day": "Thursday",
+  "level": "A2",
+  "titleSr": "Enklitike: se i je",
+  "titleEn": "Clitics: se and je",
+  "canDo": "I can finish the train: se, then je, and when je disappears.",
+  "vocabularyField": "priče o drugima",
+  "words": [
+   "se",
+   "biti",
+   "vratiti",
+   "svideti",
+   "desiti",
+   "javiti",
+   "sećati",
+   "ona",
+   "smejati",
+   "zaljubiti"
+  ],
+  "drills": [
+   "clitic-stack",
+   "clitic-je"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 53,
+  "week": 27,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Koji, koja, koje: nominativ i akuzativ",
+  "titleEn": "Which and who: nominative and accusative",
+  "canDo": "I can join two sentences about the same person or thing.",
+  "vocabularyField": "ljudi koje znam",
+  "words": [
+   "koji",
+   "čovek",
+   "knjiga",
+   "film",
+   "pas",
+   "komšija",
+   "živeti",
+   "upoznati",
+   "voleti",
+   "ponos"
+  ],
+  "drills": [
+   "koji"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 54,
+  "week": 27,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Koji: genitiv i dativ",
+  "titleEn": "Which and who: genitive and dative",
+  "canDo": "I can say whose, about whom, to whom and from which.",
+  "vocabularyField": "odnosi",
+  "words": [
+   "koji",
+   "čiji",
+   "grad",
+   "firma",
+   "prijatelj",
+   "bojati",
+   "verovati",
+   "zavisiti",
+   "sećati",
+   "dugovati"
+  ],
+  "drills": [
+   "koji-gd"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 55,
+  "week": 28,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Koji: instrumental i lokativ",
+  "titleEn": "Which and who: instrumental and locative",
+  "canDo": "I can say with whom, about which and in which.",
+  "vocabularyField": "mesta i priče",
+  "words": [
+   "koji",
+   "s",
+   "kancelarija",
+   "zgrada",
+   "priča",
+   "razgovarati",
+   "sedeti",
+   "kutija",
+   "kolega",
+   "problem"
+  ],
+  "drills": [
+   "koji-il"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 56,
+  "week": 28,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Rečenice sa što i gde",
+  "titleEn": "Clauses with što and gde",
+  "canDo": "I can refer to a whole idea, to everything, and to places.",
+  "vocabularyField": "mišljenje",
+  "words": [
+   "što",
+   "gde",
+   "kad",
+   "taj",
+   "ništa",
+   "mesto",
+   "istina",
+   "drag",
+   "žao"
+  ],
+  "drills": [
+   "sto"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 57,
+  "week": 29,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Potencijal: bih, bi, bismo",
+  "titleEn": "The conditional: forms",
+  "canDo": "I can be polite, hypothetical and wishful.",
+  "vocabularyField": "želje i ljubaznost",
+  "words": [
+   "biti",
+   "voleti",
+   "želeti",
+   "moći",
+   "hteti",
+   "pitati",
+   "ljubazan",
+   "restoran",
+   "račun",
+   "čaša"
+  ],
+  "drills": [
+   "conditional"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 58,
+  "week": 29,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Stvarni i nestvarni uslovi: ako, da, kad bi",
+  "titleEn": "Real and unreal conditions",
+  "canDo": "I can say if it rains, if I had, and if I were you.",
+  "vocabularyField": "šta bi bilo",
+  "words": [
+   "ako",
+   "kad",
+   "biti",
+   "imati",
+   "znati",
+   "reći",
+   "doći",
+   "zakasniti",
+   "šansa",
+   "sreća"
+  ],
+  "drills": [
+   "if"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 59,
+  "week": 30,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Da + prezent ili infinitiv",
+  "titleEn": "Da-clauses and the infinitive",
+  "canDo": "I can say I want to, I want you to, and in order to.",
+  "vocabularyField": "namere",
+  "words": [
+   "da",
+   "hteti",
+   "početi",
+   "prestati",
+   "nastaviti",
+   "pokušati",
+   "odlučiti",
+   "zaboraviti",
+   "obećati",
+   "uspeti"
+  ],
+  "drills": [
+   "da-pres"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 60,
+  "week": 30,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Neupravni govor",
+  "titleEn": "Reported speech",
+  "canDo": "I can tell people what others said, asked and ordered.",
+  "vocabularyField": "prepričavanje",
+  "words": [
+   "reći",
+   "pitati",
+   "odgovoriti",
+   "tvrditi",
+   "obećati",
+   "zamoliti",
+   "zašto",
+   "vest",
+   "objasniti",
+   "poruka"
+  ],
+  "drills": [
+   "reported"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 61,
+  "week": 31,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Vid uz modalne glagole i imperativ",
+  "titleEn": "Aspect after modals and in commands",
+  "canDo": "I can hear the difference between moraš učiti and moraš naučiti.",
+  "vocabularyField": "obaveze i zabrane",
+  "words": [
+   "morati",
+   "učiti",
+   "naučiti",
+   "otvarati",
+   "otvoriti",
+   "zaboraviti",
+   "zaboravljati",
+   "brinuti",
+   "ostaviti",
+   "dirati"
+  ],
+  "drills": [
+   "imperative-neg",
+   "aspect"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 62,
+  "week": 31,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Vid u zavisnim rečenicama",
+  "titleEn": "Aspect in subordinate clauses",
+  "canDo": "I can order events: after, before, while, until, as soon as.",
+  "vocabularyField": "redosled",
+  "words": [
+   "kad",
+   "dok",
+   "čim",
+   "nakon",
+   "pošto",
+   "stići",
+   "završiti",
+   "čekati",
+   "jesti",
+   "pojesti"
+  ],
+  "drills": [
+   "when-clauses"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 63,
+  "week": 32,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Trpni pridev",
+  "titleEn": "The passive participle",
+  "canDo": "I can say that something is written, closed, sold or forbidden.",
+  "vocabularyField": "natpisi i obaveštenja",
+  "words": [
+   "otvoren",
+   "zatvoren",
+   "napisati",
+   "prodati",
+   "zabraniti",
+   "slomiti",
+   "potpisati",
+   "završiti",
+   "zauzet",
+   "umoran"
+  ],
+  "drills": [
+   "passive"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 64,
+  "week": 32,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Pasiv sa se",
+  "titleEn": "The se-passive",
+  "canDo": "I can say things get done without saying who does them.",
+  "vocabularyField": "uputstva i običaji",
+  "words": [
+   "govoriti",
+   "praviti",
+   "kuvati",
+   "jesti",
+   "prodavati",
+   "čuti",
+   "videti",
+   "tražiti",
+   "lako",
+   "obično"
+  ],
+  "drills": [
+   "se"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 65,
+  "week": 33,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Glagolski prilog sadašnji: radeći",
+  "titleEn": "Doing: the present verbal adverb",
+  "canDo": "I can say while doing and by doing in one word.",
+  "vocabularyField": "dve stvari odjednom",
+  "words": [
+   "raditi",
+   "učiti",
+   "gledati",
+   "slušati",
+   "sedeti",
+   "hodati",
+   "ćutati",
+   "plakati",
+   "čitati",
+   "smejati"
+  ],
+  "drills": [
+   "vadv"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 66,
+  "week": 33,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Glagolski prilog prošli: završivši",
+  "titleEn": "Having done: the past verbal adverb",
+  "canDo": "I can recognise and write završivši, došavši, rekavši.",
+  "vocabularyField": "pisana priča",
+  "words": [
+   "završiti",
+   "doći",
+   "reći",
+   "videti",
+   "ostaviti",
+   "pročitati",
+   "uzeti",
+   "sesti",
+   "vratiti",
+   "ustati"
+  ],
+  "drills": [
+   "vadv"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 67,
+  "week": 34,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Zbirne i množinske imenice; neodređene zamenice",
+  "titleEn": "Collective and plural-only nouns",
+  "canDo": "I can handle deca, braća, lišće, vrata, pantalone, neko and niko.",
+  "vocabularyField": "odeća i porodica",
+  "words": [
+   "braća",
+   "deca",
+   "lišće",
+   "vrata",
+   "pantalone",
+   "makaze",
+   "naočare",
+   "neko",
+   "niko",
+   "nešto"
+  ],
+  "drills": [
+   "collective",
+   "neg-pron"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 68,
+  "week": 34,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Umanjenice i uvećanice",
+  "titleEn": "Diminutives and augmentatives",
+  "canDo": "I can make things small, sweet, big or ugly.",
+  "vocabularyField": "osećanja u rečima",
+  "words": [
+   "kućica",
+   "kafica",
+   "sunašce",
+   "mačkica",
+   "gradić",
+   "kućerina",
+   "ljudina",
+   "psić",
+   "klupica",
+   "bakica"
+  ],
+  "drills": [
+   "dimin"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 69,
+  "week": 35,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Red reči i naglašavanje",
+  "titleEn": "Word order and emphasis",
+  "canDo": "I can move words to change what matters, without breaking anything.",
+  "vocabularyField": "naglašavanje",
+  "words": [
+   "biti",
+   "ja",
+   "ti",
+   "ovaj",
+   "baš",
+   "samo",
+   "čak",
+   "ipak",
+   "upravo",
+   "niko"
+  ],
+  "drills": [
+   "order"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 70,
+  "week": 35,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Telefon i posao",
+  "titleEn": "Phone calls and the workplace",
+  "canDo": "I can call an office, leave a message and survive a meeting.",
+  "vocabularyField": "posao",
+  "words": [
+   "poziv",
+   "sastanak",
+   "poruka",
+   "firma",
+   "šef",
+   "kolega",
+   "rok",
+   "plata",
+   "iskustvo",
+   "poslati"
+  ],
+  "drills": [
+   "formulas-work"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 71,
+  "week": 36,
+  "day": "Tuesday",
+  "level": "B1",
+  "titleSr": "Šalter i papiri",
+  "titleEn": "Offices and bureaucracy",
+  "canDo": "I can get a document from a Serbian counter.",
+  "vocabularyField": "birokratija",
+  "words": [
+   "dokument",
+   "potvrda",
+   "pasoš",
+   "zahtev",
+   "šalter",
+   "taksa",
+   "izvod",
+   "prijava",
+   "adresa",
+   "rok"
+  ],
+  "drills": [
+   "formulas-office"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 72,
+  "week": 36,
+  "day": "Thursday",
+  "level": "B1",
+  "titleSr": "Kod lekara",
+  "titleEn": "At the doctor",
+  "canDo": "I can describe symptoms, understand instructions and buy medicine.",
+  "vocabularyField": "zdravlje",
+  "words": [
+   "bol",
+   "temperatura",
+   "lekar",
+   "recept",
+   "lek",
+   "kašljati",
+   "alergija",
+   "pritisak",
+   "pregled",
+   "apoteka"
+  ],
+  "drills": [
+   "boleti",
+   "formulas-doctor"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 73,
+  "week": 37,
+  "day": "Tuesday",
+  "level": "B2",
+  "titleSr": "Glagolske imenice",
+  "titleEn": "Verbal nouns",
+  "canDo": "I can turn an action into a thing: čitanje, putovanje, učenje.",
+  "vocabularyField": "navike i delatnosti",
+  "words": [
+   "čitanje",
+   "pušenje",
+   "učenje",
+   "putovanje",
+   "pitanje",
+   "rešenje",
+   "pisanje",
+   "spavanje",
+   "kupovina",
+   "rad"
+  ],
+  "drills": [
+   "vnoun"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 74,
+  "week": 37,
+  "day": "Thursday",
+  "level": "B2",
+  "titleSr": "Aorist u govoru",
+  "titleEn": "The aorist, alive and well",
+  "canDo": "I can understand and use odoh, rekoh, dođe and pade.",
+  "vocabularyField": "brze radnje",
+  "words": [
+   "otići",
+   "reći",
+   "doći",
+   "pasti",
+   "videti",
+   "ostati",
+   "stići",
+   "umreti",
+   "pojesti",
+   "nestati"
+  ],
+  "drills": [
+   "aorist"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 75,
+  "week": 38,
+  "day": "Tuesday",
+  "level": "B2",
+  "titleSr": "Imperfekat: prepoznavanje",
+  "titleEn": "The imperfect: recognition only",
+  "canDo": "I can recognise beše, bejah and govoraše in books and songs.",
+  "vocabularyField": "stare priče",
+  "words": [
+   "biti",
+   "imati",
+   "kralj",
+   "car",
+   "zlatan",
+   "selo",
+   "bajka",
+   "narod",
+   "vila",
+   "reka"
+  ],
+  "drills": [
+   "imperfect",
+   "aorist"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 76,
+  "week": 38,
+  "day": "Thursday",
+  "level": "B2",
+  "titleSr": "Svi predlozi po padežima",
+  "titleEn": "Every preposition by case",
+  "canDo": "I can pick the right case after any preposition.",
+  "vocabularyField": "odnosi u prostoru i vremenu",
+  "words": [
+   "zbog",
+   "radi",
+   "uprkos",
+   "prema",
+   "između",
+   "preko",
+   "umesto",
+   "osim",
+   "tokom",
+   "među"
+  ],
+  "drills": [
+   "preps-all"
+  ],
+  "items": 7
+ },
+ {
+  "lesson": 77,
+  "week": 39,
+  "day": "Tuesday",
+  "level": "B2",
+  "titleSr": "Idiomi",
+  "titleEn": "Idioms",
+  "canDo": "I can understand and use twenty everyday idioms.",
+  "vocabularyField": "izreke",
+  "words": [
+   "glava",
+   "nos",
+   "ruka",
+   "oko",
+   "srce",
+   "mačka",
+   "džak",
+   "voda",
+   "zub",
+   "jezik"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 78,
+  "week": 39,
+  "day": "Thursday",
+  "level": "B2",
+  "titleSr": "Kolokacije",
+  "titleEn": "Collocations: words that live together",
+  "canDo": "I can choose the verb a native would choose.",
+  "vocabularyField": "glagol i imenica",
+  "words": [
+   "odluka",
+   "greška",
+   "pažnja",
+   "korak",
+   "briga",
+   "utisak",
+   "doneti",
+   "voditi",
+   "praviti",
+   "skrenuti"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 79,
+  "week": 40,
+  "day": "Tuesday",
+  "level": "B2",
+  "titleSr": "Sleng",
+  "titleEn": "Slang",
+  "canDo": "I can understand a conversation between friends in Belgrade.",
+  "vocabularyField": "ulica",
+  "words": [
+   "brat",
+   "lik",
+   "kul",
+   "ekipa",
+   "gajba",
+   "keva",
+   "ćale",
+   "cimati",
+   "blejati",
+   "kapirati"
+  ],
+  "drills": [
+   "pairs",
+   "register"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 80,
+  "week": 40,
+  "day": "Thursday",
+  "level": "B2",
+  "titleSr": "Formalni registar",
+  "titleEn": "Formal register",
+  "canDo": "I can sound educated without sounding like a form.",
+  "vocabularyField": "zvaničan govor",
+  "words": [
+   "poštovani",
+   "izraziti",
+   "zahvalnost",
+   "povodom",
+   "ukoliko",
+   "međutim",
+   "naime",
+   "stoga",
+   "predložiti",
+   "obavestiti"
+  ],
+  "drills": [
+   "pairs",
+   "register"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 81,
+  "week": 41,
+  "day": "Tuesday",
+  "level": "B2",
+  "titleSr": "Psovke: razumevanje",
+  "titleEn": "Swearing: understanding it",
+  "canDo": "I can tell a joke from a threat, and swear softly without shocking anyone.",
+  "vocabularyField": "emocije i ton",
+  "words": [
+   "psovka",
+   "bes",
+   "vrag",
+   "dođavola",
+   "sranje",
+   "budala",
+   "ton",
+   "uvreda",
+   "šala"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 82,
+  "week": 41,
+  "day": "Thursday",
+  "level": "B2",
+  "titleSr": "Četiri akcenta",
+  "titleEn": "The four pitch accents",
+  "canDo": "I can hear the difference between grȁd and grȃd and know the rules.",
+  "vocabularyField": "izgovor",
+  "words": [
+   "grad",
+   "luk",
+   "žena",
+   "ruka",
+   "kuća",
+   "voda",
+   "kupiti",
+   "pas",
+   "noga",
+   "selo"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 83,
+  "week": 42,
+  "day": "Tuesday",
+  "level": "B2",
+  "titleSr": "Vesti",
+  "titleEn": "The language of the news",
+  "canDo": "I can read a news article and see what it doesn't say.",
+  "vocabularyField": "mediji",
+  "words": [
+   "vest",
+   "izvor",
+   "vlada",
+   "izjaviti",
+   "navodno",
+   "prema",
+   "saopštiti",
+   "sudar",
+   "poplava",
+   "štrajk"
+  ],
+  "drills": [
+   "pairs",
+   "passive"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 84,
+  "week": 42,
+  "day": "Thursday",
+  "level": "B2",
+  "titleSr": "Formalno pismo i biografija",
+  "titleEn": "Formal letters and the CV",
+  "canDo": "I can apply for a job in writing.",
+  "vocabularyField": "konkurs",
+  "words": [
+   "biografija",
+   "iskustvo",
+   "obrazovanje",
+   "veština",
+   "prijava",
+   "poštovanje",
+   "preporuka",
+   "diploma",
+   "jezik",
+   "radni"
+  ],
+  "drills": [
+   "formulas-work"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 85,
+  "week": 43,
+  "day": "Tuesday",
+  "level": "B2",
+  "titleSr": "Medicinska dokumentacija",
+  "titleEn": "Medical documents",
+  "canDo": "I can read a discharge letter and know what to ask.",
+  "vocabularyField": "nalazi",
+  "words": [
+   "nalaz",
+   "dijagnoza",
+   "terapija",
+   "uput",
+   "bolnica",
+   "krv",
+   "snimak",
+   "operacija",
+   "kontrola",
+   "alergija"
+  ],
+  "drills": [
+   "pairs",
+   "formulas-doctor"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 86,
+  "week": 43,
+  "day": "Thursday",
+  "level": "B2",
+  "titleSr": "Pravna dokumentacija",
+  "titleEn": "Legal documents",
+  "canDo": "I can read a contract and find the sentence that matters.",
+  "vocabularyField": "ugovori",
+  "words": [
+   "ugovor",
+   "član",
+   "strana",
+   "potpis",
+   "rok",
+   "obaveza",
+   "pravo",
+   "vlasnik",
+   "zakup",
+   "overiti"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 87,
+  "week": 44,
+  "day": "Tuesday",
+  "level": "B2",
+  "titleSr": "Slava i kumstvo",
+  "titleEn": "Slava and godparenthood",
+  "canDo": "I can walk into a slava and know exactly what to do.",
+  "vocabularyField": "običaji",
+  "words": [
+   "slava",
+   "domaćin",
+   "svetac",
+   "sveća",
+   "kolač",
+   "žito",
+   "kum",
+   "kuma",
+   "gost",
+   "čestitati"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 88,
+  "week": 44,
+  "day": "Thursday",
+  "level": "B2",
+  "titleSr": "Praznici i kulturne reference",
+  "titleEn": "Holidays and cultural references",
+  "canDo": "I can greet people on holidays and get the jokes everyone gets.",
+  "vocabularyField": "kultura",
+  "words": [
+   "Božić",
+   "Uskrs",
+   "jaje",
+   "praznik",
+   "pesma",
+   "film",
+   "običaj",
+   "ples",
+   "muzika",
+   "citat"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 89,
+  "week": 45,
+  "day": "Tuesday",
+  "level": "C1",
+  "titleSr": "Čitanje: Andrić i Kiš",
+  "titleEn": "Reading: Andrić and Kiš",
+  "canDo": "I can follow a long literary sentence and hear the author's voice.",
+  "vocabularyField": "književnost",
+  "words": [
+   "most",
+   "reka",
+   "rečenica",
+   "pisac",
+   "pamćenje",
+   "pepeo",
+   "spisak",
+   "ćutanje",
+   "obala",
+   "roman"
+  ],
+  "drills": [
+   "koji",
+   "order"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 90,
+  "week": 45,
+  "day": "Thursday",
+  "level": "C1",
+  "titleSr": "Čitanje: Pekić i Crnjanski",
+  "titleEn": "Reading: Pekić and Crnjanski",
+  "canDo": "I can hear irony, and commas that sing.",
+  "vocabularyField": "književnost",
+  "words": [
+   "seoba",
+   "zavičaj",
+   "ironija",
+   "zvezda",
+   "duša",
+   "nebo",
+   "tuga",
+   "istorija",
+   "porodica",
+   "magla"
+  ],
+  "drills": [
+   "order",
+   "clitic-stack"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 91,
+  "week": 46,
+  "day": "Tuesday",
+  "level": "C1",
+  "titleSr": "Film bez titla",
+  "titleEn": "Film without subtitles",
+  "canDo": "I can follow fast speech with swallowed sounds.",
+  "vocabularyField": "brz govor",
+  "words": [
+   "film",
+   "scena",
+   "glumac",
+   "titl",
+   "uloga",
+   "tišina",
+   "smeh",
+   "brzina",
+   "zvuk",
+   "kraj"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 92,
+  "week": 46,
+  "day": "Thursday",
+  "level": "C1",
+  "titleSr": "Televizija i debate",
+  "titleEn": "TV and debates",
+  "canDo": "I can interrupt, disagree and keep the floor politely.",
+  "vocabularyField": "rasprava",
+  "words": [
+   "stav",
+   "činjenica",
+   "argument",
+   "mišljenje",
+   "tvrditi",
+   "slagati",
+   "prekidati",
+   "dokaz",
+   "tačka",
+   "gledište"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 93,
+  "week": 47,
+  "day": "Tuesday",
+  "level": "C1",
+  "titleSr": "Govori: Vojvodina i Šumadija",
+  "titleEn": "Speech: Vojvodina and Šumadija",
+  "canDo": "I can place a speaker from the north or the centre by ear.",
+  "vocabularyField": "kraj i govor",
+  "words": [
+   "salaš",
+   "ravnica",
+   "paor",
+   "astal",
+   "sokak",
+   "brdo",
+   "zavičaj",
+   "govor",
+   "polako",
+   "kecelja"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 94,
+  "week": 47,
+  "day": "Thursday",
+  "level": "C1",
+  "titleSr": "Južni govori",
+  "titleEn": "Southern speech",
+  "canDo": "I can follow Niš, Leskovac and Vranje, where cases melt away.",
+  "vocabularyField": "jug",
+  "words": [
+   "jug",
+   "paprika",
+   "ajvar",
+   "roštilj",
+   "duša",
+   "brdo",
+   "inat",
+   "pečurka",
+   "sever",
+   "govor"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 95,
+  "week": 48,
+  "day": "Tuesday",
+  "level": "C1",
+  "titleSr": "Bosanski, hrvatski, crnogorski, srpski",
+  "titleEn": "The four standards",
+  "canDo": "I can recognise a Croatian or Bosnian word and choose the Serbian one.",
+  "vocabularyField": "razlike",
+  "words": [
+   "hleb",
+   "voz",
+   "vazduh",
+   "fudbal",
+   "pozorište",
+   "nedelja",
+   "hiljada",
+   "januar",
+   "ko",
+   "jezik"
+  ],
+  "drills": [
+   "pairs",
+   "variants"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 96,
+  "week": 48,
+  "day": "Thursday",
+  "level": "C1",
+  "titleSr": "Turcizmi, germanizmi, hungarizmi",
+  "titleEn": "Turkish, German and Hungarian loans",
+  "canDo": "I can guess where a word came from and why it stayed.",
+  "vocabularyField": "istorija reči",
+  "words": [
+   "čarapa",
+   "jastuk",
+   "šećer",
+   "džep",
+   "šrafciger",
+   "flaša",
+   "farba",
+   "varoš",
+   "ašov",
+   "kapija"
+  ],
+  "drills": [
+   "pairs"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 97,
+  "week": 49,
+  "day": "Tuesday",
+  "level": "C1",
+  "titleSr": "Akademski jezik",
+  "titleEn": "Academic Serbian",
+  "canDo": "I can define, compare, hedge and cite.",
+  "vocabularyField": "nauka",
+  "words": [
+   "istraživanje",
+   "rezultat",
+   "pojam",
+   "uporediti",
+   "zaključak",
+   "uzrok",
+   "posledica",
+   "primer",
+   "autor",
+   "teorija"
+  ],
+  "drills": [
+   "pairs",
+   "passive"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 98,
+  "week": 49,
+  "day": "Thursday",
+  "level": "C1",
+  "titleSr": "Poslovni srpski",
+  "titleEn": "Professional Serbian",
+  "canDo": "I can lead a meeting, negotiate and write a clear email.",
+  "vocabularyField": "pregovori",
+  "words": [
+   "pregovor",
+   "ponuda",
+   "dogovor",
+   "budžet",
+   "klijent",
+   "rok",
+   "predlog",
+   "uslov",
+   "popust",
+   "saradnja"
+  ],
+  "drills": [
+   "pairs",
+   "formulas-work"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 99,
+  "week": 50,
+  "day": "Tuesday",
+  "level": "C1",
+  "titleSr": "Humor, ironija, igra rečima",
+  "titleEn": "Humour, irony and wordplay",
+  "canDo": "I can make a Serbian laugh on purpose.",
+  "vocabularyField": "smeh",
+  "words": [
+   "šala",
+   "vic",
+   "ironija",
+   "poenta",
+   "smeh",
+   "publika",
+   "tajna",
+   "ozbiljan",
+   "nespretan",
+   "duhovit"
+  ],
+  "drills": [
+   "pairs",
+   "order"
+  ],
+  "items": 6
+ },
+ {
+  "lesson": 100,
+  "week": 50,
+  "day": "Thursday",
+  "level": "C1",
+  "titleSr": "Esej i prezentacija",
+  "titleEn": "Essays and presentations",
+  "canDo": "I can speak in front of people and leave them with one sentence.",
+  "vocabularyField": "sopstveni glas",
+  "words": [
+   "tema",
+   "teza",
+   "uvod",
+   "zaključak",
+   "publika",
+   "glas",
+   "primer",
+   "priča",
+   "jezik",
+   "dom"
+  ],
+  "drills": [
+   "clitic-stack",
+   "case-all"
+  ],
+  "items": 6
+ }
+]

@@ -185,7 +185,7 @@ function adjectiveForms(l: Lemma): Form[] {
   const stem = o.st ?? (def ? w.slice(0, -1) : w)
   const out = adjForms(w, stem, 'a', '1', def, 'soft' in o ? true : undefined)
     .filter(([f, t]) => !('poss' in o && f === stem + 'i' && t[3] === 's'))
-  if (!('nocmp' in o) && !def) {
+  if (!('nocmp' in o) && (!def || o.cmp)) {
     const cmp = o.cmp ?? stem + 'iji'
     for (const c of cmp.split('/')) {
       out.push(...adjForms(c, c.slice(0, -1), 'a', '2', true, true))

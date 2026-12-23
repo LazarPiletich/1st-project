@@ -298,3 +298,28 @@ dvaput|r|twice|
 otkad|c|since (when)|
 otkako|c|since|
 l'|q|question word (spoken li)|
+ukoliko|c|if (formal)|
+pobogu|x|for heaven's sake|
+dođavola|x|damn it|
+naglas|r|aloud|
+makar|r|at least|
+napamet|r|by heart|
+naizust|r|by heart|
+vaistinu|r|truly (ritual reply)|
+drukčije|r|differently|
+stalno|r|constantly|
+drugde|r|elsewhere|
+lele|x|oh my!|
+prekasno|r|too late|
+izdaleka|r|from afar|
+dvanaestoro|u|twelve (mixed group)|
+kul|r|cool (slang)|
+taman|r|just right, just in time|
+haha|x|ha ha|
+hej|x|hey|
+dogovoreno|x|agreed, deal|
+dogodine|r|next year|
+nazdravlje|x|cheers; bless you|
+super|r|great|
+upomoć|x|help!|
+vaskrse|x|(He) is risen|

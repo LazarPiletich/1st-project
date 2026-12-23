@@ -1,0 +1,395 @@
+@ 89|andric-kis|C1|Čitanje: Andrić i Kiš|Reading: Andrić and Kiš
+can|I can follow a long literary sentence and hear the author's voice.
+field|književnost
+words|most reka rečenica pisac pamćenje pepeo spisak ćutanje obala roman
+dia|cols|Andrić:calm;wise;river;time|Kiš:lists;documents;loss;irony
+card|Ivo Andrić|Nobel Prize 1961. *Na Drini ćuprija* tells four centuries through one bridge. His sentences are slow and measured, and often end in a thought anyone could sign. Read him for order: subject, landscape, person, wisdom.
+ex|Most je stajao, a ljudi su prolazili.|The bridge stood, and people passed.
+card|Danilo Kiš|*Bašta, pepeo; Grobnica za Borisa Davidoviča; Enciklopedija mrtvih.* Kiš lists: objects, dates, names. The list is his way of mourning. Read him for rhythm and for what is missing from the list.
+dia|chain|kofer|naočare|red vožnje|jedna cipela
+card|How to read a sentence like that|Find the verb, then the subject in the nominative, then peel off *koji* and *-ći*. A sixty-word sentence is still one train with many carriages.
+ex|Ono što nije zapisano, nije se ni dogodilo.|What isn't written down didn't happen either.
+text|Dva načina da se opiše klupa|Two ways to describe a bench
+>|Vuk vežba. Prvo piše mirno, kao da ima četiri veka.|Vuk is practising. First he writes calmly, as if he had four centuries.
+>Vuk|„Klupa je stajala pred školom i u njoj je bilo više strpljenja nego u ljudima koji su na njoj sedeli.|"The bench stood in front of the school, and there was more patience in it than in the people who sat on it.
+>Vuk|Jer drvo pamti drugačije od čoveka: ono ne prašta, ali i ne optužuje.“|For wood remembers differently from man: it does not forgive, but neither does it accuse."
+>|Zatim piše spisak.|Then he writes a list.
+>Vuk|„Jedna klupa, hrast. Osamnaest eksera. Tri imena, urezana nožem.|"One bench, oak. Eighteen nails. Three names, carved with a knife.
+>Vuk|Jedno ime{Ns}, precrtano. Ispod: datum. Ispod datuma: ništa.“|One name, crossed out. Below: a date. Below the date: nothing."
+>Jelena|Drugi tekst me je zaboleo.|The second text hurt me.
+>Vuk|Prvi ti kaže šta da osetiš. Drugi{Ns} te pusti{p3s} samu.|The first tells you what to feel. The second leaves you alone.
+q|Koji tekst je zaboleo Jelenu?|Which text hurt Jelena?|Drugi.|Prvi.|Nijedan.
+t|3|The bridge stood, and people passed.|Most je stajao, a ljudi su prolazili.
+t|3|What is not written down is forgotten.|Ono što nije zapisano, zaboravi se. / Što nije zapisano, zaboravlja se. / Ono što nije zapisano, zaboravlja se. / Što nije zapisano, zaboravi se. / Ono što nije zapisano, zaboravljeno je.
+t|3|There was more patience in her than in all of us.|U njoj je bilo više strpljenja nego u svima nama. / Bilo je više strpljenja u njoj nego u svima nama. / U njoj je bilo više strpljenja nego u nama svima.
+t|3|Wood remembers differently from man.|Drvo pamti drugačije od čoveka. / Drvo pamti drukčije od čoveka. / Drvo pamti drugačije nego čovek.
+t|4|The man whose name was crossed out sat on the bench until dark.|Čovek čije{Ns} je ime bilo precrtano sedeo je na klupi do mraka. / Čovek čije je ime precrtano sedeo je na klupi do mraka. / Čovek čije ime je bilo precrtano sedeo je na klupi do mraka.
+t|3|He did not forgive, but neither did he accuse.|Nije praštao, ali nije ni optuživao. / Nije oprostio, ali nije ni optuživao. / On nije praštao, ali nije ni optuživao.
+write|Describe one object from your family's house twice: once slowly and wisely, once as a list.
+speak|Read your list aloud, slowly, with a pause after each line.|Jedan sat. Stoji. Jedna fotografija, bez datuma. Jedan ključ, ni za šta.|One clock. Stopped. One photograph, no date. One key, for nothing.
+life|Open the first page of any Andrić book and read one paragraph aloud.
+gen|koji order
+
+@ 90|pekic-crnjanski|C1|Čitanje: Pekić i Crnjanski|Reading: Pekić and Crnjanski
+can|I can hear irony, and commas that sing.
+field|književnost
+words|seoba zavičaj ironija zvezda duša nebo tuga istorija porodica magla
+dia|cols|Crnjanski:commas;longing;sky;leaving|Pekić:irony;arguments;family;history
+card|Miloš Crnjanski|*Seobe* (1929) and *Roman o Londonu*. He puts a comma where others would breathe, and the sentence begins to sway. His theme is leaving: people who are always moving toward a home that does not exist. You'll know this theme.
+ex|Išli su, polako, kroz maglu, kući.|They went, slowly, through the fog, home.
+card|Borislav Pekić|*Zlatno runo, Besnilo, Kako upokojiti vampira.* Pekić argues with everybody, history included. His irony says the opposite with a straight face, in perfectly formal Serbian. If a polite sentence bothers you, it's probably him.
+dia|scale|kaže:says|tvrdi:claims|udostojio se da kaže:deigned to say
+card|Devices to steal|Crnjanski: verb, comma, adverb, comma. Pekić: formal word in a silly situation. Kiš: list. Andrić: a maxim to finish. Four tools, all yours.
+ex|Bio je, razume se, potpuno iskren.|He was, of course, perfectly sincere.
+text|Aerodrom, dva puta|The airport, twice
+>|Vuk opisuje dan kad su otišli.|Vuk describes the day they left.
+>Vuk|„Otišli smo, u zoru, sa dva kofera, i sa jednim psom, koji je ostao.|"We left, at dawn, with two suitcases, and with one dog, that stayed.
+>Vuk|Nebo je bilo, sećam se, neobično veliko, i nije htelo da se pomeri.“|The sky was, I remember, unusually big, and it did not want to move."
+>|Zatim isti dan, drugačije.|Then the same day, differently.
+>Vuk|„Porodica je, posle zrelog razmišljanja od petnaest minuta, odlučila da spase budućnost.|"The family, after mature reflection lasting fifteen minutes, decided to save the future.
+>Vuk|Budućnost je imala sedam godina i htela je sladoled.“|The future was seven years old and wanted ice cream."
+>Mira|Dušan bi se smejao drugom, a plakao zbog prvog.|Dušan would have laughed at the second and cried over the first.
+>Vuk|Zato su oba za njega.|That's why both are for him.
+q|Šta je „budućnost“ u drugom tekstu?|What is "the future" in the second text?|Mali Vuk.|Amerika.|Pas.
+t|3|They went, slowly, through the fog, home. (commas like Crnjanski)|Išli su, polako, kroz maglu, kući.
+t|3|The sky did not want to move.|Nebo nije htelo da se pomeri. / Nebo se nije htelo pomeriti.
+t|3|After mature reflection, he fell asleep. (ironic, formal)|Posle zrelog razmišljanja, zaspao je. / Nakon zrelog razmišljanja, zaspao je. / Posle zrelog razmišljanja je zaspao.
+t|4|He was always going home, and never arrived.|Uvek je išao kući, a nikad nije stigao. / Uvek je išao kući, i nikad nije stigao. / Stalno je išao kući, a nikad nije stigao. / Uvek je išao kući, a nikada nije stigao.
+t|3|The dog that stayed waited for us for years.|Pas koji je ostao čekao nas je godinama. / Pas koji je ostao godinama nas je čekao. / Pas koji je ostao nas je čekao godinama.|After the *koji* clause the main sentence starts counting again.
+t|3|He was, of course, perfectly sincere. (ironic)|Bio je, naravno, potpuno iskren. / Bio je, razume se, potpuno iskren. / On je, naravno, bio potpuno iskren. / Bio je, naravno, savršeno iskren.
+write|Describe your family's move twice: once so it hurts, once so people laugh.
+speak|Read your first version slowly, the second completely seriously.|Otišli smo, u zoru, i niko nije pogledao nazad.|We left, at dawn, and nobody looked back.
+life|Ask a parent to describe the day they left. Write down their exact words.
+gen|order clitic-stack
+
+@ 91|film|C1|Film bez titla|Film without subtitles
+can|I can follow fast speech with swallowed sounds.
+field|brz govor
+words|film scena glumac titl uloga tišina smeh brzina zvuk kraj
+dia|cols|written:hoćeš li;šta radiš;ne znam;gospodine|spoken:'oš;šta rai'š;nez'm;gos'ine
+card|What disappears|H at the start: *'oću, 'ajde, 'leb*. Middle sounds: *šta rai'š*, *gledo sam*, *reko mi je*, *'de si*. Whole syllables: *če'ri* for *četiri*, *šes'* for *šest*, *je'n* for *jedan*. You heard all this as a child.
+ex|Hajde, hoćeš li da idemo?|Come on, shall we go?
+card|How to watch|First time without subtitles, for the plot only. Second time, one scene of three minutes, with pauses: write down what you hear, not what should be there. Third time, normally again. One scene a week is enough.
+dia|chain|gledaj|zapiši|proveri|gledaj opet
+card|Where to start|Slow and clear: *Maratonci*, *Varljivo leto '68*. Medium: *Mi nismo anđeli*, *Lajanje na zvezde*. Fast and dirty: *Rane*, *Južni vetar*. If you understand the last one, you can put this app away.
+ex|Pusti opet tu scenu.|Play that scene again.
+pairs|What is the full form?|'oću=hoću;'ajde=hajde;'leb=hleb;gledo=gledao;reko=rekao;'de si=gde si;če'ri=četiri;je'n=jedan;šes'=šest;je l'=je li;neam=nemam;kolko=koliko;al'=ali;nek=neka;fala=hvala
+text|Projekcija|The screening
+>|Petkom se u školi prikazuju filmovi. Projektor je Radovanov, platno je bakin čaršav.|On Fridays films are shown at the school. The projector is Radovan's, the screen is Grandma's bed sheet.
+>Milan|Pojačaj, ništa ne čujem!|Turn it up, I can't hear a thing!
+>Dete|Pa film je nem, deda{Vs} Milane.|But it's a silent film, Grandpa Milan.
+>Milan|Onda utišaj ovu decu.|Then turn these children down.
+>|Posle toga su gledali film u kojem svi viču. Vuk je prvi put razumeo svaku reč.|After that they watched a film in which everyone shouts. For the first time Vuk understood every word.
+>Vuk|Bez titla! Razumeo sam čak i šalu!|Without subtitles! I even understood the joke!
+>Jelena|Koju?|Which one?
+>Vuk|Ne umem da je prevedem.|I can't translate it.
+>Jelena|E, sad si stvarno razumeo.|Well, now you've really understood.
+q|Šta služi kao platno?|What serves as the screen?|Bakin čaršav.|Zid.|Stolnjak.
+t|2|Write it out in full: 'Oš da idemo?|Hoćeš li da idemo? / Hoćeš da idemo?
+t|2|Write it out in full: Gledo sam to, al' ništa nisam razumeo.|Gledao sam to, ali ništa nisam razumeo.
+t|2|Play that scene again. (to a friend)|Pusti opet tu scenu. / Pusti ponovo tu scenu. / Pusti tu scenu opet. / Pusti tu scenu ponovo.
+t|3|I understood every word without subtitles. (you, a man)|Razumeo sam svaku reč bez titla. / Bez titla sam razumeo svaku reč. / Razumeo sam svaku reč bez titlova.
+t|3|The film in which everyone shouts is my favourite.|Film u kojem svi viču mi je omiljeni{Ns}. / Film u kojem svi viču je moj omiljeni. / Omiljeni mi je film u kojem svi viču. / Film u kom svi viču mi je omiljeni.
+t|3|He speaks so fast that I only catch every third word.|Govori tako brzo da hvatam samo svaku treću reč. / Priča tako brzo da hvatam samo svaku treću reč. / Govori toliko brzo da hvatam samo svaku treću reč. / Priča toliko brzo da hvatam samo svaku treću reč.
+write|Transcribe one minute of a Serbian film exactly as spoken, then write it in standard Serbian.
+speak|Retell a film scene as if you were the characters: two voices.|Kaže on: gde si bio? Kaže ona: a što te zanima?|He says: where were you? She says: why do you care?
+life|Watch one scene tonight without subtitles, twice.
+gen|pairs
+
+@ 92|debates|C1|Televizija i debate|TV and debates
+can|I can interrupt, disagree and keep the floor politely.
+field|rasprava
+words|stav činjenica argument mišljenje tvrditi slagati prekidati dokaz tačka gledište
+dia|scale|Možda, ali...:soft|Ne slažem se.:clear|To nije tačno.:hard|Lažete.:war
+card|Taking the floor|*Ako smem da dodam... Samo trenutak... Dozvolite da završim. Da se nadovežem na ovo... Vraćam se na pitanje.* Serbian debates overlap. If you wait for silence, you'll wait forever.
+ex|Dozvolite da završim.|Allow me to finish.
+card|Disagreeing with style|*Slažem se, ali... S jedne strane... s druge strane... To stoji, međutim... Ne bih se složio. Odakle vam taj podatak?* Attack the claim, not the person. The person will be offended anyway.
+ex|S jedne strane, to je tačno.|On the one hand, that's true.
+card|Tricks to recognise|*Kao što svi znamo* (nobody knows it). *Narod kaže* (I say). *Neću da komentarišem* (comments for five minutes). *Uz dužno poštovanje* (none follows).
+dia|cols|says:kao što svi znamo;uz dužno poštovanje|means:nemam dokaz;sad ću da vas uvredim
+ex|Uz dužno poštovanje, to nije tačno.|With all due respect, that's not true.
+pairs|What is it for?|dozvolite da završim=keep the floor;ako smem da dodam=get into the conversation;odakle vam taj podatak=ask for proof;s druge strane=add a counterargument;da se nadovežem=continue someone's thought;vratimo se na temu=stop a digression;ne bih se složio=disagree politely;uz dužno poštovanje=announce an attack;da sumiramo=close the discussion;to stoji=concede a point
+text|Debata|The debate
+>Voditeljka|Večeras: da li male škole imaju smisla? Izvolite.|Tonight: do small schools make sense? Go ahead.
+>Stručnjak|Kao što svi znamo, škola sa pet đaka je preskupa.|As we all know, a school with five pupils is too expensive.
+>Vuk|Dozvolite, odakle vam taj podatak?|Excuse me, where do you get that figure?
+>Stručnjak|Uz dužno poštovanje, vi niste ekonomista.|With all due respect, you're not an economist.
+>Vuk|Nisam. Ali jedan đak kod nas košta manje od parkinga ispred vaše zgrade.|I'm not. But one pupil at our school costs less than the car park in front of your building.
+>Voditeljka|Gospodo, jedan po jedan.|Gentlemen, one at a time.
+>Stručnjak|To stoji, međutim, parking koristi mnogo ljudi.|Granted, however, many people use the car park.
+>Vuk|I školu. Samo ne u isto{As} vreme{As}.|The school too. Just not at the same time.
+q|Šta je po Vuku skuplje od jednog đaka?|What, according to Vuk, costs more than one pupil?|Parking.|Hotel.|Krov.
+t|2|Allow me to finish. (polite)|Dozvolite da završim. / Dozvolite mi da završim. / Molim vas, dozvolite da završim.
+t|2|I don't agree with you. (polite)|Ne slažem se s vama. / Ne slažem se sa vama.
+t|3|On the one hand it's expensive, on the other hand it's worth it.|S jedne strane je skupo, s druge strane se isplati. / S jedne strane je skupo, a s druge se isplati. / S jedne strane je skupo, a s druge strane se isplati. / S jedne strane skupo je, s druge strane isplati se.
+t|3|Where do you get that information? (polite)|Odakle vam taj podatak? / Odakle vam ta informacija? / Odakle vam to?
+t|3|I would not agree with that claim. (you, a man)|Ne bih se složio s tom tvrdnjom. / Ne bih se složio sa tom tvrdnjom. / Ja se ne bih složio s tom tvrdnjom. / Ja se ne bih složio sa tom tvrdnjom.
+t|3|Let us return to the topic.|Vratimo se na temu. / Da se vratimo na temu. / Hajde da se vratimo na temu. / Hajdemo nazad na temu.
+write|Write a debate between two people who both have a point. Each speaks four times.
+speak|Defend a view you do not hold for one minute.|Slažem se da je kafa skupa. S druge strane, gde biste drugde pričali tri sata?|I agree that coffee is expensive. On the other hand, where else would you talk for three hours?
+life|Disagree with someone in Serbian today, politely and with one argument.
+gen|pairs
+
+@ 93|north-dialects|C1|Govori: Vojvodina i Šumadija|Speech: Vojvodina and Šumadija
+can|I can place a speaker from the north or the centre by ear.
+field|kraj i govor
+words|salaš ravnica paor astal sokak brdo zavičaj govor polako kecelja
+dia|people|Vojvodina:poolaako|Šumadija:brzo i jasno|Beograd:sve odjednom
+card|Vojvodina: slow and wide|Long vowels, sentences that lie down like the plain. *Di si?* for *gde si*, *kad si doš'o*. German and Hungarian words: *astal* (table), *fruštuk* (breakfast), *paor* (peasant), *salaš* (farm). Words get a tail: *Ta nemoj! Al' je lepo.*
+ex|Polako, gde žuriš?|Slow down, what's the hurry?
+card|Šumadija: near the standard|Standard Serbian leans on the speech of Šumadija and Vojvodina. You'll hear strong *bre*, dropped *h* in *'oću* and *'leb*, and *imaš li kad* with a coffee already poured. Vuk Karadžić's rule holds: write as you speak.
+dia|cols|Vojvodina:astal;fruštuk;di si;salaš|standard:sto;doručak;gde si;farma
+card|What to do with it|Don't imitate. Recognise, enjoy and ask: *Odakle ste, ako smem da pitam?* Nothing opens people like interest in how they talk.
+ex|Odakle ste, ako smem da pitam?|Where are you from, if I may ask?
+pairs|What is the standard word?|astal=sto;fruštuk=doručak;paor=seljak;di=gde;sokak=ulica;ajnfort=ulaz za kola;kibicovati=gledati radoznalo;šlajpik=novčanik;ringlov=vrsta šljive;fala=hvala;doš'o=došao;kecelja=pregača
+text|Vikend u ravnici|A weekend on the plain
+>|Nova učiteljica je pozvala Vuka i Jelenu kod svojih na salaš.|The new teacher invited Vuk and Jelena to her parents' farm.
+>Čika Lajoš|Di{?} ste, deco? Sedite za astal, taman{r} za fruštuk.|There you are, children. Sit at the table, just in time for breakfast.
+>|Bilo je jedanaest sati. Na stolu je bilo hrane za dvanaestoro.|It was eleven o'clock. There was food for twelve on the table.
+>Vuk|Mi smo samo svratili, na sat vremena.|We've just dropped in, for an hour.
+>Čika Lajoš|Ta nemoj. Od čega bežiš, dete? Vidi, nigde nema brda, sve se vidi.|Come now. What are you running from, child? Look, no hills anywhere, you can see everything.
+>|Otišli su sutradan uveče.|They left the next evening.
+>Jelena|Znaš li da si počeo da govoriš sporije?|Do you know you've started talking more slowly?
+>Vuk|Ta nemoj.|Come now.
+q|Kad su otišli?|When did they leave?|Sutradan uveče.|Posle sat vremena.|U podne.
+t|2|In standard Serbian: Di si, šta radiš?|Gde si, šta radiš?
+t|2|In standard Serbian: Sedi za astal.|Sedi za sto.
+t|3|Where are you from, if I may ask? (polite)|Odakle ste, ako smem da pitam? / Odakle ste, ako smem pitati? / Odakle ste vi, ako smem da pitam?
+t|3|In Vojvodina people speak more slowly than in Belgrade.|U Vojvodini se govori sporije nego u Beogradu. / U Vojvodini ljudi govore sporije nego u Beogradu. / U Vojvodini ljudi pričaju sporije nego u Beogradu. / U Vojvodini se priča sporije nego u Beogradu.
+t|3|You can tell by his speech that he's from the north.|Po govoru se vidi da je sa severa. / Po govoru mu se čuje da je sa severa. / Vidi se po govoru da je sa severa. / Čuje se po govoru da je sa severa. / Po govoru se čuje da je sa severa.
+t|2|We just dropped in for an hour. (men or mixed)|Svratili smo samo na sat vremena. / Samo smo svratili na sat vremena. / Samo smo svratili na sat. / Mi smo samo svratili na sat vremena.
+write|Describe a landscape so that the reader can tell from the rhythm whether it's a plain or a mountain.
+speak|Say the same sentence three ways: tired, urgent, and like someone from the plain.|Polako, stići ćemo. Nigde ne gori.|Easy, we'll get there. Nothing's on fire.
+life|Ask a Serbian speaker which town their accent comes from.
+gen|pairs
+
+@ 94|south-dialects|C1|Južni govori|Southern speech
+can|I can follow Niš, Leskovac and Vranje, where cases melt away.
+field|jug
+words|jug paprika ajvar roštilj duša brdo inat pečurka sever govor
+dia|cols|South says:sas mene;idem kod mater;po-dobar|standard:sa mnom;idem kod majke;bolji
+card|A Serbian without endings|In the south, *torlački* speech, the cases collapse to one form after a preposition: *sas ženu, od brata, u Niš*. Comparatives grow a prefix: *po-dobar, naj-dobar*. The future: *će dođem*. Stress falls on the end: *ženȁ*. Sound familiar?
+ex|Na jugu se govori drugačije.|In the south they speak differently.
+card|This is not broken Serbian|It is one of the oldest and most consistent dialects, with its own rules, and kin to Macedonian and Bulgarian. Your missing endings are something else, but it helps to know that a million people live well with two cases.
+dia|scale|Niš:mild|Leskovac:strong|Vranje:strongest
+card|Words of the south|*Bre* at every step. *Ič*: not at all. *Kude*: where. *Što praviš*: what are you doing. *Lele*: oh dear. Read Bora Stanković for beauty and Stevan Sremac for laughs.
+ex|Lele, kako je lepo ovde!|Oh my, how lovely it is here!
+pairs|What is the standard form?|sas mene=sa mnom;će dođem=doći ću;po-dobar=bolji;naj-dobar=najbolji;kude=gde;što praviš=šta radiš;ič=nimalo;kod mater=kod majke;od brata mi=od mog brata;lele=jao;kvo=šta;u kuću sam=u kući sam
+text|Leskovac|Leskovac
+>|Stefan vodi Vuka na festival roštilja u Leskovac.|Stefan takes Vuk to the barbecue festival in Leskovac.
+>Majstor|Kude{?} si, bre? Će jedeš li?|Where've you been? Are you gonna eat?
+>Vuk|Hoću. Jednu pljeskavicu, molim.|I am. One pljeskavica, please.
+>Majstor|Jednu? Ič{?} ne valja jedna. Uzmi dve.|One? One's no good at all. Take two.
+>Vuk|Izvinite, da li vi koristite padeže?|Excuse me, do you use cases?
+>Majstor|Kakvi padeži! Kome trebaju padeži, nek ide u Novi Sad.|Cases? Anyone who needs cases can go to Novi Sad.
+>|Vuk je stajao kao gromom pogođen. Dve godine je učio nastavke.|Vuk stood as if struck by lightning. He had been learning endings for two years.
+>Stefan|Nemoj ni slučajno da odustaneš. Baka bi me ubila.|Don't you dare give up. Your grandma would kill me.
+q|Gde treba da ide onaj kome trebaju padeži?|Where should someone who needs cases go?|U Novi Sad.|U Niš.|U Leskovac.
+t|2|In standard Serbian: Će dođem sutra.|Doći ću sutra. / Sutra ću doći. / Ja ću doći sutra. / Doći ću ja sutra.
+t|2|In standard Serbian: Idem sas ženu.|Idem sa ženom. / Idem s ženom.|The standard keeps the instrumental: *sa ženom*.
+t|2|In standard Serbian: Ovaj ajvar je po-dobar.|Ovaj ajvar je bolji.
+t|3|In standard Serbian: Bio sam kod mater u bolnicu.|Bio sam kod majke u bolnici. / Bio sam kod mame u bolnici.
+t|3|He speaks as if there were only two cases.|Govori kao da postoje samo dva padeža. / Govori kao da ima samo dva padeža. / Priča kao da postoje samo dva padeža. / Priča kao da ima samo dva padeža.
+t|3|A dialect is not a mistake.|Dijalekat nije greška. / Dijalekt nije greška.
+write|Write a dialogue between a southerner and a Belgrader who are arguing about food.
+speak|Explain to a friend why a dialect isn't a mistake.|Dijalekat ima svoja pravila. Greška nema.|A dialect has its own rules. A mistake doesn't.
+life|Listen to a clip from Leskovac or Vranje and count how many cases you hear.
+gen|pairs
+
+@ 95|bcms|C1|Bosanski, hrvatski, crnogorski, srpski|The four standards
+can|I can recognise a Croatian or Bosnian word and choose the Serbian one.
+field|razlike
+words|hleb voz vazduh fudbal pozorište nedelja hiljada januar ko jezik
+dia|cols|Serbian:hleb;voz;hiljada;januar|Croatian:kruh;vlak;tisuća;siječanj
+card|One system, four standards|You understand all of it. Three layers differ: the *jat* sound (*mleko* and *mlijeko*, *deca* and *djeca*), words (*voz* and *vlak*), and a little grammar (*hoću da idem* and *hoću ići*). You produce Ekavian. The rest you recognise.
+ex|Razumem sve, ali govorim ekavski.|I understand everything, but I speak Ekavian.
+card|Your most likely mix-ups|Depending on who raised you: *tjedan, kruh, zrak, nogomet, tko, juha, kolodvor* are Croatian. *Sedmica, hljeb, historija, kahva, lahko* are Bosnian. None is wrong. In a Belgrade text they stand out.
+dia|people|Beograd:hleb, voz, ko|Zagreb:kruh, vlak, tko|Sarajevo:hljeb, voz, ko
+card|Tact|The language has several names, and every name belongs to someone. Safe option: *naš jezik*, "our language". Nobody will be offended and everybody will know what you mean.
+ex|Kako kod vas kažu za ovo?|What do people call this where you're from?
+pairs|Which is the Serbian word?|kruh=hleb;vlak=voz;zrak=vazduh;tjedan=nedelja;tisuća=hiljada;nogomet=fudbal;kazalište=pozorište;juha=supa;kolodvor=stanica;tko=ko;siječanj=januar;tvornica=fabrika;mlijeko=mleko;djeca=deca;historija=istorija;otok=ostrvo;povijest=istorija;rajčica=paradajz;kava=kafa;žlica=kašika
+text|Tri prevoda|Three translations
+>|Vukova firma dobija tekst iz Zagreba, Sarajeva i Podgorice.|Vuk's company gets a text from Zagreb, Sarajevo and Podgorica.
+>Vuk|Ovo treba prevesti na srpski? Pa ja sve razumem.|This needs translating into Serbian? But I understand all of it.
+>Ivana|Razumeš, ali čitalac će na „tisuću{?}“ stati, a na „tjedan{?}“ sesti.|You do, but the reader will stop at "tisuća" and sit down at "tjedan".
+>Vuk|Moja mama kaže „tjedan{?}“. Njena mama je iz Slavonije.|My mum says "tjedan". Her mum is from Slavonia.
+>Ivana|Zato si ti ovde. Ti čuješ šta je odakle.|That's why you're here. You can hear what comes from where.
+>|Celog života je mešao reči i stideo se. Sad ga plaćaju za to.|All his life he had mixed the words and been ashamed. Now they pay him for it.
+q|Zašto je Vuk dobar za taj posao?|Why is Vuk good for that job?|Čuje odakle je koja reč.|Zna hrvatski.|Brzo piše.
+t|2|In Serbian: Vlak kasni tjedan dana.|Voz kasni nedelju dana. / Voz kasni sedam dana. / Voz kasni sedmicu dana.
+t|2|In Serbian: Tko želi kruh i juhu?|Ko želi hleb i supu? / Ko hoće hleb i supu?
+t|2|In Serbian: Djeca piju mlijeko.|Deca piju mleko.
+t|3|In Serbian: U siječnju idemo u kazalište.|U januaru idemo u pozorište.
+t|3|What do people call this where you're from? (polite)|Kako kod vas kažu za ovo? / Kako se ovo kaže kod vas? / Kako kod vas zovu ovo? / Kako se ovo zove kod vas? / Kako to kažu kod vas?
+t|3|I understand everything, but I only speak Ekavian.|Razumem sve, ali govorim samo ekavski. / Sve razumem, ali govorim samo ekavski.
+write|List the words from your home that are not standard Serbian, with their origin and the person who says them.
+speak|Tell the story of one word in your family.|Baka kaže „patlidžan“ za paradajz. Tako znam da smo sa juga.|Grandma says "patlidžan" for tomato. That's how I know we're from the south.
+life|Catch one Croatian or Bosnian word in your own speech today and say its Serbian twin.
+gen|pairs variants
+
+@ 96|loanwords|C1|Turcizmi, germanizmi, hungarizmi|Turkish, German and Hungarian loans
+can|I can guess where a word came from and why it stayed.
+field|istorija reči
+words|čarapa jastuk šećer džep šrafciger flaša farba varoš ašov kapija
+dia|cols|from the Turks:čarapa;jastuk;džep;sat|from the Germans:flaša;farba;šrafciger;šnicla|from the Hungarians:varoš;ašov;bitanga
+card|The house speaks Turkish|*Čarapa, jastuk, čaršav, kapija, džep, kašika, šećer, kafa, bubreg, boja, sat, komšija, inat.* Everything at home that is soft, sweet or stubborn. They no longer feel foreign, and no purist will get them out.
+ex|Stavi šećer u kafu.|Put sugar in the coffee.
+card|The workshop speaks German|*Šrafciger, šlauh, farba, flaša, mašna, šnicla, krompir, cigla, kecelja*. *Šraf, špic, štof*: that hard *š* plus a consonant is a good clue. They came with Austrian trades and stayed in the toolbox.
+dia|hub|kuća|kapija:Turkish|cigla:German|soba:Hungarian|prozor:Slavic
+card|Hungarian and beyond|*Varoš, ašov, bitanga, soba, gulaš* from the Hungarian side. *Ormar* came by the sea from Latin, *patos* from Greek. Today: *lajkovati, mejl, apdejt*. Every century moves in with its own furniture.
+ex|Donesi šrafciger iz šupe.|Bring the screwdriver from the shed.
+pairs|Where is it from?|jastuk=Turkish;čarapa=Turkish;šećer=Turkish;kapija=Turkish;inat=Turkish;šrafciger=German;flaša=German;farba=German;šnicla=German;cigla=German;varoš=Hungarian;ašov=Hungarian;gulaš=Hungarian;mejl=English;patos=Greek;ormar=Latin
+text|Kutija sa alatom|The toolbox
+>|Milan uči decu nazive alata. Svaka reč ima svoj pasoš.|Milan teaches the children the names of tools. Every word has its own passport.
+>Milan|Ovo je šrafciger. Došao s Nemcima. Ovo je ašov, on je Mađar.|This is a šrafciger. Came with the Germans. This is an ašov, he's Hungarian.
+>Dete|A čekić?|And the hammer?
+>Milan|Čekić je Turčin, ali rođen ovde.|The hammer is a Turk, but born here.
+>Dete|A šta je naše?|And what's ours?
+>|Milan je razmislio. Podigao je ruke.|Milan thought. He raised his hands.
+>Milan|Ruke. Ruke su naše. Sve ostalo smo pozajmili.|Hands. The hands are ours. Everything else we borrowed.
+>|Učiteljica je to napisala na tablu.|The teacher wrote it on the board.
+q|Šta je „naše“, po Milanu?|What is "ours", according to Milan?|Ruke.|Čekić.|Ašov.
+t|2|Bring the screwdriver from the shed. (to a friend)|Donesi šrafciger iz šupe. / Donesi mi šrafciger iz šupe. / Donesi odvijač iz šupe.
+t|2|There's a hole in my sock.|Čarapa mi je bušna. / Imam rupu na čarapi. / Imam rupu u čarapi. / Čarapa mi je pocepana.
+t|2|The keys are in my pocket.|Ključevi su mi u džepu. / Ključevi su u mom džepu. / Ključevi su u džepu.
+t|3|Many words that we use every day came from Turkish.|Mnoge reči koje svakodnevno koristimo došle su iz turskog. / Mnoge reči koje koristimo svaki dan došle su iz turskog. / Mnogo reči koje koristimo svaki dan došlo je iz turskog. / Mnoge reči koje koristimo svakog dana došle su iz turskog.
+t|3|He did it out of spite.|Uradio je to iz inata. / To je uradio iz inata. / Iz inata je to uradio.|*Inat* has no clean English word. It is doing it because they said you couldn't.
+t|3|Everything else we borrowed.|Sve ostalo smo pozajmili. / Pozajmili smo sve ostalo.
+write|Describe your kitchen and guess the origin of every word. Check three of them.
+speak|Explain what inat is, with one example from your family.|Inat je kad deda tri godine ne pije kafu, jer je neko rekao da ne može bez nje.|Inat is when Grandpa doesn't drink coffee for three years because someone said he couldn't live without it.
+life|Look around the room and count how many objects have a Turkish or German name.
+gen|pairs
+
+@ 97|academic|C1|Akademski jezik|Academic Serbian
+can|I can define, compare, hedge and cite.
+field|nauka
+words|istraživanje rezultat pojam uporediti zaključak uzrok posledica primer autor teorija
+dia|chain|pitanje|metod|rezultat|tumačenje|zaključak
+card|The author disappears|Academic Serbian prefers *mi* or the passive: *U ovom radu se razmatra... Pokazano je da... Možemo zaključiti...* No *ja mislim*, but *čini se, verovatno, može se pretpostaviti*.
+ex|U ovom radu se razmatra jedno pitanje.|This paper examines one question.
+card|Bones of an argument|*Pre svega, naime, dakle, stoga, ipak, s obzirom na to da, za razliku od, u skladu sa*. Each connector promises something. *Dakle* promises a conclusion, *naime* an explanation. Keep the promise.
+dia|cols|explains:naime;odnosno;to jest|opposes:međutim;ipak;za razliku od|concludes:dakle;stoga;prema tome
+ex|Za razliku od engleskog, srpski ima padeže.|Unlike English, Serbian has cases.
+card|Precision in genitives|Chains of genitives: *analiza rezultata istraživanja uticaja jezika*. Correct and unreadable. Two genitives in a row are fine. At three, use a verb: *analizirali smo kako jezik utiče na...*
+ex|Rezultati pokazuju da je pretpostavka tačna.|The results show that the assumption is correct.
+pairs|What does the connector do?|naime=explains;dakle=concludes;međutim=opposes;stoga=concludes;na primer=illustrates;za razliku od=contrasts;s obzirom na to da=gives a reason;osim toga=adds;odnosno=specifies;pre svega=puts first;prema tome=concludes;ipak=opposes
+text|Rad o jeziku nasleđa|A paper on heritage language
+>|Učiteljica piše rad i čita Vuku početak.|The teacher is writing a paper and reads Vuk the beginning.
+>Učiteljica|„U ovom radu se razmatra jezik dece koja su odrasla van Srbije.|"This paper examines the language of children who grew up outside Serbia.
+>Učiteljica|Izgovor je, po pravilu, očuvan, dok su padežni nastavci nestabilni.|Pronunciation is, as a rule, preserved, while case endings are unstable.
+>Učiteljica|Može se pretpostaviti da nastavci nisu izgubljeni, već nikad nisu ni zapisani.“|It may be assumed that the endings were not lost, but were never written down in the first place."
+>Vuk|To sam ja. Napisali ste rad o meni.|That's me. You've written a paper about me.
+>Učiteljica|Ne. Napisala sam rad o dve stotine ljudi koji su mislili da su sami.|No. I've written a paper about two hundred people who thought they were alone.
+q|Šta je po radu očuvano?|What, according to the paper, is preserved?|Izgovor.|Nastavci.|Pravopis.
+t|3|Unlike English, Serbian has cases.|Za razliku od engleskog, srpski ima padeže. / Za razliku od engleskog jezika, srpski ima padeže.
+t|3|The results show that the assumption is correct.|Rezultati pokazuju da je pretpostavka tačna. / Rezultati pokazuju da je pretpostavka ispravna.
+t|3|This paper examines the influence of language on memory.|U ovom radu se razmatra uticaj jezika na pamćenje. / Ovaj rad razmatra uticaj jezika na pamćenje. / U ovom radu razmatra se uticaj jezika na pamćenje. / Ovaj rad ispituje uticaj jezika na pamćenje.
+t|3|It can be concluded that practice helps.|Može se zaključiti da vežba pomaže. / Možemo zaključiti da vežba pomaže. / Može se zaključiti da vežbanje pomaže. / Možemo zaključiti da vežbanje pomaže.
+t|4|Make it readable, with a verb: analiza uticaja jezika na decu.|Analizirali smo kako jezik utiče na decu. / Analiziramo kako jezik utiče na decu. / Analizira se kako jezik utiče na decu.
+t|3|The cause is known, but the consequences are not.|Uzrok je poznat, ali posledice nisu. / Uzrok je poznat, a posledice nisu. / Uzrok je poznat, ali posledice nisu poznate.
+write|Write an abstract of 120 words about any question that genuinely interests you.
+speak|Present one result to an audience in one minute.|Pitali smo sto ljudi. Rezultati pokazuju da svi vole sarmu, ali je malo njih kuva.|We asked a hundred people. The results show that everyone loves sarma, but few of them cook it.
+life|Use "s obzirom na to da" in a sentence about dinner.
+gen|pairs passive
+
+@ 98|professional|C1|Poslovni srpski|Professional Serbian
+can|I can lead a meeting, negotiate and write a clear email.
+field|pregovori
+words|pregovor ponuda dogovor budžet klijent rok predlog uslov popust saradnja
+dia|chain|Da počnemo|dnevni red|predlog|dogovor|ko šta radi do kad
+card|Running a meeting|*Da počnemo. Na dnevnom redu imamo tri tačke. Ko preuzima ovo? Do kad? Da sumiramo.* The last sentence of a meeting decides whether the meeting existed.
+ex|Ko preuzima ovo i do kad?|Who's taking this on, and by when?
+card|Negotiating|*Kakvi su uslovi? Možemo li da se nađemo na pola puta? To je naša poslednja ponuda. Moram to da proverim sa kolegama.* *Videćemo* usually means no. *Nema problema* sometimes means there are several.
+dia|cols|says:videćemo;nije loše;zvaćemo vas|means:ne;odlično je;nećemo
+ex|Možemo li da se nađemo na pola puta?|Can we meet halfway?
+card|Email|Subject with a verb, first sentence with the point, one request per email, deadline in bold. *Hvala unapred. Pozdrav*. After the second message *Poštovani* turns into *Zdravo* on its own.
+ex|Molim vas da potvrdite do petka.|Please confirm by Friday.
+pairs|What does it really mean?|videćemo=probably not;nije loše=it's very good;zvaćemo vas=we won't call;moram da proverim=I need time;nema problema=I'll handle it;hajde da se čujemo=let's talk later, maybe;dnevni red=agenda;na pola puta=halfway;popust=discount;rok=deadline;ispoštovati=to honour, to meet;ponuda=offer
+text|Pregovori|Negotiations
+>|Goran iz firme „Tara Lux{?}“ opet zove. Ovog puta ima predlog.|Goran from "Tara Lux" is calling again. This time he has a proposal.
+>Goran|Gradimo hotel u susednom selu. Potreban nam je neko ko govori sa ljudima.|We're building a hotel in the next village. We need someone who can talk to people.
+>Vuk|Kakvi su uslovi?|What are the terms?
+>Goran|Dobri{Np}. Vaša škola dobija krov, a mi dobijamo ime „prijatelj škole“.|Good. Your school gets a roof, and we get the name "friend of the school".
+>Vuk|Moram to da proverim sa vlasnicima.|I have to check that with the owners.
+>|Vlasnici su sedeli na klupi i jeli jabuke.|The owners were sitting on the bench, eating apples.
+>Mira|Krov može. Ime ne.|The roof, fine. The name, no.
+>Goran|Možemo li da se nađemo na pola puta?|Can we meet halfway?
+>Mira|Možemo. Na pola puta je krov.|We can. Halfway is the roof.
+q|Šta je Mira prihvatila?|What did Mira accept?|Krov.|Ime.|Hotel.
+t|2|Who is taking this on, and by when?|Ko preuzima ovo i do kad? / Ko ovo preuzima i do kad? / Ko preuzima ovo i do kada? / Ko ovo preuzima i do kada?
+t|2|Can we meet halfway? (negotiating)|Možemo li da se nađemo na pola puta? / Možemo li se naći na pola puta? / Da li možemo da se nađemo na pola puta?
+t|2|Please confirm by Friday. (formal)|Molim vas da potvrdite do petka. / Molim Vas da potvrdite do petka. / Molim vas, potvrdite do petka.
+t|3|We can offer a discount if you order by the end of the month. (formal)|Možemo da ponudimo popust ako naručite do kraja meseca. / Možemo ponuditi popust ako naručite do kraja meseca. / Možemo vam ponuditi popust ako naručite do kraja meseca. / Možemo da vam ponudimo popust ako naručite do kraja meseca. / Možemo vam ponuditi popust ukoliko naručite do kraja meseca.
+t|3|The deadline can't be moved.|Rok ne može da se pomeri. / Rok se ne može pomeriti. / Rok ne može da se pomera. / Rok nije moguće pomeriti.
+t|3|I have to check that with my colleagues.|Moram to da proverim sa kolegama. / Moram to da proverim s kolegama. / To moram da proverim sa kolegama. / To moram da proverim s kolegama.
+write|Write three emails: an offer, a polite refusal and a reminder about a late payment.
+speak|Open and close an imaginary meeting in ninety seconds.|Da počnemo. Imamo dve tačke. Da sumiramo: Ana piše ponudu do srede.|Let's begin. We have two items. To sum up: Ana writes the offer by Wednesday.
+life|End your next conversation about plans with "ko šta radi i do kad".
+gen|pairs formulas-work
+
+@ 99|humour|C1|Humor, ironija, igra rečima|Humour, irony and wordplay
+can|I can make a Serbian laugh on purpose.
+field|smeh
+words|šala vic ironija poenta smeh publika tajna ozbiljan nespretan duhovit
+dia|scale|humor:warm|ironija:dry|sarkazam:sharp|crni humor:Balkans
+card|How a joke is built|A *vic* is told in the present or the aorist, short, with no explanation: *Pita Mujo Hasu...* The point goes last, and that is word order at work: the news goes at the end. If you put it in the middle, nobody laughs.
+ex|Poenta uvek ide na kraj.|The punchline always goes last.
+card|Irony wears a suit|Say the opposite in the best Serbian: *Divno. Baš ti hvala. Genijalno rešenje. Svaka čast.* A dative of interest helps: *Što si mi ti pametan!* The dative *mi* costs nothing and changes everything.
+dia|cols|sincere:Baš lepo!;Svaka čast!|ironic:Baš lepo.;Svaka čast...
+ex|Što si mi pametan danas!|Aren't you clever today!
+card|Playing with cases|*Gore gore gore gore*: up there the hills burn worse. Four different words. *Sam sam* is "I am alone". *Je l' je je l'?* A language with seven cases is a toy. Now it's yours.
+dia|chain|gore (up there)|gore (hills)|gore (burn)|gore (worse)
+ex|Gore{?} gore{?} gore{?} gore{?}.|Up there the hills burn worse.
+pairs|Sincere or ironic?|Svaka čast!=well done;Svaka čast...=oh, great job;Ma nemoj=you don't say;Baš ti hvala=thanks for nothing;Genije!=you fool;Lako je tebi=you don't understand my situation;Samo ti nastavi=just you try;Bolje ikad nego nikad=better late than never;Alal vera=bravo, sincerely;Kakav otac takav sin=like father, like son
+text|Veče šale|Joke night
+>|U školi je veče šale. Vuk prvi put stoji pred ljudima na srpskom.|It's joke night at the school. For the first time Vuk is standing before people in Serbian.
+>Vuk|Dobro veče. Došao sam u Srbiju sa dva kofera i jednim padežom.|Good evening. I came to Serbia with two suitcases and one case.
+>|Neko se nasmejao.|Someone laughed.
+>Vuk|Nominativ. Dobar je. Radi svuda. Radi loše, ali svuda.|The nominative. It's good. It works everywhere. Badly, but everywhere.
+>Vuk|Rekao sam baki: „Volim baka{Ns}.“ Ona je plakala. Mislila je da odlazim.|I said to my grandma: "I love grandma." She cried. She thought I was leaving.
+>|Sala se tresla. Baka je vikala: „Tako je bilo!“|The hall shook. Grandma shouted: "That's how it was!"
+>Vuk|Danas imam svih sedam. I dalje kasnim, ali sad kasnim u lokativu.|Today I have all seven. I'm still late, but now I'm late in the locative.
+>|Milan je ustao prvi.|Milan stood up first.
+q|Koji padež je Vuk doneo sa sobom?|Which case did Vuk bring with him?|Nominativ.|Genitiv.|Lokativ.
+t|3|The punchline always goes at the end.|Poenta uvek ide na kraj. / Poenta uvek dolazi na kraj. / Poenta ide uvek na kraj. / Poenta uvek dolazi na kraju. / Poenta je uvek na kraju.
+t|3|Aren't you clever today! (ironic, to a male friend, with "mi")|Što si mi pametan danas! / Što si mi danas pametan! / Baš si mi pametan danas! / Baš si mi danas pametan!
+t|2|Thanks for nothing! (ironic, to a friend)|Baš ti hvala! / E baš ti hvala!
+t|3|I am alone. (you, a man; the wordplay)|Sam sam. / Ja sam sam.
+t|3|Tell me a joke that my grandmother would understand. (to a friend)|Ispričaj mi vic koji bi moja baka razumela. / Ispričaj mi vic koji bi razumela moja baka. / Ispričaj mi šalu koju bi moja baka razumela. / Reci mi vic koji bi moja baka razumela.
+t|3|If I explain it, it won't be funny any more.|Ako objasnim, neće više biti smešno. / Ako ga objasnim, više neće biti smešan. / Ako objasnim, više neće biti smešno. / Ako to objasnim, više neće biti smešno. / Ako ga objasnim, neće više biti smešan.
+write|Write two minutes of stand-up about learning Serbian. Read it aloud and cut half.
+speak|Tell one joke. The point goes last.|Pita lekar Milana: „Pijete li?“ Kaže Milan: „Hvala, može jednu.“|A doctor asks Milan: "Do you drink?" Milan says: "Thanks, just one."
+life|Make someone laugh in Serbian today. By accident counts too.
+gen|pairs order
+
+@ 100|essays|C1|Esej i prezentacija|Essays and presentations
+can|I can speak in front of people and leave them with one sentence.
+field|sopstveni glas
+words|tema teza uvod zaključak publika glas primer priča jezik dom
+dia|chain|priča|teza|tri razloga|protivargument|jedna rečenica
+card|Begin with a scene|Not *u današnje vreme* and not *ova tema je veoma važna*. Begin with a person, a place and a verb: *Moj deda je kupio školu.* The thesis comes in the third sentence. The audience is already inside.
+ex|Moj deda je kupio školu.|My grandfather bought a school.
+card|Lead them by the hand|*Reći ću vam tri stvari. Prvo... I sad ono najvažnije. Neko će reći... Vratimo se na početak.* The end returns to the scene from the beginning, but changed. That's the whole trick.
+dia|cols|open:jedan čovek;jedno mesto|close:isti čovek;drugo značenje
+ex|Vratimo se na početak.|Let us return to the beginning.
+card|Your own voice|You no longer have to sound like Belgrade, a grandmother or a book. You have cases, aspect, clitics, four registers and one accent that is a map. A mistake or two will stay. Leave them. They're proof that you came from afar.
+ex|Ovo je moj jezik.|This is my language.
+text|Govor|The speech
+>|Školsko dvorište. Pet đaka, sto dvadeset imena na zidu. Vuk stoji pred vratima.|The school yard. Five pupils, a hundred and twenty names on the wall. Vuk stands in front of the door.
+>Vuk|Moj deda je kupio školu. Nije imao novca, pa ju je kupio sa svima vama.|My grandfather bought a school. He had no money, so he bought it with all of you.
+>Vuk|U njegovoj svesci našao sam i svoje rečenice. Imao sam šest godina.|In his notebook I found my own sentences too. I was six.
+>Vuk|„Ja volim deda{Ns}.“ Pored je crvenom olovkom pisalo: „dedu“.|"I love grandpa." Beside it, in red pencil, was written: "dedu".
+>Vuk|Trebalo mi je dvadeset pet godina da ispravim jednu reč.|It took me twenty-five years to correct one word.
+>Vuk|Volim dedu. Volim baku. Volim ovo mesto, i konačno umem to da kažem.|I love my grandpa. I love my grandma. I love this place, and I can finally say it.
+>|Baka je uzela kredu. Na tabli, ispod Dušanovih reči, napisala je: „Danas je prvi dan.“|Grandma took the chalk. On the board, under Dušan's words, she wrote: "Today is the first day."
+q|Šta je baka napisala na tabli?|What did Grandma write on the board?|Danas je prvi dan.|Danas je poslednji dan.|Hvala vam, deco.
+t|2|I will tell you three things. (to an audience)|Reći ću vam tri stvari. / Ja ću vam reći tri stvari.
+t|3|Let us return to the beginning.|Vratimo se na početak. / Da se vratimo na početak. / Hajde da se vratimo na početak.
+t|3|It took me years to learn one language.|Trebalo mi je godinama da naučim jedan jezik. / Trebale su mi godine da naučim jedan jezik. / Godinama sam učio jedan jezik. / Bile su mi potrebne godine da naučim jedan jezik.
+t|3|Some will say that it is too late, but I do not believe it.|Neko će reći da je prekasno, ali ja ne verujem u to. / Neko će reći da je prekasno, ali ja u to ne verujem. / Neki će reći da je prekasno, ali ja u to ne verujem. / Neki će reći da je prekasno, ali ja ne verujem u to. / Neko će reći da je prekasno, ali ne verujem u to.
+t|4|I love my grandfather, I write to my grandmother and I dream about their house.|Volim dedu, pišem baki i sanjam o njihovoj kući. / Volim svog dedu, pišem baki i sanjam o njihovoj kući. / Volim svog dedu, pišem svojoj baki i sanjam o njihovoj kući. / Volim dedu, pišem baki i sanjam njihovu kuću.|Accusative, dative, locative. Where you began, there were no endings here.
+t|2|This is my language, too.|Ovo je i moj jezik. / I ovo je moj jezik. / To je i moj jezik.
+write|Write the speech you would give in front of your family. One page, one scene, one sentence to remember.
+speak|Record the opening and the closing. Then find your first recording in this app and play them one after another.|Zovem se kako se zovem. Došao sam izdaleka. Ovo je moj jezik.|My name is what it is. I came from far away. This is my language.
+life|Call the person who speaks Serbian to you most rarely. You begin.
+gen|clitic-stack case-all

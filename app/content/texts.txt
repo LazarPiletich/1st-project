@@ -1,0 +1,119 @@
+@ meni|A0|Jelovnik|The menu|menu
+>|Supa, salata, riba, meso.|Soup, salad, fish, meat.
+>|Kafa, čaj, voda, sok, pivo.|Coffee, tea, water, juice, beer.
+>|Danas: ćevapi i salata.|Today: ćevapi and salad.
+>|Hleb je gratis{?}. Osmeh je gratis{?}.|Bread is free. A smile is free.
+q|Šta je danas?|What is on today?|Ćevapi.|Riba.|Supa.
+@ znakovi|A0|Znakovi na ulici|Signs in the street|sign
+>|Stanica. Banka. Pošta. Bolnica. Policija.|Bus stop. Bank. Post office. Hospital. Police.
+>|Ulaz je ovde. Izlaz je tamo.|The entrance is here. The exit is there.
+>|Radno vreme: od osam do pet.|Working hours: from eight to five.
+>|Pažnja, pas!|Beware of the dog!
+q|Šta je tamo?|What is over there?|Izlaz.|Ulaz.|Banka.
+@ vreme|A1|Vremenska prognoza|The weather forecast|sign
+>|Danas je u Beogradu sunčano i toplo.|Today it is sunny and warm in Belgrade.
+>|U Nišu pada kiša. Na Tari pada sneg.|In Niš it is raining. On Tara it is snowing.
+>|Sutra duva jak vetar.|Tomorrow a strong wind is blowing.
+>|Ponesite kišobran, kapu, naočare i strpljenje.|Take an umbrella, a hat, sunglasses and patience.
+q|Gde pada sneg?|Where is it snowing?|Na Tari.|U Nišu.|U Beogradu.
+@ stan|A1|Izdaje se stan|Flat for rent|ad
+>|Izdaje se mali stan u centru.|A small flat for rent in the centre.
+>|Stan ima jednu sobu, kuhinju i kupatilo.|The flat has one room, a kitchen and a bathroom.
+>|Zgrada je stara, a lift ne radi.|The building is old and the lift doesn't work.
+>|Gazda je dobar čovek. Gazdarica je bolja.|The landlord is a good man. The landlady is better.
+>|Imamo i mačku. Mačka ostaje.|We also have a cat. The cat stays.
+q|Šta ostaje u stanu?|What stays in the flat?|Mačka.|Lift.|Gazda.
+@ poruke|A1|Grupa „Porodica“|The "Family" group chat|chat
+>Mama|Deco, gde ste?|Kids, where are you?
+>Marko|Ja sam u školi.|I'm at school.
+>Ana|Ja sam u gradu.|I'm in town.
+>Mama|Tata, gde si ti?|Dad, where are you?
+>Tata|U kuhinji. Tražim sir.|In the kitchen. I'm looking for the cheese.
+>Mama|Sir je u frižideru.|The cheese is in the fridge.
+>Tata|Nema sira u frižideru.|There's no cheese in the fridge.
+>Ana|Izvinite. Sir je u meni.|Sorry. The cheese is in me.
+q|Gde je sir?|Where is the cheese?|Ana ga je pojela.|U frižideru.|U gradu.
+@ pijaca|A1|Na pijaci|At the market|dialogue
+>Kupac|Dobar dan. Imate li paradajz?|Good morning. Do you have tomatoes?
+>Prodavac|Imam. Domaći, sladak kao med.|I do. Home-grown, sweet as honey.
+>Kupac|Pošto je?|How much is it?
+>Prodavac|Dvesta dinara kilogram.|Two hundred dinars a kilo.
+>Kupac|Skupo je.|That's expensive.
+>Prodavac|Za vas sto osamdeset, jer imate dobre oči.|For you a hundred and eighty, because you have kind eyes.
+>Kupac|Dajte mi dva kilograma i jednu lubenicu.|Give me two kilos and one watermelon.
+q|Koliko košta paradajz na kraju?|What do the tomatoes cost in the end?|Sto osamdeset.|Dvesta.|Sto.
+@ pas|A1|Pas i sat|The dog and the watch|joke
+>|Čovek i pas igraju šah u parku.|A man and a dog are playing chess in the park.
+>|Jedna žena gleda i kaže: „Kako je pametan vaš pas!“|A woman watches and says: "How clever your dog is!"
+>|„Nije“, kaže čovek. „Vodim tri prema jedan.“|"He isn't," says the man. "I'm leading three to one."
+q|Ko igra šah?|Who is playing chess?|Čovek i pas.|Žena i čovek.|Dva psa.
+@ recept|A2|Recept za palačinke|A pancake recipe|recipe
+>|Uzmi dva jajeta, malo soli i dve čaše mleka.|Take two eggs, a little salt and two glasses of milk.
+>|Dodaj brašno i mešaj dok ne bude glatko.|Add flour and stir until it's smooth.
+>|Zagrej tiganj i sipaj malo ulja.|Heat the pan and pour in a little oil.
+>|Prva palačinka nikad ne uspe. Nju pojede kuvar.|The first pancake never works out. The cook eats that one.
+>|Ostale premaži džemom ili sirom.|Spread the rest with jam or cheese.
+q|Ko jede prvu palačinku?|Who eats the first pancake?|Kuvar.|Gosti.|Pas.
+@ taksi|A2|Taksista zna sve|The taxi driver knows everything|joke
+>|Ušao sam u taksi i rekao adresu.|I got into a taxi and said the address.
+>|Taksista mi je objasnio politiku, fudbal i brak.|The driver explained politics, football and marriage to me.
+>|Posle dvadeset minuta sam ga pitao gde smo.|After twenty minutes I asked him where we were.
+>|„To ne znam“, rekao je. „Ja sam iz Niša.“|"That I don't know," he said. "I'm from Niš."
+q|Šta taksista nije znao?|What didn't the driver know?|Gde su.|Ko je pobedio.|Kako se vozi.
+@ razglednica|A2|Razglednica s mora|A postcard from the sea|letter
+>|Draga bako,|Dear Grandma,
+>|Pišem ti s plaže. More je toplo, a hrana odlična.|I'm writing to you from the beach. The sea is warm and the food is excellent.
+>|Kupam se svakog dana i ne nosim kapu, znam da si pitala.|I swim every day, and I'm not wearing a hat, I know you asked.
+>|Upoznali smo ljude iz mnogo zemalja.|We've met people from many countries.
+>|Nedostaje mi tvoja kuhinja. Vraćam se u nedelju, gladan.|I miss your kitchen. I'm coming back on Sunday, hungry.
+q|Šta mu nedostaje?|What does he miss?|Bakina kuhinja.|Kapa.|More.
+@ stolica|A2|Stara stolica|The old chair|story
+>|Kupili smo novu stolicu, ali deda nije hteo da sedne na nju.|We bought a new chair, but Grandpa wouldn't sit on it.
+>|„Na staroj sam sedeo četrdeset godina“, rekao je.|"I sat on the old one for forty years," he said.
+>|Staru smo odneli u podrum. Sutradan je i deda bio u podrumu.|We took the old one to the basement. The next day Grandpa was in the basement too.
+>|Sad imamo novu stolicu gore i dedu dole.|Now we have a new chair upstairs and Grandpa downstairs.
+>|Za Božić ćemo vratiti staru.|At Christmas we'll bring the old one back.
+q|Gde je deda sedeo sutradan?|Where was Grandpa sitting the next day?|U podrumu.|Na novoj stolici.|U parku.
+@ komsije|A2|Poruka na vratima|A note on the door|note
+>|Poštovane komšije,|Dear neighbours,
+>|Molim onoga ko svira trubu u ponoć da prestane.|I ask whoever plays the trumpet at midnight to stop.
+>|Ako ne može da prestane, neka bar nauči još jednu pesmu.|If he can't stop, let him at least learn one more song.
+>|S poštovanjem, treći sprat.|Respectfully, the third floor.
+>|P{?}.S{?}. Druga strofa je bila bolja sinoć.|P.S. The second verse was better last night.
+q|Šta komšija traži?|What does the neighbour ask for?|Još jednu pesmu ili tišinu.|Novu trubu.|Pare.
+@ intervju|B1|Razgovor za posao|The job interview|dialogue
+>Direktor|Zašto želite da radite kod nas?|Why do you want to work here?
+>Kandidat|Zato što sam prošao sve vaše krugove i sad me zanima kraj.|Because I've passed all your rounds and now I want to know how it ends.
+>Direktor|Koja je vaša najveća mana?|What is your greatest weakness?
+>Kandidat|Iskren sam.|I'm honest.
+>Direktor|Ne mislim da je iskrenost mana.|I don't think honesty is a weakness.
+>Kandidat|Mene ne zanima šta vi mislite.|I don't care what you think.
+q|Koja je kandidatova mana?|What is the candidate's weakness?|Iskrenost.|Lenjost.|Ćutanje.
+@ kisa|B1|Kad je padala kiša|When it rained|story
+>|Dok smo čekali autobus, počela je kiša.|While we were waiting for the bus, it started to rain.
+>|Jedan nepoznat čovek nam je dao svoj kišobran i otišao.|A stranger gave us his umbrella and left.
+>|Nismo znali kako se zove, ali smo zapamtili njegov šešir.|We didn't know his name, but we remembered his hat.
+>|Posle godinu dana, na istoj stanici, video sam ga bez kišobrana.|A year later, at the same stop, I saw him without an umbrella.
+>|Dao sam mu svoj. Nije me prepoznao. Tako i treba.|I gave him mine. He didn't recognise me. That's how it should be.
+q|Šta je čovek dao?|What did the man give?|Kišobran.|Šešir.|Kartu.
+@ oglasi|B1|Mali oglasi|Classified ads|ad
+>|Prodajem klavir jer sam se oženio.|Selling a piano because I got married.
+>|Kupujem klavir. Komšija mi svira trubu.|Buying a piano. My neighbour plays the trumpet.
+>|Menjam auto za konja koji ne pije.|Will swap a car for a horse that doesn't drink.
+>|Poklanjam tri mačeta. Četvrto je pobeglo i ostaje.|Giving away three kittens. The fourth has escaped and is staying.
+>|Tražim ženu koja je u utorak ušla u pogrešan autobus i nasmejala se.|Looking for the woman who got on the wrong bus on Tuesday and laughed.
+q|Zašto prodaje klavir?|Why is he selling the piano?|Oženio se.|Klavir je star.|Ne zna da svira.
+@ ucenje|B2|Pet saveta za učenje jezika|Five tips for learning a language|article
+>|Prvi savet je najdosadniji: kratko, ali često.|The first tip is the most boring: short, but often.
+>|Drugi: greška izgovorena naglas vredi više od pravila naučenog u sebi.|The second: a mistake said aloud is worth more than a rule learned silently.
+>|Treći: nađite osobu koja ne govori vaš prvi jezik i koja voli da priča.|The third: find a person who doesn't speak your first language and who likes to talk.
+>|Četvrti: zapišite reč zajedno sa rečenicom u kojoj ste je čuli.|The fourth: write the word down together with the sentence you heard it in.
+>|Peti savet daju svi, a niko ga ne sluša: spavajte.|The fifth tip is given by everyone and followed by no one: sleep.
+q|Koji savet niko ne sluša?|Which tip does nobody follow?|Da se spava.|Da se greši.|Da se piše.
+@ grad|C1|Grad koji se seća|The city that remembers|essay
+>|Beograd ne čuva svoje zgrade, ali čuva svoje priče.|Belgrade does not look after its buildings, but it looks after its stories.
+>|Pitajte za put i dobićete istoriju ulice, imena bivših vlasnika i jednu svađu.|Ask for directions and you'll get the history of the street, the names of the former owners and one quarrel.
+>|Kažu da je grad rušen i građen toliko puta da mu je privremeno postalo stalno.|They say the city has been destroyed and built so many times that the temporary has become permanent for it.
+>|Možda zato niko ne žuri da popravi stepenice.|Maybe that is why nobody is in a hurry to fix the stairs.
+>|Svi znaju gde treba preskočiti jedan stepenik, a to je, na kraju krajeva, definicija doma.|Everyone knows where to skip a step, and that, in the end, is the definition of home.
+q|Šta je, po tekstu, definicija doma?|What, according to the text, is the definition of home?|Znati koji stepenik da preskočiš.|Imati stare zgrade.|Dobiti svađu.
