@@ -1,0 +1,294 @@
+dobar|dobr|good|cmp=bolji
+loš|loš|bad|cmp=lošiji/gori
+velik|velik|big|cmp=veći
+mali|mal|small|cmp=manji def cmpdef
+lep|lep|beautiful, nice|cmp=lepši hr=lijep
+ružan|ružn|ugly
+nov|nov|new|cmp=noviji
+star|star|old|cmp=stariji
+mlad|mlad|young|cmp=mlađi
+visok|visok|tall, high|cmp=viši
+nizak|nisk|low, short|cmp=niži
+dug|dug|long|cmp=duži
+dugačak|dugačk|long|cmp=duži
+kratak|kratk|short|cmp=kraći
+širok|širok|wide|cmp=širi
+uzak|usk|narrow|cmp=uži
+debeo|debel|fat, thick|cmp=deblji
+tanak|tank|thin|cmp=tanji
+težak|tešk|heavy, hard|cmp=teži
+lak|lak|light, easy|cmp=lakši
+jak|jak|strong|cmp=jači
+slab|slab|weak|cmp=slabiji
+brz|brz|fast|cmp=brži
+spor|spor|slow
+skup|skup|expensive|cmp=skuplji
+jeftin|jeftin|cheap
+vruć|vruć|hot
+topao|topl|warm
+hladan|hladn|cold
+mokar|mokr|wet
+suv|suv|dry|cmp=suvlji hr=suh
+čist|čist|clean|cmp=čistiji
+prljav|prljav|dirty
+pun|pun|full
+prazan|prazn|empty
+otvoren|otvoren|open
+zatvoren|zatvoren|closed
+sladak|slatk|sweet, cute|cmp=slađi
+gorak|gork|bitter|cmp=gorči
+kiseo|kisel|sour
+slan|slan|salty
+ljut|ljut|angry; spicy|cmp=ljući
+ukusan|ukusn|tasty
+svež|svež|fresh|hr=svjež
+gladan|gladn|hungry
+žedan|žedn|thirsty
+umoran|umorn|tired
+bolestan|bolesn|ill
+zdrav|zdrav|healthy
+srećan|srećn|happy|hr=sretan
+tužan|tužn|sad
+veseo|vesel|cheerful
+nervozan|nervozn|nervous
+miran|mirn|calm, quiet
+tih|tih|quiet|cmp=tiši
+glasan|glasn|loud
+pametan|pametn|smart
+glup|glup|stupid|cmp=gluplji
+lud|lud|crazy|cmp=luđi
+vredan|vredn|hard-working; worth|hr=vrijedan
+lenj|lenj|lazy|hr=lijen
+dosadan|dosadn|boring
+zanimljiv|zanimljiv|interesting
+smešan|smešn|funny|hr=smiješan
+ozbiljan|ozbiljn|serious
+važan|važn|important
+poznat|poznat|famous, known|cmp=poznatiji
+nepoznat|nepoznat|unknown
+drag|drag|dear|cmp=draži
+mio|mil|dear, sweet
+ljubazan|ljubazn|kind, polite
+iskren|iskren|sincere
+siguran|sigurn|sure, safe
+slobodan|slobodn|free
+zauzet|zauzet|busy, taken|cmp=zauzetiji
+spreman|spremn|ready
+gotov|gotov|finished, ready
+bogat|bogat|rich|cmp=bogatiji
+siromašan|siromašn|poor
+ceo|cel|whole|hr=cijeli
+različit|različit|different|cmp=različitiji
+sličan|sličn|similar
+isti|ist|same|def nocmp
+drugi|drug|second, other|def nocmp
+prvi|prv|first|def nocmp
+treći|treć|third|def nocmp
+četvrti|četvrt|fourth|def nocmp
+peti|pet|fifth|def nocmp
+šesti|šest|sixth|def nocmp
+sedmi|sedm|seventh|def nocmp
+osmi|osm|eighth|def nocmp
+deveti|devet|ninth|def nocmp
+deseti|deset|tenth|def nocmp
+jedanaesti|jedanaest|eleventh|def nocmp
+dvanaesti|dvanaest|twelfth|def nocmp
+dvadeseti|dvadeset|twentieth|def nocmp
+devetnaesti|devetnaest|nineteenth|def nocmp
+poslednji|poslednj|last|def nocmp hr=posljednji
+sledeći|sledeć|next|def nocmp hr=sljedeći
+prošli|prošl|last, past|def nocmp
+budući|buduć|future|def nocmp
+današnji|današnj|today's|def nocmp
+sutrašnji|sutrašnj|tomorrow's|def nocmp
+jučerašnji|jučerašnj|yesterday's|def nocmp
+levi|lev|left|def nocmp hr=lijevi
+desni|desn|right|def nocmp
+glavni|glavn|main|def nocmp
+srpski|srpsk|Serbian|def nocmp
+engleski|englesk|English|def nocmp
+američki|američk|American|def nocmp
+hrvatski|hrvatsk|Croatian|def nocmp
+bosanski|bosansk|Bosnian|def nocmp
+crnogorski|crnogorsk|Montenegrin|def nocmp
+nemački|nemačk|German|def nocmp hr=njemački
+turski|tursk|Turkish|def nocmp
+mađarski|mađarsk|Hungarian|def nocmp
+ruski|rusk|Russian|def nocmp
+beogradski|beogradsk|Belgrade (adj.)|def nocmp
+vojvođanski|vojvođansk|of Vojvodina|def nocmp
+muški|mušk|male|def nocmp
+ženski|žensk|female|def nocmp
+školski|školsk|school (adj.)|def nocmp
+dečji|dečj|children's|def nocmp hr=dječji
+gradski|gradsk|city (adj.)|def nocmp
+seoski|seosk|village (adj.)|def nocmp
+porodični|porodičn|family (adj.)|def nocmp
+državni|državn|state (adj.)|def nocmp
+radni|radn|working (adj.)|def nocmp
+lični|ličn|personal|def nocmp hr=osobni
+zubni|zubn|dental|def nocmp
+krvni|krvn|blood (adj.)|def nocmp
+noćni|noćn|night (adj.)|def nocmp
+jutarnji|jutarnj|morning (adj.)|def nocmp
+večernji|večernj|evening (adj.)|def nocmp
+letnji|letnj|summer (adj.)|def nocmp hr=ljetni
+zimski|zimsk|winter (adj.)|def nocmp
+stambeni|stamben|housing (adj.)|def nocmp
+književni|književn|literary|def nocmp
+južni|južn|southern|def nocmp
+severni|severn|northern|def nocmp hr=sjeverni
+istočni|istočn|eastern|def nocmp
+zapadni|zapadn|western|def nocmp
+crven|crven|red
+plav|plav|blue; blond
+zelen|zelen|green
+žut|žut|yellow|cmp=žući
+crn|crn|black|cmp=crnji
+beo|bel|white|cmp=belji hr=bijel
+siv|siv|grey
+smeđ|smeđ|brown|nocmp
+braon|braon|brown|ind
+roze|roze|pink|ind
+taman|tamn|dark
+svetao|svetl|light, bright|hr=svijetao
+drven|drven|wooden
+sopstveni|sopstven|own|def nocmp hr=vlastiti
+običan|običn|ordinary
+poseban|posebn|special
+pravi|prav|real, right|def nocmp
+moguć|moguć|possible
+nemoguć|nemoguć|impossible
+potreban|potrebn|necessary
+dovoljan|dovoljn|sufficient
+jasan|jasn|clear
+tačan|tačn|exact, correct|hr=točan
+pogrešan|pogrešn|wrong
+normalan|normaln|normal
+čudan|čudn|strange
+divan|divn|wonderful
+odličan|odličn|excellent
+užasan|užasn|awful
+strašan|strašn|terrible
+prijatan|prijatn|pleasant
+neprijatan|neprijatn|unpleasant
+opasan|opasn|dangerous
+bezbedan|bezbedn|safe, secure
+blizak|blisk|close|cmp=bliži
+dalek|dalek|far, distant|cmp=dalji
+dubok|dubok|deep|cmp=dublji
+plitak|plitk|shallow|cmp=plići
+mek|mek|soft|cmp=mekši
+tvrd|tvrd|hard|cmp=tvrđi
+stran|stran|foreign
+domaći#2|domać|domestic, homemade|def nocmp
+savremen|savremen|contemporary|hr=suvremen
+moderan|modern|modern
+stručan|stručn|professional, expert
+zvaničan|zvaničn|official|hr=službeni
+formalan|formaln|formal
+neformalan|neformaln|informal
+odgovoran|odgovorn|responsible
+samostalan|samostaln|independent
+dugogodišnji|dugogodišnj|long-standing|def nocmp
+prethodni|prethodn|previous|def nocmp
+naredni|naredn|next, following|def nocmp
+celokupan|celokupn|entire
+osnovni|osnovn|basic, elementary|def nocmp
+srednji|srednj|middle|def nocmp
+hitan|hitn|urgent
+trudan|trudn|pregnant|nocmp
+oženjen|oženjen|married (man)|nocmp
+živ|živ|alive|cmp=življi
+mrtav|mrtv|dead|cmp=mrtviji
+go|gol|naked
+bos|bos|barefoot|nocmp
+ponosan|ponosn|proud
+zahvalan|zahvaln|grateful
+hrabar|hrabr|brave
+stidljiv|stidljiv|shy
+tvrdoglav|tvrdoglav|stubborn
+duhovit|duhovit|witty
+poštovan|poštovan|respected (Dear, in letters)
+okrugao|okrugl|round|cmp=okrugliji
+mirišljav|mirišljav|fragrant
+kućni|kućn|house (adj.)|def nocmp
+telefonski|telefonsk|telephone (adj.)|def nocmp
+očev|očev|father's|nocmp poss
+majčin|majčin|mother's|nocmp poss
+mamin|mamin|mom's|nocmp poss
+tatin|tatin|dad's|nocmp poss
+bratov|bratov|brother's|nocmp poss
+sestrin|sestrin|sister's|nocmp poss
+bakin|bakin|grandma's|nocmp poss
+dedin|dedin|grandpa's|nocmp poss hr=djedov
+Markov|Markov|Marko's|nocmp poss
+Anin|Anin|Ana's|nocmp poss
+Jelenin|Jelenin|Jelena's|nocmp poss
+Vukov|Vukov|Vuk's|nocmp poss
+komšijin|komšijin|neighbour's|nocmp poss
+drugaričin|drugaričin|(female) friend's|nocmp poss
+učiteljičin|učiteljičin|teacher's|nocmp poss
+zaposlen|zaposlen|employed|nocmp
+razveden|razveden|divorced|nocmp
+kriv|kriv|guilty; crooked|cmp=krivlji
+nevin|nevin|innocent
+visokoobrazovan|visokoobrazovan|highly educated
+raznovrstan|raznovrsn|diverse
+zajednički|zajedničk|joint, shared|def nocmp
+privatan|privatn|private
+javan|javn|public
+politički|političk|political|def nocmp
+istorijski|istorijsk|historical|def nocmp hr=povijesni
+naučni|naučn|scientific|def nocmp hr=znanstveni
+statistički|statističk|statistical|def nocmp
+jezički|jezičk|linguistic|def nocmp hr=jezični
+usmeni|usmen|oral|def nocmp
+pismeni|pismen|written|def nocmp
+određen|određen|certain, definite
+bitan|bitn|essential
+značajan|značajn|significant
+očigledan|očigledn|obvious
+zadovoljan|zadovoljn|satisfied
+besplatan|besplatn|free of charge
+opšti|opšt|general|def nocmp soft hr=opći
+srednjoškolski|srednjoškolsk|high-school (adj.)|def nocmp
+pravoslavan|pravoslavn|Orthodox|nocmp
+crkveni|crkven|church (adj.)|def nocmp
+veliki|velik|big|def nocmp
+posan|posn|Lenten (no animal products)|nocmp
+mrsan|mrsn|with meat and dairy|nocmp
+nedeljni|nedeljn|weekly|def nocmp hr=tjedni
+poslovni|poslovn|business (adj.)|def nocmp
+kancelarijski|kancelarijsk|office (adj.)|def nocmp
+sunčan|sunčan|sunny
+oblačan|oblačn|cloudy
+kišovit|kišovit|rainy
+prelep|prelep|gorgeous|nocmp hr=prelijep
+oštar|oštr|sharp, harsh|
+preskup|preskup|too expensive|nocmp
+Radmilin|Radmilin|Radmila's|nocmp poss
+Dušanov|Dušanov|Dušan's|nocmp poss
+Milanov|Milanov|Milan's|nocmp poss
+osušen|osušen|dried|nocmp
+kišni|kišn|rainy|def nocmp
+glagolski|glagolsk|verbal|def nocmp
+mršav|mršav|thin|
+mudar|mudr|wise|
+predug|predug|too long|nocmp
+pošten|pošten|honest|
+jedini|jedin|only, sole|def nocmp
+fin|fin|nice, decent|
+falsifikovan|falsifikovan|forged|nocmp
+upisan|upisan|registered, entered|nocmp
+prisutan|prisutn|present|nocmp
+poništen|poništen|annulled|nocmp
+zaleđen|zaleđen|frozen|nocmp
+pušten|pušten|let in, let go|nocmp
+izgrađen|izgrađen|built|nocmp
+pospan|pospan|sleepy|
+obojen|obojen|painted, coloured|nocmp
+matori|mator|old (slang)|def
+matični|matičn|registry (adj.)|def nocmp
+alergičan|alergičn|allergic|nocmp
+pomeren|pomeren|moved, postponed|nocmp

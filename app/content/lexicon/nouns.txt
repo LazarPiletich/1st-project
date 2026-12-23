@@ -1,0 +1,1013 @@
+# people and family
+čovek|m|man, person|an np=ljudi gp=ljudi ap=ljude dp=ljudima voc=čoveče hr=čovjek
+žena|f|woman, wife
+muškarac|m|man, male|an st=muškarc
+momak|m|guy, boyfriend|an st=momk
+devojka|f|girl, girlfriend|gp=devojaka hr=djevojka
+dečak|m|boy|an hr=dječak
+devojčica|f|little girl|hr=djevojčica
+dete|n|child|ext=t sg an hr=dijete
+deca|f|children|sg hr=djeca
+beba|f|baby
+otac|m|father|an st=oc pst=oč ov
+tata|m|dad|voc=tata
+majka|f|mother|gp=majki/majka
+mama|f|mom|voc=mama
+roditelj|m|parent|an
+brat|m|brother|an sg voc=brate
+braća|f|brothers|sg voc=braćo
+sestra|f|sister|gp=sestara voc=sestro
+baba|f|grandma|voc=baba/babo hr=baka
+baka|f|granny|ns ds=baki voc=bako
+deda|m|grandpa|voc=deda/dedo hr=djed
+porodica|f|family|hr=obitelj
+sin|m|son|an voc=sine
+ćerka|f|daughter|gp=ćerki ds=ćerki hr=kći
+kći|f|daughter|st=kćer as=kćer
+muž|m|husband|an voc=mužu ins=mužem
+unuk|m|grandson|an
+unuka|f|granddaughter
+stric|m|uncle (father's brother)|an ins=stricem
+ujak|m|uncle (mother's brother)|an
+tetka|f|aunt|gp=tetaka/tetki ds=tetki voc=tetka/tetko
+strina|f|aunt (stric's wife)
+ujna|f|aunt (ujak's wife)|gp=ujni
+rođak|m|cousin, relative|an
+rođaka|f|cousin (female)
+kum|m|godfather, best man|an
+kuma|f|godmother, maid of honour
+kumstvo|n|the bond of kum|gp=kumstava
+snaja|f|daughter-in-law
+zet|m|son-in-law|an ov
+tašta|f|mother-in-law (wife's mother)|gp=tašti
+tast|m|father-in-law (wife's father)|an ov
+svekrva|f|mother-in-law (husband's mother)|gp=svekrva/svekrvi
+prijatelj|m|friend|an
+prijateljica|f|friend (female)
+drug|m|friend, mate|an voc=druže
+drugarica|f|friend (female)
+društvo|n|company, friends; society|gp=društava
+komšija|m|neighbour|voc=komšija/komšijo hr=susjed
+komšinica|f|neighbour (female)|hr=susjeda
+gost|m|guest|an np=gosti gp=gostiju/gosti ap=goste dp=gostima ds=gostu
+gazda|m|boss, landlord|voc=gazda/gazdo
+gospodin|m|gentleman, Mr|an np=gospoda ap=gospodu gp=gospode dp=gospodi
+gospođa|f|lady, Mrs
+gospođica|f|Miss
+narod|m|people, nation
+osoba|f|person
+lice|n|face; person
+ime|n|name|ext=n
+prezime|n|surname|ext=n
+nadimak|m|nickname|st=nadimk
+godište|n|year of birth
+rođendan|m|birthday
+mladić|m|young man|an
+starac|m|old man|an st=starc
+stranac|m|foreigner|an st=stranc
+putnik|m|traveller, passenger|an
+predak|m|ancestor|an st=pretk gp=predaka
+odojče|n|infant|ext=t sg
+# professions
+učitelj|m|teacher (primary)|an
+učiteljica|f|teacher (primary, female)
+nastavnik|m|teacher|an
+nastavnica|f|teacher (female)
+profesor|m|professor, high-school teacher|an
+profesorka|f|professor (female)|gp=profesorki ds=profesorki
+đak|m|pupil|an sh voc=đače
+učenik|m|pupil|an
+student|m|student|an gp=studenata
+studentkinja|f|student (female)
+lekar|m|doctor|an hr=liječnik
+lekarka|f|doctor (female)|gp=lekarki ds=lekarki
+doktor|m|doctor|an
+doktorka|f|doctor (female)|gp=doktorki ds=doktorki
+zubar|m|dentist|an
+sestrica|f|little sister
+konobar|m|waiter|an
+konobarica|f|waitress
+prodavac|m|salesman|an st=prodavc
+prodavačica|f|saleswoman
+kuvar|m|cook|an hr=kuhar
+kuvarica|f|cook (female)
+vozač|m|driver|an
+radnik|m|worker|an
+majstor|m|repairman, craftsman|an
+inženjer|m|engineer|an
+advokat|m|lawyer|an hr=odvjetnik
+sudija|m|judge|hr=sudac
+policajac|m|policeman|an st=policajc
+novinar|m|journalist|an
+novinarka|f|journalist (female)|gp=novinarki ds=novinarki
+pisac|m|writer|an st=pisc
+pesnik|m|poet|an hr=pjesnik
+glumac|m|actor|an st=glumc
+glumica|f|actress
+pevač|m|singer|an hr=pjevač
+pevačica|f|singer (female)
+direktor|m|director, manager|an
+šef|m|boss|an
+šefica|f|boss (female)
+sekretarica|f|secretary|hr=tajnica
+kolega|m|colleague|voc=kolega ds=kolegi
+koleginica|f|colleague (female)
+službenik|m|clerk|an
+službenica|f|clerk (female)
+sveštenik|m|priest|an hr=svećenik
+pop|m|priest (everyday)|an
+seljak|m|farmer, peasant|an
+vojnik|m|soldier|an
+programer|m|programmer|an
+čitalac|m|reader|an st=čitaoc hr=čitatelj
+gledalac|m|viewer|an st=gledaoc
+slušalac|m|listener|an st=slušaoc
+rukovodilac|m|manager, head|an st=rukovodioc
+prevodilac|m|translator|an st=prevodioc hr=prevoditelj
+nosilac|m|holder, bearer|an st=nosioc
+vladalac|m|ruler|an st=vladaoc
+poslodavac|m|employer|an st=poslodavc
+kandidat|m|candidate|an
+pacijent|m|patient|an gp=pacijenata
+pacijentkinja|f|patient (female)
+svedok|m|witness|an hr=svjedok
+građanin|m|citizen|an in gp=građana
+domaćin|m|host, head of household|an
+domaćica|f|housewife, hostess
+stanar|m|tenant|an
+kupac|m|buyer|an st=kupc
+govornik|m|speaker|an
+naučnik|m|scientist|an hr=znanstvenik
+istraživač|m|researcher|an
+mađioničar|m|magician|an
+# nationality and places
+Srbin|m|Serb|an np=Srbi gp=Srba ap=Srbe dp=Srbima
+Srpkinja|f|Serb (female)
+Amerikanac|m|American|an st=Amerikanc
+Amerikanka|f|American (female)|gp=Amerikanki ds=Amerikanki
+Nemac|m|German|an st=Nemc hr=Nijemac
+Nemica|f|German (female)
+Hrvat|m|Croat|an
+Bosanac|m|Bosnian|an st=Bosanc
+Crnogorac|m|Montenegrin|an st=Crnogorc
+Srbija|f|Serbia|sg
+Amerika|f|America|sg
+Beograd|m|Belgrade|sg
+Niš|m|Niš|sg ins=Nišem/Nišom
+Vojvodina|f|Vojvodina|sg
+Šumadija|f|Šumadija|sg
+Bosna|f|Bosnia|sg
+Hrvatska|f|Croatia|sg ds=Hrvatskoj voc=Hrvatska
+Zagreb|m|Zagreb|sg
+Sarajevo|n|Sarajevo|sg
+Čikago|m|Chicago|sg
+Nemačka|f|Germany|sg ds=Nemačkoj voc=Nemačka hr=Njemačka
+Beč|m|Vienna|sg ins=Bečom/Bečem
+Dunav|m|Danube|sg
+Sava|f|the Sava|sg
+Drina|f|the Drina|sg
+Kalemegdan|m|Kalemegdan (Belgrade fortress)|sg
+Terazije|f|Terazije (central Belgrade)|pl
+Zemun|m|Zemun|sg
+Vračar|m|Vračar (Belgrade district)|sg
+Leskovac|m|Leskovac|sg st=Leskovc
+Evropa|f|Europe|sg hr=Europa
+Balkan|m|the Balkans|sg
+Zlatibor|m|Zlatibor|sg
+Tara|f|Tara (mountain)|sg
+Kragujevac|m|Kragujevac|sg st=Kragujevc
+Subotica|f|Subotica|sg
+Jugoslavija|f|Yugoslavia|sg
+Rusija|f|Russia|sg
+Mađarska|f|Hungary|sg ds=Mađarskoj voc=Mađarska
+Turska|f|Turkey|sg ds=Turskoj voc=Turska
+Pariz|m|Paris|sg
+Višegrad|m|Višegrad|sg
+# names
+Marko|m|Marko|an sg
+Ana|f|Ana|sg voc=Ana
+Jovan|m|Jovan|an sg
+Jovana|f|Jovana|sg voc=Jovana
+Maja|f|Maja|sg voc=Maja
+Nikola|m|Nikola|sg voc=Nikola
+Milica|f|Milica|sg
+Petar|m|Petar|an sg st=Petr
+Ivana|f|Ivana|sg voc=Ivana
+Stefan|m|Stefan|an sg
+Jelena|f|Jelena|sg voc=Jelena
+Dragan|m|Dragan|an sg
+Vesna|f|Vesna|sg voc=Vesna
+Luka|m|Luka|sg ns voc=Luka
+Sara|f|Sara|sg voc=Sara
+Miloš|m|Miloš|an sg
+Đorđe|m|Đorđe|an sg
+Mira|f|Mira|sg voc=Mira/Miro
+Zoran|m|Zoran|an sg
+Teodora|f|Teodora|sg voc=Teodora
+Vuk|m|Vuk|an sg
+Dušan|m|Dušan|an sg
+Milan|m|Milan|an sg
+Goca|f|Goca|sg voc=Goco/Goca
+Nemanja|m|Nemanja|sg voc=Nemanja
+Radmila|f|Radmila|sg voc=Radmila
+Jovanović|m|Jovanović|an sg
+Petrović|m|Petrović|an sg
+Nikolić|m|Nikolić|an sg
+Andrić|m|Andrić|an sg
+Kiš|m|Kiš|an sg ins=Kišom
+Pekić|m|Pekić|an sg
+Crnjanski|m|Crnjanski|an sg st=Crnjansk gs=Crnjanskog ds=Crnjanskom ins=Crnjanskim ls=Crnjanskom voc=Crnjanski
+Tesla|m|Tesla|sg voc=Tesla
+Karadžić|m|Karadžić|an sg
+Ivo|m|Ivo|an sg st=Iv
+Danilo|m|Danilo|an sg
+Borislav|m|Borislav|an sg
+Božić|m|Christmas|ins=Božićem
+Uskrs|m|Easter|sg
+Bog|m|God|an sg voc=Bože
+bog|m|god|an voc=bože
+Isus|m|Jesus|an sg
+Badnjak|m|Christmas Eve oak branch|sg
+Mujo|m|Mujo (joke character)|sg gs=Muje ds=Muji as=Muju ins=Mujom ls=Muji
+Haso|m|Haso (joke character)|sg gs=Hase ds=Hasi as=Hasu ins=Hasom ls=Hasi
+Lala|m|Lala (Vojvodina joke character)|sg voc=Lala
+Sosa|f|Sosa (Lala's wife)|sg voc=Sosa
+Perica|m|Perica (joke character)|sg
+# school and learning
+škola|f|school
+fakultet|m|faculty, university
+univerzitet|m|university|hr=sveučilište
+učionica|f|classroom
+čitanka|f|reader (schoolbook)|gp=čitanki
+razred|m|grade, class
+čas|m|lesson; moment|ov hr=sat
+lekcija|f|lesson
+knjiga|f|book
+sveska|f|notebook|gp=sveski/svezaka ds=svesci hr=bilježnica
+olovka|f|pencil|gp=olovki ds=olovci
+hemijska|f|ballpoint pen|sg ds=hemijskoj
+tabla|f|board|gp=tabli hr=ploča
+papir|m|paper
+slovo|n|letter (of alphabet)
+azbuka|f|Cyrillic alphabet
+abeceda|f|Latin alphabet
+ćirilica|f|Cyrillic script
+latinica|f|Latin script
+reč|f|word|hr=riječ ins=rečju/reči
+rečenica|f|sentence|hr=rečenica
+jezik|m|language; tongue|st=jezik
+gramatika|f|grammar
+padež|m|grammatical case|ins=padežom/padežem
+nastavak|m|ending; sequel|st=nastavk
+greška|f|mistake|gp=grešaka ds=grešci/greški hr=pogreška
+pitanje|n|question
+odgovor|m|answer
+primer|m|example|hr=primjer
+zadatak|m|task, exercise|st=zadatk gp=zadataka
+ispit|m|exam
+ocena|f|grade, mark|hr=ocjena
+test|m|test
+znanje|n|knowledge
+učenje|n|learning, studying
+rečnik|m|dictionary|hr=rječnik
+prevod|m|translation|hr=prijevod
+tekst|m|text|ov
+priča|f|story
+pesma|f|song, poem|gp=pesama hr=pjesma
+strana|f|side; page
+stranica|f|page
+naslov|m|title
+pravilo|n|rule
+nauka|f|science|hr=znanost
+istorija|f|history|hr=povijest
+matematika|f|mathematics|sg
+odmor|m|rest, break, vacation
+raspust|m|school holiday
+sastav|m|composition, essay; lineup
+esej|m|essay
+rad|m|work; paper|ov
+istraživanje|n|research
+zaključak|m|conclusion|st=zaključk gp=zaključaka
+teza|f|thesis
+izvor|m|source, spring
+podatak|m|piece of data|st=podatk gp=podataka
+rezultat|m|result
+teorija|f|theory
+pojam|m|concept|st=pojm ov
+uticaj|m|influence|hr=utjecaj
+# home
+kuća|f|house
+stan|m|apartment
+soba|f|room
+kuhinja|f|kitchen
+kupatilo|n|bathroom|hr=kupaonica
+dnevna|f|living room|sg ds=dnevnoj
+hodnik|m|hallway
+vrata|n|door|pl
+prozor|m|window
+zid|m|wall
+pod|m|floor
+krov|m|roof
+sto|m|table|st=stol ov hr=stol
+stolica|f|chair
+krevet|m|bed
+orman|m|wardrobe|hr=ormar
+ogledalo|n|mirror
+lampa|f|lamp|gp=lampi
+ključ|m|key|ins=ključem
+zgrada|f|building
+sprat|m|floor, storey|hr=kat
+lift|m|elevator|ov hr=dizalo
+stepenice|f|stairs|pl hr=stube
+dvorište|n|yard
+bašta|f|garden|gp=bašta/bašti hr=vrt
+terasa|f|terrace, balcony
+frižider|m|fridge|hr=hladnjak
+šporet|m|stove|hr=štednjak
+mašina|f|machine
+peškir|m|towel|hr=ručnik
+sapun|m|soap
+jastuk|m|pillow
+slika|f|picture
+sat|m|hour; clock|sh gp=sati
+telefon|m|telephone
+mobilni|m|mobile phone|sg gs=mobilnog ds=mobilnom ins=mobilnim ls=mobilnom hr=mobitel
+kompjuter|m|computer|hr=računalo
+računar|m|computer (formal)|hr=računalo
+internet|m|internet|sg
+poruka|f|message
+televizor|m|TV set
+televizija|f|television
+radio|m|radio|sg st=radij ins=radijem/radiom ls=radiju
+kutija|f|box
+torba|f|bag|gp=torbi/toraba
+kesa|f|plastic bag|hr=vrećica
+kofer|m|suitcase
+novčanik|m|wallet
+kišobran|m|umbrella
+stvar|f|thing
+igračka|f|toy|gp=igračaka ds=igrački
+lopta|f|ball|gp=lopti
+struja|f|electricity
+nameštaj|m|furniture|sg hr=namještaj
+tepih|m|carpet
+ćilim|m|woven rug
+sveća|f|candle|hr=svijeća
+đubre|n|garbage|ext=t sg hr=smeće
+kirija|f|rent|hr=najamnina
+kiša|f|rain
+# food and drink
+hrana|f|food
+hleb|m|bread|hr=kruh
+mleko|n|milk|sg hr=mlijeko
+voda|f|water
+kafa|f|coffee|hr=kava
+čaj|m|tea|ins=čajem
+sok|m|juice
+pivo|n|beer
+vino|n|wine
+rakija|f|rakija, fruit brandy
+šljivovica|f|plum brandy
+so|f|salt|st=sol sg hr=sol
+šećer|m|sugar
+ulje|n|oil
+sir|m|cheese|pst=sirev
+kajmak|m|kajmak (clotted cream)
+jaje|n|egg|ext=t pst=jaj gp=jaja
+meso|n|meat
+piletina|f|chicken (meat)|sg
+riba|f|fish
+supa|f|soup|hr=juha
+čorba|f|thick soup|gp=čorbi/čorba
+salata|f|salad
+krompir|m|potato|hr=krumpir
+paradajz|m|tomato|sg hr=rajčica
+paprika|f|pepper
+luk|m|onion|sg
+kupus|m|cabbage|sg
+pasulj|m|beans|sg hr=grah
+pirinač|m|rice|sg st=pirinč hr=riža
+voće|n|fruit|sg
+povrće|n|vegetables|sg
+jabuka|f|apple|gp=jabuka
+kruška|f|pear|gp=krušaka/kruški ds=krušci
+šljiva|f|plum
+grožđe|n|grapes|sg
+limun|m|lemon
+banana|f|banana
+jagoda|f|strawberry
+višnja|f|sour cherry|gp=višanja
+kolač|m|cake|ins=kolačem
+torta|f|cake (layered)|gp=torti
+čokolada|f|chocolate
+sladoled|m|ice cream
+med|m|honey|sg
+burek|m|burek|st=burek
+ćevap|m|ćevap
+pljeskavica|f|pljeskavica (grilled patty)
+roštilj|m|grill, barbecue
+sarma|f|sarma (stuffed cabbage)|gp=sarmi
+ajvar|m|ajvar
+pita|f|pie
+gibanica|f|gibanica (cheese pie)
+doručak|m|breakfast|st=doručk gp=doručaka
+ručak|m|lunch|st=ručk pst=ručkov gp=ručkova np=ručkovi ap=ručkove dp=ručkovima
+večera|f|dinner
+jelo|n|dish, meal
+piće|n|drink
+jelovnik|m|menu
+račun|m|bill, account
+porcija|f|portion
+čaša|f|glass
+šolja|f|cup|hr=šalica
+flaša|f|bottle|hr=boca
+tanjir|m|plate|hr=tanjur
+kašika|f|spoon|hr=žlica
+viljuška|f|fork|gp=viljušaka/viljuški ds=viljušci hr=vilica
+nož|m|knife|ins=nožem
+lonac|m|pot|st=lonc
+kilogram|m|kilogram
+kilo|n|kilo|gp=kila
+litar|m|litre|st=litr gp=litara
+parče|n|piece, slice|ext=t sg
+komad|m|piece
+recept|m|recipe; prescription|gp=recepata
+kolačić|m|cookie|ins=kolačićem
+žito|n|wheat; ritual boiled wheat
+česnica|f|Christmas bread
+pečenje|n|roast
+prase|n|piglet|ext=t sg
+krofna|f|doughnut|gp=krofni
+palačinka|f|crêpe|gp=palačinki ds=palačinki
+bakšiš|m|tip
+kafana|f|kafana, tavern|hr=kavana
+kafić|m|café, bar
+restoran|m|restaurant
+pekara|f|bakery|hr=pekarnica
+# city and travel
+grad|m|city, town
+selo|n|village
+ulica|f|street
+trg|m|square
+put|m|road, way; trip|ov
+put#2|m|time (instance)|sh
+most|m|bridge
+ugao|m|corner|st=ugl ov
+centar|m|centre|st=centr hr=središte
+kraj|m|end; area|ins=krajem
+mesto|n|place|hr=mjesto
+prodavnica|f|shop|hr=dućan
+domaći|m|homework|sg gs=domaćeg ds=domaćem ins=domaćim ls=domaćem
+radnja|f|shop; action|gp=radnji
+pijaca|f|market (open-air)|hr=tržnica
+banka|f|bank|gp=banaka ds=banci
+pošta|f|post office, mail|gp=pošta/pošti
+apoteka|f|pharmacy|hr=ljekarna
+bolnica|f|hospital
+crkva|f|church|gp=crkava/crkvi
+manastir|m|monastery
+pozorište|n|theatre|hr=kazalište
+bioskop|m|cinema|hr=kino
+muzej|m|museum|hr=muzej
+biblioteka|f|library|hr=knjižnica
+park|m|park
+hotel|m|hotel
+stanica|f|station, stop
+aerodrom|m|airport|hr=zračna luka
+granica|f|border
+autobus|m|bus
+voz|m|train|hr=vlak
+avion|m|plane|hr=zrakoplov
+auto|m|car|st=aut gs=auta voc=auto np=auti gp=auta ap=aute dp=autima
+kola|n|car|pl
+taksi|m|taxi|st=taksij ins=taksijem
+tramvaj|m|tram|ins=tramvajem
+bicikl|m|bicycle|gp=bicikala hr=bicikl
+brod|m|ship
+karta|f|ticket, map|gp=karata
+pasoš|m|passport|hr=putovnica ins=pasošem
+putovanje|n|journey
+let|m|flight|ov
+saobraćaj|m|traffic|sg hr=promet
+gužva|f|crowd, traffic jam|gp=gužvi
+semafor|m|traffic light
+raskrsnica|f|crossroads|hr=raskrižje
+reka|f|river|hr=rijeka
+more|n|sea
+planina|f|mountain
+jezero|n|lake
+šuma|f|forest
+polje|n|field
+ostrvo|n|island|hr=otok gp=ostrva
+obala|f|shore, bank
+plaža|f|beach
+adresa|f|address
+broj|m|number
+cena|f|price|hr=cijena
+novac|m|money|sg st=novc
+pare|f|money (everyday)|pl
+dinar|m|dinar
+evro|m|euro|st=evr gs=evra voc=evro hr=euro
+dolar|m|dollar
+fabrika|f|factory|hr=tvornica
+država|f|state, country
+svet|m|world|ov hr=svijet
+zemlja|f|country; earth|gp=zemalja
+tvrđava|f|fortress
+spomenik|m|monument
+stadion|m|stadium
+splav|m|river club, raft
+ambasada|f|embassy|hr=veleposlanstvo
+sever|m|north|sg hr=sjever
+jug|m|south|sg
+istok|m|east|sg
+zapad|m|west|sg
+# time
+vreme|n|time; weather|ext=n hr=vrijeme
+dan|m|day|sh gp=dana
+noć|f|night|ins=noću/noći
+jutro|n|morning|gp=jutara
+veče|n|evening|sg nomonly hr=večer
+večer|f|evening|ins=večeri/večerju
+podne|n|noon|sg gs=podneva ds=podnevu ins=podnevom
+popodne|n|afternoon|sg gs=popodneva ds=popodnevu ins=popodnevom
+ponoć|f|midnight|sg
+sekunda|f|second|gp=sekundi
+minut|m|minute|hr=minuta
+nedelja|f|week; Sunday|hr=tjedan / nedjelja
+sedmica|f|week|hr=tjedan
+mesec|m|month; moon|gp=meseci ins=mesecom/mesecem hr=mjesec
+godina|f|year
+vek|m|century; age|ov hr=stoljeće
+ponedeljak|m|Monday|st=ponedeljk hr=ponedjeljak
+utorak|m|Tuesday|st=utork
+sreda|f|Wednesday|hr=srijeda
+četvrtak|m|Thursday|sg st=četvrtk
+petak|m|Friday|sg st=petk
+subota|f|Saturday
+januar|m|January|sg hr=siječanj
+februar|m|February|sg hr=veljača
+mart|m|March|sg hr=ožujak
+april|m|April|sg hr=travanj
+maj|m|May|sg ins=majem hr=svibanj
+jun|m|June|sg hr=lipanj
+jul|m|July|sg hr=srpanj
+avgust|m|August|sg hr=kolovoz
+septembar|m|September|sg st=septembr hr=rujan
+oktobar|m|October|sg st=oktobr hr=listopad
+novembar|m|November|sg st=novembr hr=studeni
+decembar|m|December|sg st=decembr hr=prosinac
+proleće|n|spring|hr=proljeće
+leto|n|summer|hr=ljeto
+jesen|f|autumn|ins=jeseni/jesenju
+zima|f|winter
+praznik|m|holiday|hr=blagdan
+vikend|m|weekend
+početak|m|beginning|st=početk gp=početaka
+budućnost|f|future|sg ins=budućnošću/budućnosti
+prošlost|f|past|sg ins=prošlošću/prošlosti
+trenutak|m|moment|st=trenutk gp=trenutaka
+raspored|m|schedule
+kalendar|m|calendar
+četvrt|f|quarter
+sreća|f|luck, happiness
+# body and health
+glava|f|head
+kosa|f|hair
+oko|n|eye|sg
+oči|f|eyes|pl st=oč gp=očiju
+uvo|n|ear|sg st=uv hr=uho
+uši|f|ears|pl st=uš gp=ušiju
+nos|m|nose
+usta|n|mouth|pl
+zub|m|tooth|sh gp=zuba
+grlo|n|throat|gp=grla
+vrat|m|neck
+rame|n|shoulder|ext=n
+ruka|f|hand, arm|gp=ruku
+prst|m|finger|sh gp=prstiju
+leđa|n|back|pl
+srce|n|heart|gp=srca
+stomak|m|stomach|hr=želudac
+noga|f|leg|gp=nogu
+koleno|n|knee|hr=koljeno
+stopalo|n|foot
+koža|f|skin
+krv|f|blood|sg ins=krvlju/krvi
+kost|f|bone|ins=košću/kosti gp=kostiju
+telo|n|body|hr=tijelo
+zdravlje|n|health|sg
+bolest|f|illness|ins=bolešću/bolesti
+bol|m|pain|ov
+temperatura|f|temperature, fever
+prehlada|f|cold (illness)
+grip|m|flu|sg hr=gripa
+kašalj|m|cough|st=kašlj sg
+lek|m|medicine|ov hr=lijek
+tableta|f|pill
+pregled|m|examination
+uput|m|referral
+pritisak|m|pressure|st=pritisk hr=tlak
+alergija|f|allergy
+operacija|f|operation
+snaga|f|strength
+san|m|dream, sleep|st=sn ov
+vežba|f|exercise|gp=vežbi hr=vježba
+nalaz|m|test result, finding
+dijagnoza|f|diagnosis
+terapija|f|therapy
+doza|f|dose
+# nature and animals
+priroda|f|nature
+drvo|n|tree, wood|gs=drveta ds=drvetu ins=drvetom gp=drva
+drveće|n|trees|sg
+cvet|m|flower|hr=cvijet
+cveće|n|flowers|sg hr=cvijeće
+trava|f|grass
+list|m|leaf; sheet
+lišće|n|leaves|sg
+sunce|n|sun|sg
+nebo|n|sky|sg
+oblak|m|cloud
+sneg|m|snow|hr=snijeg
+vetar|m|wind|st=vetr ov hr=vjetar
+oluja|f|storm
+vazduh|m|air|sg hr=zrak
+vatra|f|fire|gp=vatri
+kamen|m|stone|gp=kamena
+životinja|f|animal
+pas|m|dog|an st=ps sh
+mačka|f|cat|gp=mačaka ds=mački
+konj|m|horse|an sh gp=konja ins=konjem
+krava|f|cow
+svinja|f|pig
+ovca|f|sheep|gp=ovaca
+kokoška|f|hen|gp=kokošaka ds=kokoški
+ptica|f|bird
+vuk|m|wolf|an voc=vuče
+medved|m|bear|an hr=medvjed
+miš|m|mouse|an ins=mišem
+zec|m|rabbit|an ins=zecom gp=zečeva pst=zeč ov
+lisica|f|fox
+magarac|m|donkey|an st=magarc
+kučence|n|puppy|ext=t sg
+mače|n|kitten|ext=t sg
+crv|m|worm|an sh
+vrabac|m|sparrow|an st=vrapc gp=vrabaca
+roda|f|stork
+zvezda|f|star|hr=zvijezda
+mrak|m|dark|sg
+svetlo|n|light|hr=svjetlo
+tišina|f|silence
+senka|f|shadow|gp=senki ds=senci
+magla|f|fog|gp=magli
+# clothes and shopping
+odeća|f|clothes|sg hr=odjeća
+košulja|f|shirt
+majica|f|T-shirt
+pantalone|f|trousers|pl hr=hlače
+farmerke|f|jeans|pl gp=farmerki hr=traperice
+haljina|f|dress
+suknja|f|skirt|gp=suknji
+džemper|m|sweater
+jakna|f|jacket|gp=jakni
+kaput|m|coat
+cipela|f|shoe
+patika|f|sneaker|hr=tenisica
+čarapa|f|sock
+kapa|f|cap, hat
+naočare|f|glasses|pl hr=naočale
+veličina|f|size
+boja|f|colour
+popust|m|discount
+kusur|m|change (money)|sg
+rukavica|f|glove
+odelo|n|suit|hr=odijelo
+prsten|m|ring
+# work, office, law
+posao|m|job, work|st=posl ov
+firma|f|company|gp=firmi
+kancelarija|f|office|hr=ured
+sastanak|m|meeting|st=sastank gp=sastanaka
+projekat|m|project|st=projekt gp=projekata hr=projekt
+izveštaj|m|report|hr=izvješće ins=izveštajem
+plata|f|salary|hr=plaća
+ugovor|m|contract
+rok|m|deadline
+iskustvo|n|experience|gp=iskustava
+biografija|f|CV; biography|hr=životopis
+prijava|f|application, report
+zahtev|m|request|hr=zahtjev
+obrazac|m|form|st=obrasc gp=obrazaca
+formular|m|form
+potpis|m|signature
+pečat|m|stamp
+dokument|m|document|gp=dokumenata
+dokumentacija|f|documentation
+potvrda|f|certificate, confirmation
+uverenje|n|certificate|hr=uvjerenje
+izvod|m|extract
+šalter|m|counter, window
+red|m|row, queue, order|ov
+opština|f|municipality|hr=općina
+sud|m|court
+zakon|m|law
+pravo|n|right; law
+pravda|f|justice|sg
+obaveza|f|obligation|hr=obveza
+član|m|member; article|an
+stranka|f|party (legal or political); client|gp=stranaka ds=stranci
+sporazum|m|agreement
+rešenje|n|decision, solution|hr=rješenje
+žalba|f|complaint, appeal|gp=žalbi
+kazna|f|fine, punishment|gp=kazni
+državljanstvo|n|citizenship|gp=državljanstava
+viza|f|visa
+taksa|f|fee|gp=taksi hr=pristojba
+vlasnik|m|owner|an
+imovina|f|property
+nasledstvo|n|inheritance|sg hr=nasljedstvo
+vlada|f|government
+predsednik|m|president|an hr=predsjednik
+ministar|m|minister|an st=ministr gp=ministara
+izbor|m|choice; election
+politika|f|politics
+novine|f|newspaper|pl
+vest|f|piece of news|ins=vešću/vesti hr=vijest
+članak|m|article|st=člank gp=članaka
+izjava|f|statement
+privreda|f|economy|hr=gospodarstvo
+cilj|m|goal|ins=ciljem
+plan|m|plan
+problem|m|problem
+način|m|way, manner
+razlog|m|reason
+mogućnost|f|possibility|ins=mogućnošću/mogućnosti
+prilika|f|opportunity, occasion
+uslov|m|condition|hr=uvjet
+odluka|f|decision
+dogovor|m|agreement, arrangement
+predlog|m|suggestion; preposition|hr=prijedlog
+saradnja|f|cooperation|gp=saradnji hr=suradnja
+usluga|f|service, favour
+veza|f|connection, relationship
+poziv|m|call, invitation
+pozivnica|f|invitation (card)|voc=pozivnico
+pismo|n|letter; script|gp=pisama
+imejl|m|email|ov
+poštovanje|n|respect|sg
+pozdrav|m|greeting
+prilog|m|attachment; adverb
+prezentacija|f|presentation
+tim|m|team
+klijent|m|client|an gp=klijenata
+tržište|n|market
+korisnik|m|user|an
+korist|f|benefit|ins=korišću/koristi
+razvoj|m|development|sg ins=razvojem
+grupa|f|group
+nivo|m|level|st=nivo gs=nivoa hr=razina
+sistem|m|system|hr=sustav
+hiljada|f|thousand|gp=hiljada hr=tisuća
+milion|m|million|hr=milijun
+stotina|f|hundred
+procenat|m|percent|st=procent gp=procenata hr=postotak
+polovina|f|half
+deo|m|part|st=del ov hr=dio
+# feelings, culture, abstract
+život|m|life
+smrt|f|death|sg ins=smrću/smrti
+rat|m|war|ov
+mir|m|peace|sg
+ljubav|f|love|ins=ljubavlju/ljubavi
+strah|m|fear
+tuga|f|sadness
+radost|f|joy|ins=radošću/radosti
+nada|f|hope
+istina|f|truth
+laž|f|lie|ins=lažju/laži
+šala|f|joke
+vic|m|joke|ov ins=vicem
+smeh|m|laughter|sg hr=smijeh
+humor|m|humour|sg
+ironija|f|irony
+inat|m|spite, stubborn defiance|sg
+duša|f|soul|voc=dušo
+savest|f|conscience|sg ins=savešću/savesti hr=savjest
+misao|f|thought|st=misl gp=misli ins=mišlju/misli
+ideja|f|idea
+mišljenje|n|opinion
+osećaj|m|feeling|hr=osjećaj ins=osećajem
+osećanje|n|emotion|hr=osjećaj
+pamet|f|wits, sense|sg ins=pameću/pameti
+pažnja|f|attention|gp=pažnji
+pomoć|f|help|ins=pomoću/pomoći
+briga|f|worry, care
+navika|f|habit
+običaj|m|custom|ins=običajem
+tradicija|f|tradition
+vera|f|faith|hr=vjera
+kultura|f|culture
+umetnost|f|art|ins=umetnošću/umetnosti hr=umjetnost
+književnost|f|literature|sg ins=književnošću/književnosti
+roman|m|novel
+pripovetka|f|short story|gp=pripovedaka/pripovetki ds=pripoveci/pripovetki hr=pripovijetka
+junak|m|hero|an
+lik|m|character, figure|ov
+film|m|film|ov
+serija|f|series
+titl|m|subtitle|ov
+scena|f|scene
+gluma|f|acting
+muzika|f|music|hr=glazba
+koncert|m|concert|gp=koncerata
+kolo|n|kolo (circle dance)
+instrument|m|instrument|gp=instrumenata
+gitara|f|guitar
+igra|f|game, dance|gp=igara
+utakmica|f|match (sport)
+fudbal|m|football|sg hr=nogomet
+košarka|f|basketball|sg ds=košarci
+tenis|m|tennis|sg
+sport|m|sport|ov
+navijač|m|fan (sport)|an ins=navijačem
+gol|m|goal|ov
+slava|f|family patron-saint day; glory
+svetac|m|saint|an st=svec gp=svetaca
+ikona|f|icon
+svadba|f|wedding|gp=svadbi
+venčanje|n|marriage ceremony|hr=vjenčanje
+krštenje|n|baptism
+poklon|m|gift
+zdravica|f|toast
+priznanje|n|recognition
+sećanje|n|memory|hr=sjećanje
+uspomena|f|memory, keepsake
+detinjstvo|n|childhood|gp=detinjstava hr=djetinjstvo
+mladost|f|youth|sg ins=mladošću/mladosti
+starost|f|old age|sg ins=starošću/starosti
+godišnjica|f|anniversary
+poreklo|n|origin|sg hr=podrijetlo
+koren|m|root|hr=korijen
+dijaspora|f|diaspora|sg
+zavičaj|m|homeland, native region|ins=zavičajem
+čudo|n|wonder, miracle|gp=čuda
+šansa|f|chance|gp=šansi
+prednost|f|advantage|ins=prednošću/prednosti
+razlika|f|difference
+sličnost|f|similarity|ins=sličnošću/sličnosti
+dijalekat|m|dialect|st=dijalekt gp=dijalekata
+govor|m|speech
+izraz|m|expression
+naglasak|m|accent, stress|st=naglask gp=naglasaka
+akcenat|m|accent|st=akcent gp=akcenata
+glas|m|voice; vote|ov
+zvuk|m|sound|ov
+psovka|f|swear word|gp=psovki ds=psovci/psovki
+sleng|m|slang|sg
+pozajmljenica|f|loanword
+značenje|n|meaning
+smisao|m|sense|sg st=smisl
+debata|f|debate
+stav|m|attitude, stance|ov
+argument|m|argument|gp=argumenata
+dokaz|m|proof
+primedba|f|objection|gp=primedbi/primedaba hr=primjedba
+rasprava|f|discussion
+svađa|f|quarrel
+razgovor|m|conversation
+kritika|f|criticism
+pohvala|f|praise
+pomak|m|shift
+promena|f|change|hr=promjena
+korak|m|step|gp=koraka
+ulaz|m|entrance
+izlaz|m|exit
+odlazak|m|departure|st=odlask gp=odlazaka
+dolazak|m|arrival|st=dolask gp=dolazaka
+povratak|m|return|st=povratk gp=povrataka
+povreda|f|injury|hr=ozljeda
+nesreća|f|accident
+policija|f|police
+vojska|f|army|gp=vojski ds=vojsci
+granje|n|branches|sg
+kućica|f|little house
+kućerina|f|huge house
+gradić|m|small town|ins=gradićem
+prozorčić|m|little window|ins=prozorčićem
+kafica|f|a nice little coffee
+ručica|f|little hand
+nožurda|f|big ugly leg
+ljudina|m|giant of a man; great guy
+psina|m|big dog; rascal
+srdašce|n|little heart
+glavica|f|little head; bulb
+sestrić|m|sister's son|an
+bratanac|m|brother's son|an st=bratanc
+vodica|f|a little water
+mašta|f|imagination|sg
+đerdan|m|necklace
+avlija|f|courtyard
+čaršija|f|old town centre, bazaar
+sokak|m|alley
+čarapica|f|little sock
+šrafciger|m|screwdriver|hr=odvijač
+šnicla|f|schnitzel|gp=šnicli
+varoš|f|town
+budžet|m|budget
+gradonačelnik|m|mayor|an
+stanovnik|m|resident|an
+događaj|m|event|ins=događajem
+otvaranje|n|opening
+zatvaranje|n|closing
+čitanje|n|reading
+pisanje|n|writing
+pevanje|n|singing|hr=pjevanje
+pušenje|n|smoking|sg
+parkiranje|n|parking|sg
+čekanje|n|waiting
+plaćanje|n|payment
+čišćenje|n|cleaning
+trčanje|n|running
+kuvanje|n|cooking
+spavanje|n|sleeping
+pričanje|n|talking
+Sad|m|(Novi) Sad|sg
+gora|f|mountain; (Crna) Gora|
+ulaznica|f|entry ticket|
+# more words
+džep|m|pocket|
+brada|f|beard; chin|
+program|m|program|
+garaža|f|garage|
+klupa|f|bench; school desk|
+automobil|m|car|
+lažov|m|liar|an
+mapa|f|map; folder|
+signal|m|signal|
+fotografija|f|photograph|
+kila|f|kilo|
+brava|f|lock|
+dečko|m|boy; boyfriend|an st=dečk voc=dečko np=dečki gp=dečkiju ap=dečke dp=dečkima
+pršuta|f|prosciutto|
+predjelo|n|starter, appetizer|
+kartica|f|(bank) card|
+Garov|m|Garov (a dog's name)|an sg
+omladina|f|youth, young people|sg
+krpa|f|cloth, rag|
+sanke|f|sled|pl
+staklo|n|glass|
+miris|m|smell, scent|sh
+idiot|m|idiot|an
+marka|f|(German) mark; brand; stamp|gp=maraka
+kompliment|m|compliment|
+glagol|m|verb|
+vid|m|sight; (verb) aspect|sh
+pauza|f|break|
+čuvar|m|guard, keeper|an
+sinko|m|son, my boy|an sg
+podrum|m|basement, cellar|
+arhiva|f|archive|
+fascikla|f|folder|
+kopija|f|copy|
+original|m|original|
+zlato|n|gold|sg
+zanimanje|n|occupation|
+ormar|m|wardrobe, cupboard|
+ponos|m|pride|sg
+spisak|m|list|st=spisk ov=-
+čestitka|f|greeting card|
+blago|n|treasure|sg
+Radovan|m|Radovan (name)|an sg
+Goran|m|Goran (name)|an sg
+fontana|f|fountain|
+ruševina|f|ruin|
+kravata|f|tie|
+dug|m|debt|
+krivica|f|fault, guilt|
+sala|f|hall|
+bure|n|barrel|ext=t
+kazan|m|still, cauldron|
+makaze|f|scissors|pl hr=škare
+Kanada|f|Canada|sg
+čika|m|mister, uncle (to a child)|an
+Mars|m|Mars|sg
+klupica|f|little bench|
+bakica|f|granny|
+sunašce|n|little sun, sweetheart|
+mačkica|f|kitten, kitty|
+gradić|m|little town|sh
+psić|m|puppy|an sh
+lepotica|f|beauty|
+stočić|m|little table|sh
+minutić|m|just a minute|sh
+baštica|f|little garden|
+konkurs|m|(job) competition, opening|
+Ilić|m|Ilić (surname)|an sg
+ponuda|f|offer|
+otkaz|m|dismissal; resignation|
+boravak|m|stay, residence|st=boravk
+plafon|m|ceiling|hr=strop
+grudi|f|chest|pl gp=grudi dp=grudima ap=grudi
+penicilin|m|penicillin|
+Stana|f|Stana (name)|sg

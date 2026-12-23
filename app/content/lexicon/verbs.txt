@@ -1,0 +1,588 @@
+gledati|gledam|i|to watch, look at|p=pogledati gov=A
+pogledati|pogledam|p|to take a look|p=gledati gov=A
+čitati|čitam|i|to read|p=pročitati gov=A
+pročitati|pročitam|p|to read through|p=čitati gov=A
+pisati|pišem|i|to write|p=napisati gov=A
+napisati|napišem|p|to write (finish)|p=pisati gov=A
+raditi|radim|i|to work, do|p=uraditi gov=A pp=rađen
+uraditi|uradim|p|to do, get done|p=raditi gov=A
+govoriti|govorim|i|to speak|p=reći gov=A
+reći|kažem|p|to say, tell|p=govoriti gov=A lm=rekao ls=rekl imp=reci pp=rečen aor=rek,reče
+pričati|pričam|i|to talk, tell|p=ispričati gov=A
+ispričati|ispričam|p|to tell (a whole story)|p=pričati gov=A
+učiti|učim|i|to learn, study|p=naučiti gov=A
+naučiti|naučim|p|to learn (master)|p=učiti gov=A
+znati|znam|i|to know|p=saznati gov=A imp=znaj aor=znad
+saznati|saznam|p|to find out|p=saznavati gov=A aor=-
+saznavati|saznajem|i|to be finding out|p=saznati gov=A
+poznavati|poznajem|i|to know (a person)|p=upoznati gov=A
+upoznati|upoznam|p|to meet, get to know|p=upoznavati gov=A
+upoznavati|upoznajem|i|to be getting to know|p=upoznati gov=A
+prepoznati|prepoznam|p|to recognise|p=prepoznavati gov=A
+prepoznavati|prepoznajem|i|to recognise|p=prepoznati gov=A
+razumeti|razumem|b|to understand|gov=A p3=razumeju imp=razumi pp=- hr=razumjeti
+misliti|mislim|i|to think|p=pomisliti gov=A pp=mišljen
+pomisliti|pomislim|p|to have the thought|p=misliti gov=A
+razmišljati|razmišljam|i|to think over|p=razmisliti
+razmisliti|razmislim|p|to think it through|p=razmišljati
+verovati|verujem|i|to believe|p=poverovati gov=D hr=vjerovati
+poverovati|poverujem|p|to come to believe|p=verovati gov=D
+ići|idem|i|to go|p=otići lm=išao ls=išl pp=- aor=id
+doći|dođem|p|to come, arrive|p=dolaziti lm=došao ls=došl pp=- aor=dođ
+dolaziti|dolazim|i|to be coming, come|p=doći pp=-
+otići|odem|p|to leave, go away|p=odlaziti lm=otišao ls=otišl pp=- aor=od
+odlaziti|odlazim|i|to be leaving|p=otići pp=-
+ući|uđem|p|to go in, enter|p=ulaziti lm=ušao ls=ušl pp=- aor=uđ
+ulaziti|ulazim|i|to be entering|p=ući pp=-
+izaći|izađem|p|to go out, exit|p=izlaziti lm=izašao ls=izašl pp=- aor=izađ
+izlaziti|izlazim|i|to go out|p=izaći pp=-
+proći|prođem|p|to pass, go through|p=prolaziti lm=prošao ls=prošl pp=- aor=prođ gov=A
+prolaziti|prolazim|i|to be passing|p=proći pp=-
+preći|pređem|p|to cross, go over|p=prelaziti lm=prešao ls=prešl pp=pređen aor=pređ gov=A hr=prijeći
+prelaziti|prelazim|i|to be crossing|p=preći gov=A pp=-
+stići|stignem|p|to arrive, make it in time|p=stizati lm=stigao ls=stigl pp=- aor=stig,stiže gov=A
+stizati|stižem|i|to be arriving|p=stići pp=-
+poći|pođem|p|to set off|p=polaziti lm=pošao ls=pošl pp=- aor=pođ
+polaziti|polazim|i|to depart|p=poći pp=-
+naći|nađem|p|to find|p=nalaziti lm=našao ls=našl pp=nađen aor=nađ gov=A
+nalaziti|nalazim|i|to find; (se) to be located|p=naći gov=A pp=-
+prići|priđem|p|to come up to, approach|p=prilaziti lm=prišao ls=prišl pp=- aor=priđ gov=D
+prilaziti|prilazim|i|to approach|p=prići gov=D pp=-
+sići|siđem|p|to go down, get off|p=silaziti lm=sišao ls=sišl pp=- aor=siđ
+silaziti|silazim|i|to be going down|p=sići pp=-
+obići|obiđem|p|to go around, visit|p=obilaziti lm=obišao ls=obišl pp=- aor=obiđ gov=A
+obilaziti|obilazim|i|to go around, tour|p=obići gov=A pp=-
+vratiti|vratim|p|to return, give back|p=vraćati gov=A
+vraćati|vraćam|i|to be returning|p=vratiti gov=A
+putovati|putujem|i|to travel|p=otputovati pp=-
+otputovati|otputujem|p|to leave on a trip|p=putovati pp=-
+voziti|vozim|i|to drive|p=odvesti gov=A
+odvesti|odvezem|p|to drive (someone somewhere)|p=voziti gov=A lm=odvezao ls=odvezl pp=odvezen
+leteti|letim|i|to fly|p=odleteti pp=- hr=letjeti
+odleteti|odletim|p|to fly off|p=leteti pp=-
+trčati|trčim|i|to run|p=potrčati pp=- imp=trči
+potrčati|potrčim|p|to break into a run|p=trčati pp=-
+šetati|šetam|i|to walk, stroll|p=prošetati pp=-
+prošetati|prošetam|p|to take a walk|p=šetati pp=-
+hodati|hodam|i|to walk|pp=-
+kretati|krećem|i|to be setting off, move|p=krenuti pp=-
+krenuti|krenem|p|to set off, get going|p=kretati pp=-
+stajati|stajem|i|to stop|p=stati pp=-
+stati|stanem|p|to stop; to fit|p=stajati pp=- aor=stad
+stajati#2|stojim|i|to stand|p3=stoje imp=stoj pp=-
+sedeti|sedim|i|to sit|p=sesti pp=- hr=sjediti
+sesti|sednem|p|to sit down|p=sedeti lm=seo ls=sel pp=- aor=sed hr=sjesti
+ležati|ležim|i|to lie|p=leći pp=-
+leći|legnem|p|to lie down|p=ležati lm=legao ls=legl imp=lezi pp=- aor=leg,leže
+ustati|ustanem|p|to get up|p=ustajati pp=- aor=ustad
+ustajati|ustajem|i|to be getting up|p=ustati pp=-
+spavati|spavam|i|to sleep|p=zaspati pp=-
+zaspati|zaspim|p|to fall asleep|p=spavati pp=-
+probuditi|probudim|p|to wake (someone); (se) wake up|p=buditi gov=A pp=probuđen
+buditi|budim|i|to wake; (se) be waking up|p=probuditi gov=A pp=-
+živeti|živim|i|to live|pp=- hr=živjeti
+roditi|rodim|p|to give birth; (se) be born|p=rađati gov=A pp=rođen
+rađati|rađam|i|to give birth|p=roditi gov=A
+umreti|umrem|p|to die|p=umirati lm=umro ls=umrl pp=- aor=umre- hr=umrijeti
+umirati|umirem|i|to be dying|p=umreti pp=-
+rasti|rastem|i|to grow|p=porasti lm=rastao ls=rasl pp=- aor=rast
+porasti|porastem|p|to grow up, rise|p=rasti lm=porastao ls=porasl pp=- aor=porast
+odrasti|odrastem|p|to grow up|p=odrastati lm=odrastao ls=odrasl pp=- aor=odrast
+odrastati|odrastam|i|to be growing up|p=odrasti pp=-
+jesti|jedem|i|to eat|p=pojesti gov=A lm=jeo ls=jel pp=jeden aor=jed
+pojesti|pojedem|p|to eat up|p=jesti gov=A lm=pojeo ls=pojel pp=pojeden aor=pojed
+piti|pijem|i|to drink|p=popiti gov=A pp=pijen
+popiti|popijem|p|to drink up|p=piti gov=A pp=popijen
+kuvati|kuvam|i|to cook|p=skuvati gov=A hr=kuhati
+skuvati|skuvam|p|to cook (finish)|p=kuvati gov=A hr=skuhati
+peći|pečem|i|to bake, roast|p=ispeći gov=A lm=pekao ls=pekl p3=peku imp=peci pp=pečen aor=pek,peče
+ispeći|ispečem|p|to bake (finish)|p=peći gov=A lm=ispekao ls=ispekl p3=ispeku imp=ispeci pp=ispečen aor=ispek,ispeče
+ručati|ručam|b|to have lunch|pp=-
+večerati|večeram|b|to have dinner|pp=-
+doručkovati|doručkujem|b|to have breakfast|pp=-
+kupiti|kupim|p|to buy|p=kupovati gov=A
+kupovati|kupujem|i|to buy, shop|p=kupiti gov=A
+prodati|prodam|p|to sell|p=prodavati gov=A p3=prodaju pp=prodat aor=prodad
+prodavati|prodajem|i|to be selling|p=prodati gov=A
+platiti|platim|p|to pay|p=plaćati gov=A
+plaćati|plaćam|i|to be paying|p=platiti gov=A
+koštati|koštam|i|to cost|gov=A pp=-
+trošiti|trošim|i|to spend|p=potrošiti gov=A
+potrošiti|potrošim|p|to spend (all)|p=trošiti gov=A
+uzeti|uzmem|p|to take|p=uzimati gov=A pp=uzet aor=uze-
+uzimati|uzimam|i|to be taking|p=uzeti gov=A
+dati|dam|p|to give|p=davati gov=A p3=daju pp=dat aor=dad
+davati|dajem|i|to be giving|p=dati gov=A
+dobiti|dobijem|p|to get, receive|p=dobijati gov=A pp=dobijen
+dobijati|dobijam|i|to be getting|p=dobiti gov=A
+doneti|donesem|p|to bring|p=donositi gov=A pp=donet/donesen aor=done- hr=donijeti
+donositi|donosim|i|to be bringing|p=doneti gov=A pp=-
+odneti|odnesem|p|to take away|p=odnositi gov=A pp=odnet/odnesen aor=odne- hr=odnijeti
+odnositi|odnosim|i|to be taking away; (se na) relate to|p=odneti gov=A pp=-
+nositi|nosim|i|to carry, wear|p=poneti gov=A
+poneti|ponesem|p|to take along|p=nositi gov=A pp=ponet aor=pone- hr=ponijeti
+poslati|pošaljem|p|to send|p=slati gov=A pp=poslat
+slati|šaljem|i|to be sending|p=poslati gov=A pp=-
+tražiti|tražim|i|to look for, ask for|p=potražiti gov=A
+potražiti|potražim|p|to go and look for|p=tražiti gov=A
+izgubiti|izgubim|p|to lose|p=gubiti gov=A
+gubiti|gubim|i|to be losing|p=izgubiti gov=A
+zaboraviti|zaboravim|p|to forget|p=zaboravljati gov=A
+zaboravljati|zaboravljam|i|to be forgetting|p=zaboraviti gov=A
+sećati|sećam|i|to remember (se)|p=setiti gov=G se pp=- hr=sjećati
+setiti|setim|p|to recall (se)|p=sećati gov=G se pp=- hr=sjetiti
+pamtiti|pamtim|i|to remember, retain|p=zapamtiti gov=A pp=pamćen
+zapamtiti|zapamtim|p|to memorise|p=pamtiti gov=A pp=zapamćen
+staviti|stavim|p|to put|p=stavljati gov=A
+stavljati|stavljam|i|to be putting|p=staviti gov=A
+otvoriti|otvorim|p|to open|p=otvarati gov=A
+otvarati|otvaram|i|to be opening|p=otvoriti gov=A
+zatvoriti|zatvorim|p|to close|p=zatvarati gov=A
+zatvarati|zatvaram|i|to be closing|p=zatvoriti gov=A
+početi|počnem|p|to begin|p=počinjati gov=A pp=počet aor=poče-
+počinjati|počinjem|i|to be beginning|p=početi gov=A pp=-
+završiti|završim|p|to finish|p=završavati gov=A
+završavati|završavam|i|to be finishing|p=završiti gov=A
+prestati|prestanem|p|to stop, cease|p=prestajati pp=- aor=prestad
+prestajati|prestajem|i|to be stopping|p=prestati pp=-
+nastaviti|nastavim|p|to continue|p=nastavljati gov=A
+nastavljati|nastavljam|i|to continue|p=nastaviti gov=A
+pomoći|pomognem|p|to help|p=pomagati gov=D lm=pomogao ls=pomogl imp=pomozi pp=- aor=pomog,pomože
+pomagati|pomažem|i|to be helping|p=pomoći gov=D imp=pomaži pp=pomagan
+pitati|pitam|i|to ask|p=upitati gov=A
+upitati|upitam|p|to ask (once)|p=pitati gov=A
+odgovoriti|odgovorim|p|to answer|p=odgovarati gov=D pp=odgovoren
+odgovarati|odgovaram|i|to be answering; to suit|p=odgovoriti gov=D pp=-
+zvati|zovem|i|to call; (se) be called|p=pozvati gov=A
+pozvati|pozovem|p|to call, invite|p=pozivati gov=A
+pozivati|pozivam|i|to be inviting|p=pozvati gov=A
+javiti|javim|p|to let know; (se) get in touch|p=javljati gov=A
+javljati|javljam|i|to report; (se) get in touch|p=javiti gov=A
+slušati|slušam|i|to listen|p=poslušati gov=A
+poslušati|poslušam|p|to listen to, obey|p=slušati gov=A
+čuti|čujem|b|to hear|gov=A pp=-
+videti|vidim|b|to see|p=viđati gov=A pp=viđen aor=vide- hr=vidjeti
+viđati|viđam|i|to see regularly|p=videti gov=A
+sresti|sretnem|p|to meet, run into|p=sretati gov=A lm=sreo ls=srel pp=- aor=sret hr=susresti
+sretati|srećem|i|to meet, run into|p=sresti gov=A pp=-
+čekati|čekam|i|to wait for|p=sačekati gov=A
+sačekati|sačekam|p|to wait (until done)|p=čekati gov=A
+ostati|ostanem|p|to stay|p=ostajati pp=- aor=ostad
+ostajati|ostajem|i|to be staying|p=ostati pp=-
+ostaviti|ostavim|p|to leave (something)|p=ostavljati gov=A
+ostavljati|ostavljam|i|to be leaving (something)|p=ostaviti gov=A
+voleti|volim|i|to love, like|p=zavoleti gov=A pp=voljen aor=vole- hr=voljeti
+zavoleti|zavolim|p|to come to love|p=voleti gov=A pp=-
+mrzeti|mrzim|i|to hate|gov=A pp=-  hr=mrziti
+želeti|želim|i|to wish, want|p=poželeti gov=A pp=željen aor=žele- hr=željeti
+poželeti|poželim|p|to wish (once)|p=želeti gov=A pp=-
+morati|moram|i|must, to have to|pp=- imp=-
+smeti|smem|i|may, to dare|pp=- p3=smeju imp=- hr=smjeti
+trebati|trebam|i|to need, should|pp=- imp=-
+umeti|umem|i|to know how to|p3=umeju pp=- imp=- hr=umjeti
+sviđati|sviđam|i|to be pleasing (se)|p=svideti gov=D se pp=-
+svideti|svidim|p|to please, be liked (se)|p=sviđati gov=D se pp=- hr=svidjeti
+boleti|bolim|i|to hurt (3rd person)|p=zaboleti gov=A pp=- hr=boljeti
+zaboleti|zabolim|p|to start hurting|p=boleti gov=A pp=-
+bojati|bojim|i|to be afraid (se)|gov=G se pp=- p3=boje imp=boj
+plašiti|plašim|i|to frighten; (se) fear|p=uplašiti gov=A
+uplašiti|uplašim|p|to frighten; (se) get scared|p=plašiti gov=A
+smejati|smejem|i|to laugh (se)|p=nasmejati gov=D se pp=- hr=smijati
+nasmejati|nasmejem|p|to make laugh; (se) smile, laugh|p=smejati gov=A pp=nasmejan
+plakati|plačem|i|to cry|p=zaplakati pp=-
+zaplakati|zaplačem|p|to burst into tears|p=plakati pp=-
+ljutiti|ljutim|i|to anger; (se) be angry|p=naljutiti gov=A pp=-
+naljutiti|naljutim|p|to make angry; (se) get angry|p=ljutiti gov=A pp=naljućen
+radovati|radujem|i|to gladden; (se) look forward to|p=obradovati gov=D pp=-
+obradovati|obradujem|p|to delight; (se) be delighted|p=radovati gov=A
+nadati|nadam|i|to hope (se)|gov=D se pp=-
+baviti|bavim|i|to do as an occupation (se)|gov=I se pp=-
+ponositi|ponosim|i|to be proud (se)|gov=I se pp=-
+osećati|osećam|i|to feel|p=osetiti gov=A hr=osjećati
+osetiti|osetim|p|to feel, sense|p=osećati gov=A hr=osjetiti
+odmarati|odmaram|i|to rest (se)|p=odmoriti se pp=-
+odmoriti|odmorim|p|to have a rest (se)|p=odmarati se
+umoriti|umorim|p|to tire; (se) get tired|p=umarati gov=A
+umarati|umaram|i|to tire|p=umoriti gov=A pp=-
+igrati|igram|i|to play, dance|p=odigrati gov=A
+odigrati|odigram|p|to play (a game through)|p=igrati gov=A
+svirati|sviram|i|to play (an instrument)|p=odsvirati gov=A
+odsvirati|odsviram|p|to play through|p=svirati gov=A
+pevati|pevam|i|to sing|p=otpevati gov=A hr=pjevati
+otpevati|otpevam|p|to sing (a whole song)|p=pevati gov=A
+crtati|crtam|i|to draw|p=nacrtati gov=A
+nacrtati|nacrtam|p|to draw (finish)|p=crtati gov=A
+gurati|guram|i|to push|gov=A
+vući|vučem|i|to pull, drag|gov=A lm=vukao ls=vukl p3=vuku imp=vuci pp=vučen aor=vuk,vuče
+prati|perem|i|to wash|p=oprati gov=A
+oprati|operem|p|to wash (finish)|p=prati gov=A
+čistiti|čistim|i|to clean|p=očistiti gov=A
+očistiti|očistim|p|to clean (finish)|p=čistiti gov=A
+popraviti|popravim|p|to fix|p=popravljati gov=A
+popravljati|popravljam|i|to be fixing|p=popraviti gov=A
+razbiti|razbijem|p|to break, smash|p=razbijati gov=A pp=razbijen
+razbijati|razbijam|i|to be breaking|p=razbiti gov=A
+graditi|gradim|i|to build|p=sagraditi gov=A
+sagraditi|sagradim|p|to build (finish)|p=graditi gov=A
+praviti|pravim|i|to make|p=napraviti gov=A
+napraviti|napravim|p|to make (finish)|p=praviti gov=A
+menjati|menjam|i|to change|p=promeniti gov=A hr=mijenjati
+promeniti|promenim|p|to change (once)|p=menjati gov=A hr=promijeniti
+rešiti|rešim|p|to solve, decide|p=rešavati gov=A hr=riješiti
+rešavati|rešavam|i|to be solving|p=rešiti gov=A hr=rješavati
+odlučiti|odlučim|p|to decide|p=odlučivati gov=A
+odlučivati|odlučujem|i|to be deciding|p=odlučiti pp=-
+dogovoriti|dogovorim|p|to arrange; (se) agree|p=dogovarati gov=A
+dogovarati|dogovaram|i|to be arranging|p=dogovoriti gov=A pp=-
+predložiti|predložim|p|to suggest|p=predlagati gov=A
+predlagati|predlažem|i|to be suggesting|p=predložiti gov=A pp=-
+objasniti|objasnim|p|to explain|p=objašnjavati gov=A
+objašnjavati|objašnjavam|i|to be explaining|p=objasniti gov=A
+pokazati|pokažem|p|to show|p=pokazivati gov=A
+pokazivati|pokazujem|i|to be showing|p=pokazati gov=A pp=-
+obećati|obećam|p|to promise|p=obećavati gov=A
+obećavati|obećavam|i|to be promising|p=obećati gov=A pp=-
+probati|probam|b|to try, taste|gov=A pp=-
+pokušati|pokušam|p|to try, attempt|p=pokušavati gov=A
+pokušavati|pokušavam|i|to be trying|p=pokušati gov=A pp=-
+uspeti|uspem|p|to succeed|p=uspevati p3=uspeju imp=- pp=- hr=uspjeti
+uspevati|uspevam|i|to be succeeding|p=uspeti pp=-
+dozvoliti|dozvolim|p|to allow|p=dozvoljavati gov=A hr=dopustiti
+dozvoljavati|dozvoljavam|i|to be allowing|p=dozvoliti gov=A pp=-
+zabraniti|zabranim|p|to forbid|p=zabranjivati gov=A
+zabranjivati|zabranjujem|i|to be forbidding|p=zabraniti gov=A pp=-
+moliti|molim|i|to ask, beg|p=zamoliti gov=A pp=-
+zamoliti|zamolim|p|to ask (a favour)|p=moliti gov=A pp=zamoljen
+zahvaliti|zahvalim|p|to thank|p=zahvaljivati gov=D pp=-
+zahvaljivati|zahvaljujem|i|to be thanking|p=zahvaliti gov=D pp=-
+izviniti|izvinim|p|to excuse; (se) apologise|p=izvinjavati pp=- hr=ispričati se
+izvinjavati|izvinjavam|i|to excuse; (se) apologise|p=izviniti pp=-
+pozdraviti|pozdravim|p|to greet|p=pozdravljati gov=A
+pozdravljati|pozdravljam|i|to be greeting|p=pozdraviti gov=A pp=-
+čestitati|čestitam|b|to congratulate|gov=D pp=-
+slaviti|slavim|i|to celebrate|p=proslaviti gov=A
+proslaviti|proslavim|p|to celebrate (once)|p=slaviti gov=A
+oženiti|oženim|p|to marry (of a man) (se)|p=ženiti gov=A
+ženiti|ženim|i|to be getting married (man) (se)|p=oženiti gov=A pp=-
+udati|udam|p|to marry (of a woman) (se)|p=udavati gov=A p3=udaju pp=udat aor=udad
+udavati|udajem|i|to be getting married (woman) (se)|p=udati gov=A pp=-
+venčati|venčam|p|to marry (perform the ceremony); (se) wed|p=venčavati gov=A hr=vjenčati
+venčavati|venčavam|i|to be marrying|p=venčati gov=A pp=-
+pasti|padnem|p|to fall|p=padati lm=pao ls=pal pp=- aor=pad
+padati|padam|i|to be falling|p=pasti pp=-
+desiti|desim|p|to happen (se)|p=dešavati se pp=- hr=dogoditi se
+dešavati|dešavam|i|to be happening (se)|p=desiti se pp=-
+dogoditi|dogodim|p|to happen (se)|p=događati se pp=-
+događati|događam|i|to be happening (se)|p=dogoditi se pp=-
+postati|postanem|p|to become|p=postajati gov=N pp=- aor=postad
+postajati|postajem|i|to be becoming|p=postati gov=N pp=-
+postojati|postojim|i|to exist|p3=postoje pp=- imp=-
+izgledati|izgledam|i|to look, seem|pp=-
+pripadati|pripadam|i|to belong|gov=D pp=-
+zavisiti|zavisim|i|to depend|pp=- hr=ovisiti
+značiti|značim|i|to mean|pp=- gov=A imp=-
+trajati|trajem|i|to last|p=potrajati pp=- imp=traj
+potrajati|potrajem|p|to last a while|p=trajati pp=-
+funkcionisati|funkcionišem|b|to function|pp=- hr=funkcionirati
+organizovati|organizujem|b|to organise|gov=A hr=organizirati
+telefonirati|telefoniram|b|to phone|pp=-
+parkirati|parkiram|b|to park|gov=A
+rezervisati|rezervišem|b|to reserve|gov=A hr=rezervirati
+studirati|studiram|i|to study (at university)|gov=A pp=-
+polagati|polažem|i|to be sitting (an exam)|p=položiti gov=A pp=-
+položiti|položim|p|to pass (an exam)|p=polagati gov=A
+prijaviti|prijavim|p|to report; (se) apply|p=prijavljivati gov=A
+prijavljivati|prijavljujem|i|to be reporting; (se) apply|p=prijaviti gov=A pp=-
+zaposliti|zaposlim|p|to employ; (se) get a job|p=zapošljavati gov=A
+zapošljavati|zapošljavam|i|to be hiring|p=zaposliti gov=A pp=-
+potpisati|potpišem|p|to sign|p=potpisivati gov=A
+potpisivati|potpisujem|i|to be signing|p=potpisati gov=A pp=-
+popuniti|popunim|p|to fill in|p=popunjavati gov=A
+popunjavati|popunjavam|i|to be filling in|p=popuniti gov=A pp=-
+predati|predam|p|to hand in|p=predavati gov=A p3=predaju pp=predat aor=predad
+predavati|predajem|i|to teach, lecture; hand in|p=predati gov=A pp=-
+izdati|izdam|p|to issue; betray|p=izdavati gov=A p3=izdaju pp=izdat aor=izdad
+izdavati|izdajem|i|to be issuing; rent out|p=izdati gov=A pp=-
+priložiti|priložim|p|to enclose, attach|p=prilagati gov=A
+prilagati|prilažem|i|to be enclosing|p=priložiti gov=A pp=-
+primiti|primim|p|to receive|p=primati gov=A
+primati|primam|i|to be receiving|p=primiti gov=A
+lečiti|lečim|i|to treat (medically)|p=izlečiti gov=A hr=liječiti
+izlečiti|izlečim|p|to cure|p=lečiti gov=A
+kašljati|kašljem|i|to cough|pp=-
+prehladiti|prehladim|p|to catch a cold (se)|se pp=prehlađen
+pregledati|pregledam|p|to examine|p=pregledati gov=A
+meriti|merim|i|to measure|p=izmeriti gov=A hr=mjeriti
+izmeriti|izmerim|p|to measure (once)|p=meriti gov=A
+pušiti|pušim|i|to smoke|p=popušiti gov=A
+popušiti|popušim|p|to smoke (one)|p=pušiti gov=A
+paziti|pazim|i|to be careful, watch|p=pripaziti gov=A pp=-
+pripaziti|pripazim|p|to keep an eye on|p=paziti pp=-
+brinuti|brinem|i|to worry (se)|p=zabrinuti pp=-
+zabrinuti|zabrinem|p|to worry; (se) become worried|p=brinuti gov=A
+čuvati|čuvam|i|to keep, look after|p=sačuvati gov=A
+sačuvati|sačuvam|p|to preserve, save|p=čuvati gov=A
+bacati|bacam|i|to be throwing|p=baciti gov=A
+baciti|bacim|p|to throw|p=bacati gov=A
+hvatati|hvatam|i|to be catching|p=uhvatiti gov=A pp=-
+uhvatiti|uhvatim|p|to catch|p=hvatati gov=A
+dirati|diram|i|to touch|p=dirnuti gov=A
+dirnuti|dirnem|p|to touch (once)|p=dirati gov=A
+upaliti|upalim|p|to turn on, light|p=paliti gov=A
+paliti|palim|i|to be lighting|p=upaliti gov=A
+ugasiti|ugasim|p|to turn off|p=gasiti gov=A
+gasiti|gasim|i|to be turning off|p=ugasiti gov=A
+spremiti|spremim|p|to get ready, prepare|p=spremati gov=A
+spremati|spremam|i|to be preparing|p=spremiti gov=A
+očekivati|očekujem|i|to expect|gov=A
+planirati|planiram|i|to plan|gov=A
+koristiti|koristim|i|to use|p=iskoristiti gov=A
+iskoristiti|iskoristim|p|to make use of|p=koristiti gov=A
+deliti|delim|i|to share, divide|p=podeliti gov=A hr=dijeliti
+podeliti|podelim|p|to share, divide|p=deliti gov=A hr=podijeliti
+brojati|brojim|i|to count|p=izbrojati gov=A p3=broje imp=broj
+izbrojati|izbrojim|p|to count up|p=brojati gov=A p3=izbroje imp=izbroj
+vikati|vičem|i|to shout|p=viknuti pp=-
+viknuti|viknem|p|to shout (once)|p=vikati pp=-
+šaliti|šalim|i|to joke (se)|p=našaliti se pp=-
+našaliti|našalim|p|to make a joke (se)|p=šaliti se pp=-
+psovati|psujem|i|to swear|p=opsovati gov=A
+opsovati|opsujem|p|to swear (once)|p=psovati gov=A
+svađati|svađam|i|to quarrel (se)|p=posvađati se pp=-
+posvađati|posvađam|p|to have a quarrel (se)|p=svađati se
+pomiriti|pomirim|p|to reconcile (se)|p=miriti gov=A
+miriti|mirim|i|to be reconciling|p=pomiriti pp=-
+slagati#2|slažem|i|to agree (se)|p=složiti se pp=-
+složiti|složim|p|to put in order; (se) agree|p=slagati gov=A
+lagati|lažem|i|to lie|p=slagati pp=- imp=laži
+slagati|slažem|p|to tell a lie|p=lagati pp=-
+tvrditi|tvrdim|i|to claim|gov=A pp=tvrđen
+dokazati|dokažem|p|to prove|p=dokazivati gov=A
+dokazivati|dokazujem|i|to be proving|p=dokazati gov=A pp=-
+smatrati|smatram|i|to consider, hold|gov=A
+uticati|utičem|b|to influence|pp=- hr=utjecati
+istraživati|istražujem|i|to research|p=istražiti gov=A
+istražiti|istražim|p|to investigate|p=istraživati gov=A
+zaključiti|zaključim|p|to conclude|p=zaključivati gov=A
+zaključivati|zaključujem|i|to be concluding|p=zaključiti gov=A pp=-
+objaviti|objavim|p|to publish, announce|p=objavljivati gov=A
+objavljivati|objavljujem|i|to be publishing|p=objaviti gov=A pp=-
+izjaviti|izjavim|p|to state|p=izjavljivati gov=A
+izjavljivati|izjavljujem|i|to be stating|p=izjaviti gov=A pp=-
+prevesti|prevedem|p|to translate|p=prevoditi gov=A lm=preveo ls=prevel pp=preveden aor=preved
+prevoditi|prevodim|i|to be translating|p=prevesti gov=A pp=-
+voditi|vodim|i|to lead, take|p=odvesti#2 gov=A pp=vođen
+odvesti#2|odvedem|p|to take (a person)|p=voditi gov=A lm=odveo ls=odvel pp=odveden aor=odved
+uvesti|uvedem|p|to bring in, introduce|p=uvoditi gov=A lm=uveo ls=uvel pp=uveden aor=uved
+uvoditi|uvodim|i|to be introducing|p=uvesti gov=A pp=-
+seliti|selim|i|to move (house) (se)|p=preseliti gov=A pp=-
+preseliti|preselim|p|to move (house) (se)|p=seliti gov=A
+doseliti|doselim|p|to move here, immigrate (se)|se
+stanovati|stanujem|i|to reside|pp=-
+osnovati|osnujem|p|to found|p=osnivati gov=A
+osnivati|osnivam|i|to be founding|p=osnovati gov=A pp=-
+nazvati|nazovem|p|to call, name|p=nazivati gov=A
+nazivati|nazivam|i|to be calling|p=nazvati gov=A
+zameniti|zamenim|p|to replace, mix up|p=zamenjivati gov=A hr=zamijeniti
+zamenjivati|zamenjujem|i|to be replacing|p=zameniti gov=A pp=-
+obući|obučem|p|to put on (clothes)|p=oblačiti gov=A lm=obukao ls=obukl p3=obuku imp=obuci pp=obučen aor=obuk,obuče
+oblačiti|oblačim|i|to be putting on; (se) get dressed|p=obući gov=A pp=-
+skinuti|skinem|p|to take off|p=skidati gov=A
+skidati|skidam|i|to be taking off|p=skinuti gov=A pp=-
+prekinuti|prekinem|p|to interrupt|p=prekidati gov=A
+prekidati|prekidam|i|to be interrupting|p=prekinuti gov=A pp=-
+okrenuti|okrenem|p|to turn; dial|p=okretati gov=A
+okretati|okrećem|i|to be turning|p=okrenuti gov=A pp=-
+skrenuti|skrenem|p|to turn (a corner)|p=skretati pp=-
+skretati|skrećem|i|to be turning|p=skrenuti pp=-
+sanjati|sanjam|i|to dream|gov=A pp=-
+grliti|grlim|i|to hug|p=zagrliti gov=A pp=-
+zagrliti|zagrlim|p|to hug|p=grliti gov=A
+ljubiti|ljubim|i|to kiss|p=poljubiti gov=A
+poljubiti|poljubim|p|to kiss (once)|p=ljubiti gov=A
+nedostajati|nedostajem|i|to be missed, be lacking|gov=D pp=- imp=-
+faliti|falim|i|to be missing, be missed (everyday)|gov=D pp=-
+smetati|smetam|i|to bother|gov=D pp=-
+prijati|prijam|i|to feel good, agree with|gov=D pp=-
+dopadati|dopadam|i|to appeal (se)|p=dopasti gov=D se pp=-
+dopasti|dopadnem|p|to appeal (se)|p=dopadati gov=D se lm=dopao ls=dopal pp=- aor=dopad
+služiti|služim|i|to serve|p=poslužiti gov=A pp=-
+poslužiti|poslužim|p|to serve|p=služiti gov=A
+naručiti|naručim|p|to order|p=naručivati gov=A
+naručivati|naručujem|i|to be ordering|p=naručiti gov=A pp=-
+preporučiti|preporučim|p|to recommend|p=preporučivati gov=A
+preporučivati|preporučujem|i|to be recommending|p=preporučiti gov=A pp=-
+kasniti|kasnim|i|to be late|p=zakasniti pp=-
+zakasniti|zakasnim|p|to be late (once)|p=kasniti pp=-
+žuriti|žurim|i|to hurry|p=požuriti pp=-
+požuriti|požurim|p|to hurry up|p=žuriti pp=-
+kucati|kucam|i|to knock; type|p=pokucati gov=A
+pokucati|pokucam|p|to knock (once)|p=kucati pp=-
+zvoniti|zvonim|i|to ring|p=zazvoniti pp=-
+zazvoniti|zazvonim|p|to ring (start)|p=zvoniti pp=-
+nestati|nestanem|p|to disappear, run out|p=nestajati pp=- aor=nestad
+nestajati|nestajem|i|to be disappearing|p=nestati pp=-
+pojaviti|pojavim|p|to appear (se)|p=pojavljivati se pp=-
+pojavljivati|pojavljujem|i|to be appearing (se)|p=pojaviti se pp=-
+sumnjati|sumnjam|i|to doubt|pp=-
+vredeti|vredim|i|to be worth|pp=- hr=vrijediti
+pobediti|pobedim|p|to win, defeat|p=pobeđivati gov=A hr=pobijediti
+pobeđivati|pobeđujem|i|to be winning|p=pobediti gov=A pp=-
+navijati|navijam|i|to support (a team)|pp=-
+napustiti|napustim|p|to abandon, leave|p=napuštati gov=A
+napuštati|napuštam|i|to be leaving|p=napustiti gov=A pp=-
+pustiti|pustim|p|to let, let go|p=puštati gov=A
+puštati|puštam|i|to be letting|p=pustiti gov=A pp=-
+odustati|odustanem|p|to give up|p=odustajati pp=- aor=odustad
+odustajati|odustajem|i|to be giving up|p=odustati pp=-
+sadržati|sadržim|i|to contain|gov=A pp=- p3=sadrže
+prihvatiti|prihvatim|p|to accept|p=prihvatati gov=A
+prihvatati|prihvatam|i|to be accepting|p=prihvatiti gov=A pp=-
+odbiti|odbijem|p|to refuse|p=odbijati gov=A pp=odbijen
+odbijati|odbijam|i|to be refusing|p=odbiti gov=A pp=-
+ispraviti|ispravim|p|to correct|p=ispravljati gov=A
+ispravljati|ispravljam|i|to be correcting|p=ispraviti gov=A
+ponoviti|ponovim|p|to repeat|p=ponavljati gov=A
+ponavljati|ponavljam|i|to be repeating|p=ponoviti gov=A pp=-
+vežbati|vežbam|i|to practise|gov=A hr=vježbati
+sklopiti|sklopim|p|to put together|gov=A
+omogućiti|omogućim|p|to enable|p=omogućavati gov=A
+omogućavati|omogućavam|i|to be enabling|p=omogućiti gov=A pp=-
+dostaviti|dostavim|p|to deliver, submit|p=dostavljati gov=A
+dostavljati|dostavljam|i|to be delivering|p=dostaviti gov=A pp=-
+obratiti|obratim|p|to address, turn to (se)|p=obraćati gov=D se pp=-
+obraćati|obraćam|i|to be addressing (se)|p=obratiti gov=D se pp=-
+pozajmiti|pozajmim|p|to borrow, lend|p=pozajmljivati gov=A
+pozajmljivati|pozajmljujem|i|to be borrowing|p=pozajmiti gov=A pp=-
+krstiti|krstim|b|to baptise|gov=A pp=kršten
+seći|sečem|i|to cut|p=iseći gov=A lm=sekao ls=sekl p3=seku imp=seci pp=sečen aor=sek,seče hr=sjeći
+iseći|isečem|p|to cut up|p=seći gov=A lm=isekao ls=isekl p3=iseku imp=iseci pp=isečen aor=isek,iseče
+lomiti|lomim|i|to break|p=slomiti gov=A
+slomiti|slomim|p|to break (once)|p=lomiti gov=A
+sipati|sipam|b|to pour|gov=A
+dodati|dodam|p|to add, pass|p=dodavati gov=A p3=dodaju pp=dodat aor=dodad
+dodavati|dodajem|i|to be adding|p=dodati gov=A pp=-
+mešati|mešam|i|to mix|p=pomešati gov=A hr=miješati
+pomešati|pomešam|p|to mix up|p=mešati gov=A
+duvati|duvam|i|to blow|pp=-
+sijati|sijam|i|to shine|pp=-
+grejati|grejem|i|to heat, warm|gov=A
+smrzavati|smrzavam|i|to be freezing (se)|p=smrznuti se pp=-
+smrznuti|smrznem|p|to freeze (se)|p=smrzavati se
+sahraniti|sahranim|p|to bury|gov=A
+poštovati|poštujem|i|to respect|gov=A
+zanimati|zanimam|i|to interest|gov=A pp=-
+dosađivati|dosađujem|i|to bore, bother; (se) be bored|gov=D pp=-
+uživati|uživam|i|to enjoy|pp=-
+postaviti|postavim|p|to set, place|p=postavljati gov=A
+postavljati|postavljam|i|to be setting|p=postaviti gov=A
+obezbediti|obezbedim|p|to provide, secure|gov=A
+ignorisati|ignorišem|b|to ignore|gov=A hr=ignorirati
+analizirati|analiziram|b|to analyse|gov=A
+opisati|opišem|p|to describe|p=opisivati gov=A
+opisivati|opisujem|i|to be describing|p=opisati gov=A pp=-
+zakazati|zakažem|p|to schedule, book|p=zakazivati gov=A
+zakazivati|zakazujem|i|to be scheduling|p=zakazati gov=A pp=-
+otkazati|otkažem|p|to cancel|p=otkazivati gov=A
+otkazivati|otkazujem|i|to be cancelling|p=otkazati gov=A pp=-
+pomeriti|pomerim|p|to move, postpone|p=pomerati gov=A hr=pomjeriti
+pomerati|pomeram|i|to be moving|p=pomeriti gov=A pp=-
+vaditi|vadim|i|to take out|p=izvaditi gov=A pp=-
+izvaditi|izvadim|p|to take out|p=vaditi gov=A
+prepisati|prepišem|p|to prescribe; copy|p=prepisivati gov=A
+prepisivati|prepisujem|i|to be prescribing|p=prepisati gov=A pp=-
+snimiti|snimim|p|to film, record|p=snimati gov=A
+snimati|snimam|i|to be filming|p=snimiti gov=A
+glumiti|glumim|i|to act|gov=A
+preterivati|preterujem|i|to exaggerate|p=preterati pp=- hr=pretjerivati
+preterati|preteram|p|to overdo|p=preterivati pp=-
+teći|tečem|i|to flow|p3=teku lm=tekao ls=tekl imp=teci pp=- aor=tek,teče
+strpeti|strpim|p|to be patient (se)|se pp=-
+trpeti|trpim|i|to endure|gov=A pp=- hr=trpjeti
+nasmešiti|nasmešim|p|to smile (se)|se pp=- hr=nasmiješiti
+ćutati|ćutim|i|to be silent|p=zaćutati pp=- imp=ćuti hr=šutjeti
+zaćutati|zaćutim|p|to fall silent|p=ćutati pp=-
+izmisliti|izmislim|p|to make up, invent|p=izmišljati gov=A pp=izmišljen
+izmišljati|izmišljam|i|to be making up|p=izmisliti gov=A pp=-
+potvrditi|potvrdim|p|to confirm|p=potvrđivati gov=A
+potvrđivati|potvrđujem|i|to be confirming|p=potvrditi gov=A pp=-
+obnoviti|obnovim|p|to renew, revise|p=obnavljati gov=A
+obnavljati|obnavljam|i|to be renewing|p=obnoviti gov=A pp=-
+stvoriti|stvorim|p|to create|p=stvarati gov=A
+stvarati|stvaram|i|to be creating|p=stvoriti gov=A
+oprostiti|oprostim|p|to forgive|p=opraštati gov=A pp=oprošten
+opraštati|opraštam|i|to be forgiving|p=oprostiti gov=A pp=-
+odlikovati|odlikujem|b|to distinguish|gov=A
+grešiti|grešim|i|to make mistakes|p=pogrešiti pp=- hr=griješiti
+pogrešiti|pogrešim|p|to make a mistake|p=grešiti pp=-
+gladovati|gladujem|i|to go hungry|pp=-
+kloniti|klonim|i|to shun (se)|gov=G se pp=-
+lupiti|lupim|p|to bang|p=lupati
+lupati|lupam|i|to bang; talk nonsense|p=lupiti pp=-
+kapirati|kapiram|i|to get it (slang)|gov=A pp=-
+skapirati|skapiram|p|to get it (slang)|p=kapirati gov=A pp=-
+smarati|smaram|i|to bore, bug (slang)|p=smoriti gov=A pp=-
+smoriti|smorim|p|to bore (slang)|p=smarati gov=A
+blejati|blejim|i|to hang out, do nothing (slang)|pp=- p3=bleje imp=blej
+cimati|cimam|i|to pester, call up (slang)|p=cimnuti gov=A pp=-
+cimnuti|cimnem|p|to give a buzz (slang)|p=cimati gov=A pp=-
+provaliti|provalim|p|to figure out (slang); break in|gov=A
+zezati|zezam|i|to kid, tease (slang); (se) kid around|gov=A pp=-
+odraditi|odradim|p|to get done|gov=A
+nadživeti|nadživim|p|to outlive|gov=A pp=- hr=nadživjeti
+jebati|jebem|i|to fuck (vulgar)|gov=A
+držati|držim|i|to hold|p=održati gov=A
+održati|održim|p|to maintain; to hold (an event)|p=držati gov=A
+pominjati|pominjem|i|to mention|p=pomenuti gov=A pp=-
+pomenuti|pomenem|p|to mention|p=pominjati gov=A
+brisati|brišem|i|to wipe|p=obrisati gov=A
+obrisati|obrišem|p|to wipe (clean)|p=brisati gov=A
+razgovarati|razgovaram|i|to talk, converse|p=porazgovarati pp=-
+porazgovarati|porazgovaram|p|to have a talk|p=razgovarati pp=-
+lajati|lajem|i|to bark|pp=-
+stideti|stidim|i|to be ashamed (se)|gov=G se pp=- hr=stidjeti
+dovesti|dovedem|p|to bring (a person)|p=dovoditi gov=A lm=doveo ls=dovel pp=doveden aor=doved
+dovoditi|dovodim|i|to be bringing (a person)|p=dovesti gov=A pp=-
+skupiti|skupim|p|to collect, gather|p=skupljati gov=A
+skupljati|skupljam|i|to be collecting|p=skupiti gov=A pp=-
+kajati|kajem|i|to be sorry, repent (se)|se pp=-
+zaljubiti|zaljubim|p|to fall in love (se)|p=zaljubljivati se
+zaljubljivati|zaljubljujem|i|to be falling in love (se)|p=zaljubiti se pp=-
+naplaćivati|naplaćujem|i|to charge (for)|p=naplatiti gov=A
+naplatiti|naplatim|p|to charge, collect payment|p=naplaćivati gov=A
+dugovati|dugujem|i|to owe|gov=A pp=-
+plivati|plivam|i|to swim|pp=-
+nuditi|nudim|i|to be offering|p=ponuditi gov=A
+zadržati|zadržim|p|to keep, hold back|p=zadržavati gov=A
+zadržavati|zadržavam|i|to be keeping|p=zadržati gov=A pp=-
+zastati|zastanem|p|to pause, stop for a moment|pp=-
+pobeći|pobegnem|p|to run away|p=bežati lm=pobegao ls=pobegl pp=-
+odseliti|odselim|p|to move away (se)|
+primetiti|primetim|p|to notice|p=primećivati gov=A
+primećivati|primećujem|i|to be noticing|p=primetiti gov=A pp=-
+birati|biram|i|to choose|p=izabrati gov=A
+naterati|nateram|p|to force, get (someone) to|p=terati gov=A
+manipulisati|manipulišem|i|to manipulate|gov=I pp=-
+ujedati|ujedam|i|to bite|p=ujesti gov=A pp=-
+ujesti|ujedem|p|to bite|p=ujedati gov=A lm=ujeo ls=ujel
+povesti|povedem|p|to take along (a person)|p=voditi gov=A lm=poveo ls=povel
+spakovati|spakujem|p|to pack|p=pakovati gov=A
+zaslužiti|zaslužim|p|to earn, deserve|p=zasluživati gov=A
+brati|berem|i|to pick (fruit)|p=ubrati gov=A
+sleteti|sletim|p|to land|p=sletati pp=-
+popeti|popnem|p|to climb (se)|p=penjati se lm=popeo ls=popel
+ugledati|ugledam|p|to catch sight of|gov=A pp=-
+shvatiti|shvatim|p|to realise, grasp|p=shvatati gov=A
+shvatati|shvatam|i|to be grasping|p=shvatiti gov=A pp=-
+pokriti|pokrijem|p|to cover|p=pokrivati gov=A
+zamišljati|zamišljam|i|to imagine|p=zamisliti gov=A pp=-
+zamisliti|zamislim|p|to imagine|p=zamišljati gov=A
+kriviti|krivim|i|to blame|gov=A pp=-
+pomeriti|pomerim|p|to move, postpone|p=pomerati gov=A
+podneti|podnesem|p|to submit; to bear|p=podnositi gov=A lm=podneo ls=podnel pp=podnet
+podnositi|podnosim|i|to submit; to bear|p=podneti gov=A pp=-
+mučiti|mučim|i|to trouble, torment|gov=A
+kriti|krijem|i|to hide|p=sakriti gov=A
+udahnuti|udahnem|p|to breathe in|p=udisati
+disati|dišem|i|to breathe|pp=-
+hraniti|hranim|i|to feed|p=nahraniti gov=A

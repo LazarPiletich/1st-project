@@ -1,0 +1,675 @@
+@ 9|cyrillic-1|A1|Ćirilica, prvi deo|Cyrillic, first 15 letters
+can|I can read signs built from the first fifteen Cyrillic letters.
+field|natpisi u gradu
+words|ćirilica slovo azbuka mama tata kafa most voda pekara ulica
+dia|cyr|a e j k m o t|b g d z i l n v
+card|Seven letters for free|*A, E, J, K, M, O, T* look the same and sound the same in both scripts. You can already read МАМА, ТАТА, КАФА minus one letter, and АТОМ. You learned this as a child; this is a wake-up call, not a new subject.
+ex|Mama i tata su kod kuće.|Mom and Dad are at home.
+card|The false friends|Some letters lie to an English eye: *в* is V, *н* is N, *р* is R, *с* is S, *у* is U, *х* is H. Read them slowly for two days and they stop lying.
+dia|cyrtrap|v n r s u h
+ex|Voda je hladna.|The water is cold.
+ex|Most je star.|The bridge is old.
+text|Kutija|The box
+>|Baka ima staru kutiju.|Grandma has an old box.
+>|Kutija je mala i crna.|The box is small and black.
+>|Ujak Zoran ima mnogo ključeva.|Uncle Zoran has many keys.
+>|Prvi ključ nije dobar. Drugi ključ nije dobar.|The first key is no good. The second key is no good.
+>|Na kutiji su slova. To je ćirilica.|There are letters on the box. It is Cyrillic.
+>Milica|Vuče, znaš li ćirilicu?|Vuk, do you know Cyrillic?
+>Vuk|Malo. Znam slova iz škole.|A little. I know the letters from school.
+>Milica|Dobro. Čitaj!|Good. Read!
+q|Šta je na kutiji?|What is on the box?|Slova.|Slika.|Ključ.
+t|1|The bridge is old.|Most je star. / Star je most.
+t|1|Do you know Cyrillic? (to a friend)|Znaš li ćirilicu? / Da li znaš ćirilicu? / Znaš li ti ćirilicu?
+t|2|Mom and Dad are at home.|Mama i tata su kod kuće. / Kod kuće su mama i tata.
+t|2|I know the letters, but I read slowly.|Znam slova, ali čitam sporo. / Znam slova, ali sporo čitam. / Znam slova, ali čitam polako.
+t|1|The box is small and black.|Kutija je mala i crna. / Kutija je crna i mala.
+t|2|The bakery is near the bridge.|Pekara je blizu mosta. / Pekara je pored mosta. / Blizu mosta je pekara.
+write|Write your name, your city and three foods you love, by hand, in Cyrillic.
+speak|Switch the app to Cyrillic and read this week's text aloud.|Mama i tata su kod kuće. Voda je hladna.|Mom and Dad are at home. The water is cold.
+life|Set the script switch to Cyrillic for one full day.
+gen|cyr
+
+@ 10|cyrillic-2|A1|Ćirilica, drugi deo|Cyrillic, the other 15 letters
+can|I can read all thirty letters, in print, italics and handwriting.
+field|pisma
+words|pismo učitelj ljubav prijatelj konj džep noć čovek život šuma
+dia|cyr|p r s u f h c|č ć š ž đ dž lj nj
+card|One symbol for lj, nj, dž|Cyrillic beats Latin here. *Lj, nj* and *dž* are two letters in Latin and one in Cyrillic: љ, њ, џ. Vuk Karadžić made it so: write as you speak, read as it is written.
+ex|Ljubav nije laka.|Love is not easy.
+ex|Konj je u šumi.|The horse is in the forest.
+card|Handwriting changes shape|In italics and handwriting, five letters disguise themselves: *б, г, д, п, т*. The Serbian *п* looks like a *u* with a line on top, and *т* like an upside-down one. Street signs use print. Grandma's letters do not.
+dia|cyrhand|b g d p t
+ex|Ovo je dedino pismo.|This is Grandpa's letter.
+text|Dedina slova|Grandpa's letters
+>|Vuk polako čita slova na kutiji.|Vuk slowly reads the letters on the box.
+>Vuk|Bako, ovde piše tvoje ime!|Grandma, your name is written here!
+>Baka|Šta piše, sine?|What does it say, dear?
+>Vuk|Piše: „Radmila, ključ je iza učitelja.“|It says: "Radmila, the key is behind the teacher."
+>|Baka ćuti. Onda gleda sliku na zidu.|Grandma is silent. Then she looks at the picture on the wall.
+>Baka|Učitelj... To je moj Dušan!|The teacher... That's my Dušan!
+>|Vuk uzima sliku. Iza slike je mali ključ.|Vuk takes the picture. Behind the picture is a small key.
+q|Gde je ključ?|Where is the key?|Iza slike.|U džepu.|U šumi.
+t|1|Love is not easy.|Ljubav nije laka. / Nije ljubav laka. / Nije laka ljubav.
+t|2|The key is behind the picture.|Ključ je iza slike. / Iza slike je ključ.
+t|1|This is a letter. (mail)|Ovo je pismo. / To je pismo.
+t|2|What does it say here?|Šta piše ovde? / Šta ovde piše? / Šta tu piše? / Šta piše tu?|Serbian says what the paper *writes*: *piše*.
+t|2|Grandma is silent and looks at the picture.|Baka ćuti i gleda sliku.
+t|2|The man is in the forest.|Čovek je u šumi. / U šumi je čovek.
+write|Write a three-line note in Cyrillic to your grandparents, real or imagined.
+speak|Read this note aloud as if you had just found it.|Radmila, ključ je iza učitelja.|Radmila, the key is behind the teacher.
+life|Find one Cyrillic sign, label or headline online and read it out loud.
+gen|cyr
+
+@ 11|present-am|A1|Sadašnje vreme: -am|Present tense: -am verbs
+can|I can say what I do every day with the most common verb type.
+field|dan u gradu
+words|gledati čitati imati znati slušati kuvati čekati šetati pevati igrati
+dia|ladder|gled:ja -am|ti -aš|on -a|mi -amo|vi -ate|oni -aju
+card|The -am ladder|*Gledati*: *gledam, gledaš, gleda, gledamo, gledate, gledaju*. The ending already says who, so skip the pronoun unless you mean "I, not him": *Čitam*, not *Ja čitam*.
+ex|Čekam autobus.|I am waiting for the bus.
+ex|Oni slušaju muziku.|They are listening to music.
+card|One present for two English ones|*Čitam* covers "I read" and "I am reading". There is no "am" in front. *Ja sam čitam* is the classic heritage slip: *sam* belongs to the past tense, never to the present.
+ex|Šta gledaš?|What are you watching?
+text|Subota u Beogradu|Saturday in Belgrade
+>|Subota je. Baka kuva ručak i peva.|It is Saturday. Grandma is cooking lunch and singing.
+>|Vuk i Milica šetaju po gradu.|Vuk and Milica are walking around the city.
+>|Ljudi čekaju autobus, deca igraju fudbal.|People are waiting for the bus, children are playing football.
+>Milica|Šta gledaš, Vuče?|What are you looking at, Vuk?
+>Vuk|Gledam Beograd. Sve je isto, a sve je drugačije.|I'm looking at Belgrade. Everything is the same, and everything is different.
+>Milica|Poznaješ li ovu ulicu?|Do you know this street?
+>Vuk|Znam je! Ovde stanuje moj drug Stefan!|I know it! My friend Stefan lives here!
+>Milica|Stefan? On sada ima bradu i dvoje dece!|Stefan? He has a beard now, and two children!
+q|Šta radi baka?|What is Grandma doing?|Kuva i peva.|Čita i ćuti.|Šeta po gradu.
+t|1|I am waiting for the bus.|Čekam autobus. / Ja čekam autobus.
+t|1|What are you watching? (to a friend)|Šta gledaš? / Šta ti gledaš?
+t|1|They are listening to music.|Slušaju muziku. / Oni slušaju muziku.
+t|2|Grandma cooks every day.|Baka kuva svaki dan. / Baka svaki dan kuva. / Baka kuva svakog dana.
+t|2|We don't have a car.|Nemamo auto. / Nemamo kola. / Mi nemamo auto. / Mi nemamo kola.
+t|2|I read a lot, but slowly.|Čitam mnogo, ali sporo. / Čitam puno, ali sporo. / Mnogo čitam, ali sporo. / Puno čitam, ali sporo.
+t|2|Do you know that song? (to a friend)|Znaš li tu pesmu? / Da li znaš tu pesmu? / Znaš tu pesmu?
+write|Describe your Saturday in six sentences. Use six different -am verbs.
+speak|Narrate what you are doing for thirty seconds, live, out loud.|Sedim i slušam muziku. Gledam telefon. Čekam ručak.|I'm sitting and listening to music. I'm looking at my phone. I'm waiting for lunch.
+life|Call home and report what everyone is doing right now, in the present tense.
+gen|pres-am
+
+@ 12|present-im|A1|Sadašnje vreme: -im; hteti|Present tense: -im verbs, and hteti
+can|I can talk about work and say what I want.
+field|posao i želje
+words|raditi govoriti učiti voleti misliti hteti misao posao jezik firma
+dia|ladder|rad:ja -im|ti -iš|on -i|mi -imo|vi -ite|oni -e
+card|The -im ladder|*Raditi*: *radim, radiš, radi, radimo, radite, rade*. Watch the last rung. *Oni rade*, not "oni radu". The *-am* verbs have *-aju* there and the *-im* verbs have a bare *-e*.
+ex|Oni govore srpski.|They speak Serbian.
+ex|Radim od kuće.|I work from home.
+card|Hteti: to want|*Hoću, hoćeš, hoće, hoćemo, hoćete, hoće.* Negative in one word: *neću*. *Hoću* is blunt, the way a child wants something. In a shop or with elders say *želim* or *hteo bih*.
+dia|scale|hoću:direct|želim:polite|hteo bih:very polite
+ex|Hoću kafu.|I want coffee.
+ex|Neću da idem.|I don't want to go.
+text|Jelena|Jelena
+>Milica|Vuče, ovo je Jelena. Radimo zajedno.|Vuk, this is Jelena. We work together.
+>Jelena|Drago mi je. Ti si iz Amerike?|Nice to meet you. You're from America?
+>Vuk|Iz Čikaga. Ali učim srpski.|From Chicago. But I'm studying Serbian.
+>Jelena|Pa ti već govoriš srpski!|But you already speak Serbian!
+>Vuk|Govorim, ali grešim. Mislim na engleskom.|I do, but I make mistakes. I think in English.
+>Jelena|Svi greše. Ko ne govori, taj ne greši.|Everyone makes mistakes. Whoever doesn't speak makes none.
+>Vuk|Hoćeš li kafu?|Do you want a coffee?
+>Jelena|Hoću. A hoćeš li ti da vežbaš padeže?|I do. And do you want to practise cases?
+q|Odakle je Vuk?|Where is Vuk from?|Iz Čikaga.|Iz Beograda.|Iz Zagreba.
+t|1|I work from home.|Radim od kuće. / Radim kod kuće. / Ja radim od kuće.
+t|1|They speak Serbian.|Govore srpski. / Oni govore srpski. / Pričaju srpski. / Oni pričaju srpski.
+t|2|Do you want a coffee? (to a friend)|Hoćeš li kafu? / Hoćeš kafu? / Da li hoćeš kafu? / Želiš li kafu?
+t|1|I love my job.|Volim svoj posao. / Volim moj posao.|*Svoj* is the better choice when the owner is the subject. Lesson 26 explains it.
+t|2|What are they doing?|Šta rade? / Šta oni rade?
+t|2|I don't want to work today.|Neću da radim danas. / Danas neću da radim. / Ne želim da radim danas.
+t|2|We are learning, but we make mistakes.|Učimo, ali grešimo. / Mi učimo, ali grešimo.
+write|What do you do, what do you want, what do you refuse to do? Six sentences with radim, hoću and neću.
+speak|Explain your job to someone's grandmother in four sentences.|Radim u maloj firmi. Pravim programe. Radim mnogo, ali volim svoj posao.|I work in a small company. I make programs. I work a lot, but I love my job.
+life|Order something today and catch yourself choosing between hoću and želim.
+gen|pres-im hteti
+
+@ 13|present-em|A1|Sadašnje vreme: -em|Present tense: -em verbs
+can|I can use the verbs whose stem changes: pisati, piti, ići, zvati.
+field|navike
+words|pisati piti jesti ići zvati kupovati putovati razumeti čuti moći
+dia|ladder|piš:ja -em|ti -eš|on -e|mi -emo|vi -ete|oni -u
+card|The stem shifts|*Pisati* becomes *pišem*, *zvati* becomes *zovem*, *piti* becomes *pijem*. Learn the "I" form with each verb and the rest follows. The last rung is *-u*: *pišu, zovu, piju, idu*.
+ex|Pijem kafu bez šećera.|I drink coffee without sugar.
+ex|Kako se zoveš?|What is your name?
+card|The -ujem family|Verbs in *-ovati* and *-ivati* swap to *-ujem*: *kupovati, kupujem*; *putovati, putujem*. And one rebel: *moći* is *mogu, možeš, može, možemo, možete, mogu*.
+dia|cols|infinitive:kupovati;putovati;verovati|I:kupujem;putujem;verujem|they:kupuju;putuju;veruju
+ex|Putujemo svake godine.|We travel every year.
+text|Kutija je otvorena|The box is open
+>|Vuk uzima mali ključ i otvara kutiju.|Vuk takes the small key and opens the box.
+>|Baka pije kafu i ne govori ništa.|Grandma drinks her coffee and says nothing.
+>|U kutiji su pisma i jedan veliki, stari ključ.|In the box there are letters and one big old key.
+>Vuk|Deda lepo piše! Ali ne razumem sve.|Grandpa writes beautifully! But I don't understand everything.
+>Baka|Čitaj polako, sine.|Read slowly, dear.
+>Vuk|„Draga Radmila, pišem ti iz škole...“|"Dear Radmila, I'm writing to you from the school..."
+>Vuk|Bako, iz koje škole?|Grandma, from which school?
+>Baka|Ne mogu sada. Idem u kuhinju.|I can't right now. I'm going to the kitchen.
+q|Šta je u kutiji?|What is in the box?|Pisma i ključ.|Novac i slika.|Knjiga i pasoš.
+t|1|I drink coffee every morning.|Pijem kafu svako jutro. / Svako jutro pijem kafu. / Pijem kafu svakog jutra. / Svakog jutra pijem kafu.
+t|1|What is your name? (to a friend)|Kako se zoveš? / Kako se ti zoveš?
+t|2|They are writing a letter.|Pišu pismo. / Oni pišu pismo.
+t|2|I don't understand the question.|Ne razumem pitanje. / Ja ne razumem pitanje.
+t|2|Can you help? (to a stranger)|Možete li da pomognete? / Možete li pomoći? / Da li možete da pomognete?
+t|2|We travel every year.|Putujemo svake godine. / Mi putujemo svake godine. / Svake godine putujemo.
+t|2|She is going home, and they are going to the city.|Ona ide kući, a oni idu u grad.
+write|Write about a habit you have, a habit you want, and a habit that annoys you in someone else.
+speak|Say what you eat and drink from morning to night.|Ujutru pijem kafu i jedem jaja. Uveče pijem čaj.|In the morning I drink coffee and eat eggs. In the evening I drink tea.
+life|Ask someone new "Kako se zovete?" and answer with "Zovem se".
+gen|pres-em
+
+@ 14|accusative|A1|Akuzativ: živo i neživo|Accusative: living and non-living
+can|I can say what I see, want, buy and love.
+field|grad i ljudi
+words|videti tražiti kupiti brat pas grad prijatelj knjiga konj muškarac
+dia|slots|Vuk:N:who|vidi:-:sees|Jelenu:A:whom
+card|The target of the action|Accusative marks what the verb lands on. Feminine *-a* becomes *-u*: *knjiga, knjigu*. Ask *koga? šta?*
+dia|fan|knjig|a:N:the book is here|u:A:I read the book
+ex|Čitam knjigu.|I am reading a book.
+ex|Volim ovu pesmu.|I love this song.
+card|Is it alive?|Masculine nouns ask one question. Things stay as they are: *vidim grad*. People and animals add *-a*: *vidim brata, vidim psa*. Neuter never changes: *vidim more*.
+dia|fork|Masculine: is it alive?|yes:vidim brata:A|no:vidim grad:A
+ex|Tražim svog psa.|I am looking for my dog.
+ex|Tražim hotel.|I am looking for a hotel.
+text|Ko je na slici?|Who is in the photo?
+>|U kutiji Vuk nalazi i staru sliku.|In the box Vuk also finds an old photo.
+>|Na slici vidi školu, planinu i konja.|In the photo he sees a school, a mountain and a horse.
+>|Vidi i dedu. Deda drži knjigu.|He also sees Grandpa. Grandpa is holding a book.
+>|Pored njega stoji jedan mladi čovek i drži psa.|Next to him stands a young man holding a dog.
+>Vuk|Bako, poznaješ li ovog čoveka?|Grandma, do you know this man?
+>Baka|Poznajem i čoveka i psa.|I know both the man and the dog.
+>Vuk|Kako se zove?|What's his name?
+>Baka|Pas se zove Garov.|The dog's name is Garov.
+q|Šta drži deda?|What is Grandpa holding?|Knjigu.|Psa.|Ključ.
+t|1|I am reading a book.|Čitam knjigu. / Ja čitam knjigu.
+t|1|I see my brother.|Vidim brata. / Vidim svog brata. / Vidim mog brata.|He is alive and masculine, so *-a*.
+t|1|I see the city.|Vidim grad. / Ja vidim grad.|A city is not alive, so nothing changes.
+t|2|She loves her dog.|Ona voli svog psa. / Voli svog psa. / Ona voli psa. / Ona voli svoga psa.
+t|2|I am looking for a friend and a hotel.|Tražim prijatelja i hotel. / Tražim druga i hotel.
+t|2|Do you see that man? (to a friend)|Vidiš li tog čoveka? / Da li vidiš tog čoveka? / Vidiš li onog čoveka? / Vidiš tog čoveka?
+t|2|They are buying bread, milk and coffee.|Kupuju hleb, mleko i kafu. / Oni kupuju hleb, mleko i kafu.
+write|Write ten things and people you see from your window. Sort them: alive, not alive.
+speak|Say who you love, what you love, and what you can't stand.|Volim svoju sestru. Volim more i dobru kafu. Ne volim gužvu.|I love my sister. I love the sea and good coffee. I don't like crowds.
+life|Order food by naming it with the accusative: Hoću pljeskavicu, salatu i jogurt.
+gen|acc-sg acc-an
+
+@ 15|acc-motion|A1|Akuzativ kretanja: u, na, kroz, za|Accusative of motion
+can|I can say where I am going.
+field|mesta u gradu
+words|u na za kroz škola pošta posao more pozorište centar
+dia|move|Idem u školu:A|Idem na posao:A
+card|An arrow means accusative|When there is movement towards a place, the place goes into accusative: *idem u grad, idem na posao*. *Kroz* and *niz* are always movement, so always accusative: *kroz šumu*.
+ex|Idem u poštu.|I am going to the post office.
+ex|Šetamo kroz park.|We are walking through the park.
+card|U or na?|*U* for enclosed places: *u školu, u grad, u bioskop*. *Na* for surfaces, events and a fixed list: *na posao, na more, na fakultet, na pijacu, na aerodrom, na ručak*. Going home has no preposition: *idem kući*.
+dia|cols|u +:školu;grad;prodavnicu;bolnicu;pozorište|na +:posao;more;fakultet;pijacu;ručak
+ex|Voz za Niš polazi u pet.|The train for Niš leaves at five.
+text|Kuda ideš?|Where are you headed?
+>|Ponedeljak je. Svi idu nekuda.|It is Monday. Everyone is going somewhere.
+>|Milica ide na posao, a Zoran u garažu.|Milica is going to work, and Zoran to the garage.
+>|Baka ide na pijacu. Vuk ide u biblioteku.|Grandma is going to the market. Vuk is going to the library.
+>|On ide kroz park, pa preko trga.|He goes through the park, then across the square.
+>Jelena|Vuče! Kuda ideš?|Vuk! Where are you going?
+>Vuk|U biblioteku. Tražim jednu školu.|To the library. I'm looking for a school.
+>Jelena|Škole nisu u biblioteci!|Schools aren't in the library!
+>Vuk|Ova jeste. Ideš li sa mnom?|This one is. Are you coming with me?
+q|Kuda ide baka?|Where is Grandma going?|Na pijacu.|Na posao.|U park.
+t|1|I am going to the store.|Idem u prodavnicu. / Ja idem u prodavnicu. / Idem u radnju.
+t|1|I am going to work.|Idem na posao. / Ja idem na posao.
+t|1|I am going home.|Idem kući. / Ja idem kući.|*Kući* already means "to home", so there is no preposition.
+t|2|We are going to the sea.|Idemo na more. / Mi idemo na more.
+t|2|Are you going to the theatre tonight? (to a friend)|Ideš li večeras u pozorište? / Ideš li u pozorište večeras? / Da li ideš večeras u pozorište? / Da li večeras ideš u pozorište?
+t|2|This is the train for Belgrade.|Ovo je voz za Beograd. / To je voz za Beograd.
+t|2|They are walking through the forest.|Idu kroz šumu. / Šetaju kroz šumu. / Oni idu kroz šumu. / Oni šetaju kroz šumu. / Hodaju kroz šumu.
+write|Plan a day in Belgrade. Write six stops with idem u or idem na.
+speak|Give your schedule for the week: which day, where to.|U utorak idem u školu. U subotu idem na pijacu.|On Tuesday I'm going to school. On Saturday I'm going to the market.
+life|Every time you leave the house today, say where you are going, in Serbian, under your breath.
+gen|motion prep-A
+
+@ 16|plural|A1|Množina: nominativ i akuzativ|Plural: nominative and accusative
+can|I can talk about more than one of anything.
+field|kupovina i ljudi
+words|grad sin žena selo jabuka cipela prozor čovek roditelj ključ
+dia|cols|muški (m):gradovi;prozori;ljudi|ženski (f):žene;jabuke;ruke|srednji (n):sela;jaja;imena
+card|Three plural endings|Masculine *-i*, feminine *-e*, neuter *-a*. Short masculine words stretch first with *-ov-* or *-ev-*: *grad, gradovi; ključ, ključevi*. Before *-i*, k, g, h soften to c, z, s: *đak, đaci; orah, orasi*.
+ex|Ovi gradovi su stari.|These cities are old.
+ex|Prozori su otvoreni.|The windows are open.
+card|Accusative plural is easier|Masculine and feminine both take *-e*, and "alive" stops mattering: *vidim gradove, vidim ljude, vidim žene*. Neuter stays *-a*. Irregular: *čovek, ljudi; dete, deca; brat, braća*.
+dia|fan|gradov|i:N:the cities are old|e:A:I see the cities
+ex|Kupujem jabuke i kolače.|I am buying apples and cakes.
+text|Pisma|The letters
+>|U kutiji su stara pisma, slike i dve sveske.|In the box are old letters, photos and two notebooks.
+>|Vuk i Jelena čitaju pisma.|Vuk and Jelena read the letters.
+>|Deda često pominje đake, roditelje i duge zime.|Grandpa often mentions pupils, parents and long winters.
+>Jelena|„Moji đaci su dobri, ali prozori su stari.“|"My pupils are good, but the windows are old."
+>Vuk|„Deca donose drva, a ja pravim klupe.“|"The children bring firewood, and I make benches."
+>Jelena|Tvoj deda pravi klupe i piše pesme!|Your grandpa makes benches and writes poems!
+>Vuk|A ove cipele na slici... Bože, kakve cipele!|And these shoes in the photo... God, what shoes!
+>|Baka sluša i briše oči.|Grandma listens and wipes her eyes.
+q|Šta deca donose u školu?|What do the children bring to school?|Drva.|Jabuke.|Cipele.
+t|1|The windows are open.|Prozori su otvoreni. / Otvoreni su prozori.
+t|1|These cities are old.|Ovi gradovi su stari. / Ti gradovi su stari.
+t|2|I see people and cars.|Vidim ljude i automobile. / Vidim ljude i kola. / Vidim ljude i aute.
+t|2|I am buying apples and eggs.|Kupujem jabuke i jaja. / Ja kupujem jabuke i jaja.
+t|2|My parents are at home.|Moji roditelji su kod kuće. / Roditelji su mi kod kuće. / Moji roditelji su kući.
+t|2|The pupils are reading books.|Đaci čitaju knjige. / Učenici čitaju knjige.|*Đak* ends in k, which softens before *-i*: *đaci*.
+t|2|Where are the keys? I have the keys.|Gde su ključevi? Imam ključeve. / Gde su ključevi? Ja imam ključeve.
+write|Go through your closet or fridge and list ten things in the plural.
+speak|Compare two cities in the plural: streets, people, houses.|Ulice su široke, zgrade su visoke, a ljudi su umorni.|The streets are wide, the buildings are tall, and the people are tired.
+life|At the store, name everything in your basket as a plural.
+gen|nom-pl acc-pl
+
+@ 17|adjectives|A1|Slaganje prideva|Adjective agreement
+can|I can describe anyone and anything without breaking agreement.
+field|izgled i osobine
+words|velik mali lep nov star visok crn plav ljubazan pametan
+dia|chain|moj-a|lep-a|nov-a|kuć-a:N
+card|Everything copies the noun|Adjective, possessive and pointing word all copy the noun: gender, number and case. *Moja nova kuća, moj novi stan, moje novo selo.* Change the noun's ending and the whole train changes.
+ex|Moja nova kola su crvena.|My new car is red.
+ex|To je dobar čovek.|That is a good man.
+card|In the accusative|Feminine: everything ends in *-u*: *vidim lepu veliku kuću*. Masculine alive: *-og* plus *-a*: *vidim dobrog čoveka*. Masculine thing: no change: *vidim dobar film*.
+dia|chain|ov-u|lep-u|star-u|kuć-u:A
+ex|Tražim dobrog lekara.|I am looking for a good doctor.
+ex|Imam novu adresu.|I have a new address.
+text|Kakva je Jelena?|What is Jelena like?
+>Baka|Kakva je ta Jelena?|What's this Jelena like?
+>Vuk|Dobra je. Pametna. Ima plave oči i crnu kosu.|She's good. Smart. She has blue eyes and black hair.
+>Baka|Visoka?|Tall?
+>Vuk|Nije visoka, nije niska.|Not tall, not short.
+>Baka|Je li iz dobre kuće?|Is she from a good family?
+>Vuk|Bako! Ona je samo dobra drugarica.|Grandma! She's just a good friend.
+>Baka|Aha. Dobra drugarica. A zašto imaš novu košulju?|Aha. A good friend. And why do you have a new shirt?
+>Vuk|Ovo je stara košulja.|This is an old shirt.
+>Baka|Lep si, sine. Zdrav, lep i loš lažov.|You're handsome, dear. Healthy, handsome and a bad liar.
+q|Kakvu kosu ima Jelena?|What kind of hair does Jelena have?|Crnu.|Plavu.|Kratku.
+t|1|My sister is tall.|Moja sestra je visoka. / Sestra mi je visoka.
+t|1|That is a good man.|To je dobar čovek. / Ono je dobar čovek.
+t|2|I have a new car.|Imam nov auto. / Imam novi auto. / Imam nova kola.
+t|2|I am looking for a good doctor.|Tražim dobrog lekara. / Tražim dobrog doktora.|A doctor is alive, so both words take the *-og*, *-a* pair.
+t|2|She has black hair and blue eyes.|Ima crnu kosu i plave oči. / Ona ima crnu kosu i plave oči.
+t|2|These are expensive shoes.|Ovo su skupe cipele. / To su skupe cipele.
+t|3|We have a small apartment, but a big kitchen.|Imamo mali stan, ali veliku kuhinju. / Imamo mali stan, a veliku kuhinju.
+write|Describe one family member: looks, character, clothes. Eight adjectives, all agreeing.
+speak|Describe someone you know until the listener can guess who it is.|On je visok i ozbiljan. Ima kratku crnu kosu i dobre oči.|He is tall and serious. He has short black hair and kind eyes.
+life|Give a real compliment with an adjective that agrees: Lepa ti je košulja.
+gen|adj-nom adj-acc
+
+@ 18|locative|A1|Lokativ: u, na, o, po, pri|Locative
+can|I can say where things are and what I am talking about.
+field|gde je šta
+words|u soba ulica sto posao Beograd planina more knjiga razgovor
+dia|move|Ja sam u školi:L|Knjiga je na stolu:L
+card|Standing still|No movement, no arrow: the place goes into locative. Masculine and neuter add *-u*: *u gradu, na moru*. Feminine *-a* becomes *-i*: *u sobi, u kući*. Locative never appears without a preposition.
+ex|Živim u Beogradu.|I live in Belgrade.
+ex|Knjiga je na stolu.|The book is on the table.
+card|K, g, h soften again|Before feminine *-i*: *ruka, u ruci; knjiga, u knjizi; Amerika, u Americi*. And *o* means "about": *pričamo o poslu*. *Po* means around or over: *šetam po gradu*.
+dia|fan|knji|ga:N:the book|zi:L:in the book, g turns into z
+ex|Pričamo o tebi.|We are talking about you.
+ex|U Americi je sada noć.|In America it is night now.
+text|U biblioteci|In the library
+>|Vuk i Jelena su u biblioteci.|Vuk and Jelena are in the library.
+>|Sede za velikim stolom i čitaju o starim školama.|They sit at a big table and read about old schools.
+>|Na stolu su mape i knjige.|On the table are maps and books.
+>Jelena|U ovoj knjizi piše o jednoj školi na planini.|This book says something about a school on a mountain.
+>Vuk|Na kojoj planini?|On which mountain?
+>Jelena|Na Tari. Škola u malom selu, na reci.|On Tara. A school in a small village, on the river.
+>Vuk|Na dedinoj slici su planina, reka i škola.|In Grandpa's photo there's a mountain, a river and a school.
+>Jelena|Vuče, možda je to ta škola!|Vuk, maybe that's the school!
+q|Gde je škola iz knjige?|Where is the school from the book?|Na Tari.|Na Zlatiboru.|U Beogradu.
+t|1|The book is on the table.|Knjiga je na stolu. / Na stolu je knjiga.
+t|1|I live in Belgrade.|Živim u Beogradu. / Ja živim u Beogradu. / Stanujem u Beogradu.
+t|2|My grandma lives in a village.|Moja baka živi na selu. / Baka mi živi na selu. / Moja baba živi na selu. / Moja baka živi u selu.|Living in the countryside is *na selu*. *U selu* means inside one particular village.
+t|2|We are talking about work.|Pričamo o poslu. / Mi pričamo o poslu. / Govorimo o poslu. / Razgovaramo o poslu.
+t|2|In America it is night now.|U Americi je sada noć. / Sada je noć u Americi. / Sad je noć u Americi. / U Americi je sad noć.
+t|2|She is at work, and he is at the seaside.|Ona je na poslu, a on je na moru. / Ona je na poslu, a on na moru.
+t|3|There is a word in this book that I don't know.|U ovoj knjizi ima reč koju ne znam. / U ovoj knjizi je reč koju ne znam. / U ovoj knjizi ima jedna reč koju ne znam. / U ovoj knjizi postoji reč koju ne znam.
+write|Describe your street: what is where. Six sentences, each with u, na or po.
+speak|Say where everyone in your family is right now.|Tata je na poslu, mama je u kuhinji, a brat je u Americi.|Dad is at work, Mom is in the kitchen, and my brother is in America.
+life|When someone calls and asks where you are, answer with u or na plus locative.
+gen|loc about
+
+@ 19|motion-location|A1|U školu ili u školi?|To school or at school?
+can|I never mix up going there with being there.
+field|kretanje i mesto
+words|ići biti stanica voz autobus soba kuhinja selo trg banka
+dia|move|Idem u školu:A|U školi sam:L|Dolazim iz škole:G
+card|Same word, two pictures|*U školu* is an arrow. *U školi* is a dot. The preposition is identical, so the ending carries the whole meaning. Ask *kuda?* for the arrow and *gde?* for the dot.
+ex|Idem u banku.|I am going to the bank.
+ex|Čekam te u banci.|I am waiting for you at the bank.
+card|The verb decides|Movement verbs pull accusative: *ići, doći, staviti, putovati*. State verbs pull locative: *biti, živeti, raditi, čekati, sedeti*. *Stavljam knjigu na sto. Knjiga je na stolu.*
+dia|cols|kuda? (A):u grad;na sto;u sobu;na more|gde? (L):u gradu;na stolu;u sobi;na moru
+ex|Stavljam ključ na sto.|I am putting the key on the table.
+ex|Ključ je na stolu.|The key is on the table.
+text|Na stanici|At the station
+>|Vuk ide na stanicu. Jelena je već na stanici.|Vuk is going to the station. Jelena is already at the station.
+>Jelena|Voz ne ide na Taru. Autobus ide.|The train doesn't go to Tara. The bus does.
+>Vuk|Koliko dugo putujemo u selo?|How long do we travel to the village?
+>Jelena|Četiri sata. Onda idemo kroz šumu.|Four hours. Then we go through the forest.
+>|Vuk stavlja torbu u autobus.|Vuk puts the bag in the bus.
+>|Torba je u autobusu, ali telefon nije u torbi.|The bag is in the bus, but the phone is not in the bag.
+>Vuk|Telefon! Telefon je u stanu, na stolu!|My phone! My phone is in the apartment, on the table!
+>Jelena|Na planini nema signala. Idemo!|There's no signal on the mountain. Let's go!
+q|Gde je Vukov telefon?|Where is Vuk's phone?|Na stolu.|U torbi.|U autobusu.
+t|1|I am going to school.|Idem u školu. / Ja idem u školu.
+t|1|I am at school.|U školi sam. / Ja sam u školi. / Sada sam u školi.
+t|2|I am putting the book on the table.|Stavljam knjigu na sto. / Ja stavljam knjigu na sto.
+t|2|She is going to work, and he is at work.|Ona ide na posao, a on je na poslu.
+t|2|We are travelling to Serbia.|Putujemo u Srbiju. / Mi putujemo u Srbiju. / Idemo u Srbiju.
+t|2|We live in Serbia.|Živimo u Srbiji. / Mi živimo u Srbiji.
+t|3|The bus is going to the village, and my grandma is in the village.|Autobus ide u selo, a moja baka je u selu. / Autobus ide u selo, a baka mi je u selu. / Autobus ide u selo, a moja baba je u selu.
+write|Write five pairs: going there, being there. Same place, two endings.
+speak|Say where you are going today and where you will be sitting when you get there.|Idem na fakultet. Ceo dan sam na fakultetu.|I'm going to the university. I'm at the university all day.
+life|Text someone twice today: once on the way ("Idem u...") and once there ("U ... sam").
+gen|motion-loc
+
+@ 20|genitive|A1|Genitiv: pripadanje|Genitive: possession
+can|I can say whose something is and what something is part of.
+field|porodica i vlasništvo
+words|kuća brat sestra ime kraj centar ulica početak Srbija vlasnik
+dia|hookg|kuća:N|mog brata:G
+card|The case of "of"|Genitive glues two nouns together: *kuća mog brata* is "my brother's house", *centar grada* is "the centre of the city". The owner goes second and takes the ending. Ask *koga? čega?*
+ex|Ovo je kuća mog brata.|This is my brother's house.
+ex|Stan je u centru grada.|The apartment is in the city centre.
+card|The endings|Masculine and neuter: *-a*: *brata, sela*. Feminine: *-e*: *sestre, ulice*. Adjectives: *-og* and *-e*: *mog dobrog druga, moje stare majke*.
+dia|fan|sestr|a:N:my sister|e:G:my sister's
+ex|Kako je ime tvoje sestre?|What is your sister's name?
+ex|To je početak priče.|That is the beginning of the story.
+text|Put na planinu|The road to the mountain
+>|Autobus ide iz centra grada.|The bus leaves from the city centre.
+>|Vuk čita pismo svog dede.|Vuk reads his grandfather's letter.
+>Vuk|„Kuća mog druga je na kraju sela.“|"My friend's house is at the end of the village."
+>Jelena|Kako je ime tog druga?|What's that friend's name?
+>Vuk|Ne piše. Piše samo: „vlasnik najgoreg psa“.|It doesn't say. It only says: "owner of the worst dog".
+>Jelena|Pas sa slike! Garov!|The dog from the photo! Garov!
+>Vuk|Znači, čovek sa slike je dedin drug.|So the man from the photo is Grandpa's friend.
+>Jelena|A ovo je početak dobre priče.|And this is the beginning of a good story.
+q|Gde je kuća dedinog druga?|Where is Grandpa's friend's house?|Na kraju sela.|U centru grada.|Blizu škole.
+t|1|This is my brother's house.|Ovo je kuća mog brata. / Ovo je bratova kuća. / To je kuća mog brata.
+t|1|The apartment is in the centre of the city.|Stan je u centru grada. / Stan je u centru.
+t|2|What is your sister's name? (to a friend)|Kako je ime tvoje sestre? / Kako se zove tvoja sestra? / Kako ti se zove sestra?
+t|2|That is my friend's car. (male friend)|To su kola mog druga. / To je auto mog druga. / To su kola mog prijatelja. / To je auto mog prijatelja. / Ono je auto mog druga.
+t|2|Belgrade is the capital of Serbia.|Beograd je glavni grad Srbije. / Glavni grad Srbije je Beograd.
+t|2|The end of the film is sad.|Kraj filma je tužan. / Tužan je kraj filma.
+t|3|I have a photo of my grandfather and his school.|Imam sliku mog dede i njegove škole. / Imam sliku svog dede i njegove škole. / Imam dedinu sliku i sliku njegove škole. / Imam fotografiju svog dede i njegove škole.
+write|Draw your family tree in words: majka mog oca, brat moje majke, and so on. Eight lines.
+speak|Name five things that belong to other people around you.|Ovo je knjiga moje sestre. Ono su kola mog oca.|This is my sister's book. Those are my father's car.
+life|Ask a relative "Kako je ime tvog oca?" about someone two generations back.
+gen|gen-sg poss-gen
+
+@ 21|genitive-prepositions|A1|Genitiv s predlozima: od, iz, do, bez, kod|Genitive prepositions
+can|I can say where I come from, whose place I am at, and what I do without.
+field|putovanje
+words|iz od do bez kod posle pre blizu ispred iza
+dia|scene|ispred:in front|iza:behind|pored:next to|iznad:above|ispod:below
+card|The biggest preposition club|Most prepositions take genitive: *iz, od, do, bez, kod, posle, pre, zbog, blizu, pored, ispred, iza, ispod, iznad, oko*. When you must guess, guess genitive.
+ex|Dolazim iz Amerike.|I come from America.
+ex|Kafa bez šećera, molim.|Coffee without sugar, please.
+card|Three that English blurs|*Iz* is out of a place: *iz škole*. *Od* is from a person or a point: *poruka od brata, od pet do osam*. *Kod* means "at someone's place": *Spavam kod bake.*
+dia|cols|iz:from inside a place;iz grada|od:from a person or point;od sestre|kod:at a person's place;kod lekara
+ex|Večeras smo kod Stefana.|Tonight we are at Stefan's.
+ex|Posle posla idem kući.|After work I go home.
+text|Selo na kraju puta|The village at the end of the road
+>|Posle četiri sata puta, autobus staje blizu crkve.|After four hours of travel, the bus stops near the church.
+>|Ispred prodavnice sedi jedan stariji čovek.|In front of the shop sits an older man.
+>Čovek|Dobar dan, deco. Odakle ste?|Good day, kids. Where are you from?
+>Vuk|Ja sam iz Čikaga, a Jelena iz Beograda.|I'm from Chicago, and Jelena is from Belgrade.
+>Čovek|Iz Čikaga do nas! Zbog čega?|From Chicago to us! What for?
+>Vuk|Tražim školu. Imam pismo od dede.|I'm looking for a school. I have a letter from my grandpa.
+>Čovek|Škola je iza crkve, pored reke. Ali škola je bez đaka.|The school is behind the church, by the river. But the school has no pupils.
+>Jelena|Od kada?|Since when?
+>Čovek|Od moje mladosti.|Since my youth.
+q|Gde je škola?|Where is the school?|Iza crkve.|Ispred prodavnice.|Pored pošte.
+t|1|I am from America.|Ja sam iz Amerike. / Iz Amerike sam. / Dolazim iz Amerike.
+t|1|Coffee without sugar, please.|Kafu bez šećera, molim. / Kafa bez šećera, molim. / Molim kafu bez šećera. / Kafu bez šećera, molim vas.
+t|2|After lunch I am going to the city.|Posle ručka idem u grad. / Idem u grad posle ručka. / Nakon ručka idem u grad.
+t|2|I am at my grandma's.|Kod bake sam. / Ja sam kod bake. / Kod babe sam. / Sada sam kod bake.
+t|2|The bank is near the station.|Banka je blizu stanice. / Blizu stanice je banka.
+t|2|I have a message from my sister.|Imam poruku od sestre. / Imam poruku od svoje sestre. / Imam poruku od moje sestre.
+t|2|The dog is under the table, and the cat is in front of the door.|Pas je ispod stola, a mačka je ispred vrata. / Pas je pod stolom, a mačka je ispred vrata. / Pas je ispod stola, a mačka ispred vrata.
+write|Explain how to get to your place from the nearest big landmark. Use at least five genitive prepositions.
+speak|Tell where you are from, how far it is, and who you stay with when you visit.|Ja sam iz Čikaga. U Beogradu sam kod bake, blizu parka.|I'm from Chicago. In Belgrade I'm at my grandma's, near the park.
+life|Order one thing "bez" something today: bez luka, bez šećera, bez leda.
+gen|gen-prep
+
+@ 22|genitive-quantity|A1|Genitiv količine: mnogo, malo, nema|Genitive of quantity
+can|I can say how much, how little and how much is missing.
+field|količine
+words|mnogo malo nemati čaša kilo flaša vreme novac hleb voda
+dia|count|mnogo:vremena:G|čaša:vode:G|nema:hleba:G
+card|Amounts pull genitive|After *mnogo, malo, puno, dosta, koliko, nekoliko* and any container or measure, the noun goes into genitive: *mnogo vremena, čaša vode, kilo mesa*. If you can count it, use plural: *mnogo ljudi*.
+ex|Imam malo vremena.|I have little time.
+ex|Molim čašu vode.|A glass of water, please.
+card|Nothing there: also genitive|What does not exist goes into genitive: *nema hleba, nema struje, nema Marka*. It works with people too. *Marko nije ovde* states a place. *Nema Marka* says he is missing.
+ex|Nema mleka.|There is no milk.
+ex|Ima li još hleba?|Is there any bread left?
+text|Prodavnica u selu|The village shop
+>Vuk|Dobar dan. Imate li vode?|Good day. Do you have water?
+>Prodavačica|Imamo vode, ali nema hleba. Hleb je ujutru.|We have water, but there's no bread. Bread is in the morning.
+>Jelena|A sira?|And cheese?
+>Prodavačica|Sira ima koliko hoćeš. Pola kile?|There's as much cheese as you want. Half a kilo?
+>Vuk|Može. I flašu soka, molim vas.|Sure. And a bottle of juice, please.
+>Prodavačica|Vi niste odavde. Ovde nema mnogo gostiju.|You're not from here. There aren't many guests here.
+>Vuk|Koliko ljudi živi u selu?|How many people live in the village?
+>Prodavačica|Malo, sine. Mnogo kuća, malo ljudi.|Few, dear. Many houses, few people.
+q|Čega nema u prodavnici?|What is the shop out of?|Hleba.|Sira.|Vode.
+t|1|There is no milk.|Nema mleka. / Mleka nema.
+t|1|A glass of water, please.|Čašu vode, molim. / Molim čašu vode. / Čašu vode, molim vas.
+t|2|I have a lot of work and little time.|Imam mnogo posla i malo vremena. / Imam puno posla i malo vremena. / Imam mnogo posla, a malo vremena.
+t|2|How many people live here?|Koliko ljudi živi ovde? / Koliko ljudi ovde živi? / Koliko ljudi živi tu?
+t|2|Half a kilo of cheese, please.|Pola kile sira, molim. / Pola kile sira, molim vas. / Pola kilograma sira, molim. / Molim pola kile sira.
+t|2|There is no electricity in the village.|U selu nema struje. / Nema struje u selu.
+t|3|There are many cars in the city, but few trees.|U gradu ima mnogo automobila, ali malo drveća. / U gradu ima puno automobila, ali malo drveća. / U gradu ima mnogo kola, ali malo drveća.
+write|Open your fridge and report: what there is, how much, and what is missing.
+speak|Order for a table of four at a village shop.|Kilo hleba, pola kile sira i dve flaše vode, molim vas.|A kilo of bread, half a kilo of cheese and two bottles of water, please.
+life|Say "nema" about three things that run out at home this week.
+gen|gen-qty
+
+@ 23|past-tense|A1|Perfekat: prošlo vreme|Past tense
+can|I can tell someone what happened, as myself and not as my mother.
+field|juče
+words|raditi biti ići reći videti doći kupiti juče sinoć nedavno
+dia|train|Juče:0|sam:2|radio:9
+card|Two pieces|Past is *sam, si, je, smo, ste, su* plus a participle: *radio sam, radila je, radili smo*. The little word sits in second place. *Ja sam radio* or *Radio sam*, never "Sam radio".
+ex|Juče sam radio.|I worked yesterday.
+ex|Gde si bila, Ana?|Where were you, Ana?
+card|The participle has a gender|A man says *radio sam, bio sam, išao sam*. A woman says *radila sam, bila sam, išla sam*. If you learned Serbian mostly from your mother, check yourself every time you say "I".
+dia|cols|on (he):radio;bio;išao;rekao|ona (she):radila;bila;išla;rekla|oni (they):radili;bili;išli;rekli
+ex|Bio sam umoran.|I was tired. (a man speaking)
+ex|Ona je rekla istinu.|She told the truth.
+text|Stara škola|The old school
+>|Škola je bila prazna. Vrata su bila zatvorena.|The school was empty. The door was closed.
+>|Vuk je uzeo veliki ključ iz kutije.|Vuk took the big key from the box.
+>|Ključ je ušao u bravu. Vrata su se otvorila.|The key went into the lock. The door opened.
+>|Unutra je bilo hladno. Klupe su bile na mestu.|It was cold inside. The benches were in their place.
+>Jelena|Tvoj deda je pravio ove klupe!|Your grandpa made these benches!
+>|Na tabli je neko napisao jednu rečenicu.|Someone had written one sentence on the board.
+>Vuk|„Danas je poslednji dan. Hvala vam, deco.“|"Today is the last day. Thank you, children."
+>|Vuk je sedeo u prvoj klupi i ćutao.|Vuk sat on the first bench in silence.
+q|Šta je pisalo na tabli?|What was written on the board?|Hvala vam, deco.|Dobrodošli.|Dobro jutro.
+t|1|I was tired. (you, a man)|Bio sam umoran. / Umoran sam bio. / Ja sam bio umoran.|You are the one speaking, so *bio* and *umoran* are masculine.
+t|1|She worked yesterday.|Ona je juče radila. / Juče je radila. / Radila je juče. / Ona je radila juče.
+t|2|I went to the city. (you, a man)|Išao sam u grad. / Otišao sam u grad. / Ja sam išao u grad.
+t|2|We saw your brother.|Videli smo tvog brata. / Mi smo videli tvog brata. / Videli smo vašeg brata.
+t|2|What did you say? (to a woman you know well)|Šta si rekla? / Šta si ti rekla?
+t|2|They bought a house by the sea.|Kupili su kuću na moru. / Oni su kupili kuću na moru. / Kupili su kuću pored mora.
+t|3|Yesterday I was at home and I read. (you, a man)|Juče sam bio kod kuće i čitao. / Juče sam bio kod kuće i čitao sam. / Juče sam bio kući i čitao.|One *sam* serves both verbs.
+write|Write a diary entry for yesterday: ten sentences, all first person, all masculine.
+speak|Tell what you did last weekend for one full minute.|U subotu sam ustao kasno. Pio sam kafu i čitao vesti. Uveče sam išao kod druga.|On Saturday I got up late. I drank coffee and read the news. In the evening I went to a friend's.
+life|Answer "Šta si radio juče?" with three full sentences instead of "ništa".
+gen|past past-me
+
+@ 24|negation|A1|Negacija i dvostruka negacija|Negation and double negatives
+can|I can say nobody, nothing, never and nowhere the Serbian way.
+field|svakodnevni razgovor
+words|niko ništa nikad nigde nikako ne nijedan nemati znati čuti
+dia|cols|ko? šta?:ko;šta;gde;kad|some-:neko;nešto;negde;nekad|no-:niko;ništa;nigde;nikad
+card|Stack the negatives|English allows one negative. Serbian demands them all: *Niko ništa ne zna*, literally "nobody nothing doesn't know". If you use a *ni-* word, the verb still needs *ne*.
+ex|Niko ništa ne zna.|Nobody knows anything.
+ex|Nikad ne pijem kafu uveče.|I never drink coffee in the evening.
+card|Splitting ni-|With a preposition, the *ni* breaks off and the preposition climbs inside: *ni od koga*, *ni sa kim*, *ni o čemu*. In the past the negative is *nisam* plus participle: *Nisam video nikoga.*
+dia|train|ni:1|sa:2|kim:3
+ex|Nisam video nikoga.|I didn't see anyone.
+ex|Ne pričam ni sa kim.|I am not talking to anyone.
+text|Niko ne zna|Nobody knows
+>|Vuk i Jelena su pitali celo selo.|Vuk and Jelena asked the whole village.
+>Vuk|Poznajete li čoveka sa slike?|Do you know the man in the photo?
+>Žena|Ne poznajem. Nikad ga nisam videla.|I don't. I've never seen him.
+>Čovek|Ja ništa ne znam i ništa nisam rekao.|I know nothing and I said nothing.
+>Jelena|Čudno. Niko ne želi da priča.|Strange. Nobody wants to talk.
+>Vuk|Neko laže. Nijedan čovek nije pitao zašto pitamo.|Someone's lying. Not one person asked why we're asking.
+>|Onda je mala devojčica rekla:|Then a little girl said:
+>Devojčica|To je deda Milan. Ali on ne priča ni sa kim.|That's Grandpa Milan. But he doesn't talk to anyone.
+q|Ko je rekao istinu?|Who told the truth?|Devojčica.|Žena.|Niko.
+t|1|Nobody knows.|Niko ne zna. / Ne zna niko.
+t|1|I don't have anything.|Nemam ništa. / Ništa nemam. / Ja nemam ništa.
+t|2|I never drink coffee in the evening.|Nikad ne pijem kafu uveče. / Nikada ne pijem kafu uveče. / Uveče nikad ne pijem kafu. / Ne pijem nikad kafu uveče.
+t|2|I didn't see anyone. (you, a man)|Nisam video nikoga. / Nikoga nisam video. / Nisam nikoga video. / Nisam nikog video.
+t|2|We are not going anywhere.|Ne idemo nigde. / Nigde ne idemo. / Ne idemo nikuda. / Mi ne idemo nigde.
+t|3|She isn't talking to anyone.|Ne priča ni sa kim. / Ona ne priča ni sa kim. / Ona ni sa kim ne priča. / Ne razgovara ni sa kim.|The preposition splits *nikim* apart: *ni sa kim*.
+t|3|Nobody ever told me anything.|Niko mi nikad ništa nije rekao. / Niko mi nikada ništa nije rekao. / Niko mi nikad nije rekao ništa.
+write|Write eight things you never do, nobody does, or nothing can fix.
+speak|Deny everything, like a suspect. Five sentences.|Nisam bio tamo. Ništa nisam video. Nikoga ne poznajem.|I wasn't there. I didn't see anything. I don't know anyone.
+life|Catch one English-style single negative in your own speech today and fix it out loud.
+gen|neg
+
+@ 25|pronouns|A1|Lične zamenice: duge i kratke|Personal pronouns: long and short
+can|I can say him, her, me and them in the right short form and the right spot.
+field|ljudi oko mene
+words|ja ti on ona mi vi oni zvati čekati pomagati
+dia|cols|long:mene;tebe;njega;nju;nas;njih|short A:me;te;ga;je;nas;ih|short D:mi;ti;mu;joj;nam;im
+card|Short in daily life|*Vidim ga* is "I see him". The short form hides in second place and carries no stress. Whole set: *me, te, ga, je, nas, vas, ih* for accusative, *mi, ti, mu, joj, nam, vam, im* for dative.
+ex|Vidim ga.|I see him.
+ex|Zovem te sutra.|I'll call you tomorrow.
+card|Long for contrast and after prepositions|Use *mene, tebe, njega, nju, njih* first in the sentence, for contrast, and after every preposition: *Volim tebe, ne njega. Ovo je za tebe.* Never "za te" in standard speech.
+dia|fork|Is there a preposition or contrast?|yes:za njega, bez nje:A|no:vidim ga, čekam je:A
+ex|Ovo je za tebe.|This is for you.
+ex|Njega znam, a nju ne.|Him I know, her I don't.
+text|Deda Milan|Grandpa Milan
+>|Kuća na kraju sela. Pas laje.|A house at the end of the village. A dog barks.
+>Milan|Ko je? Ne poznajem vas!|Who is it? I don't know you!
+>Vuk|Dobar dan. Ja sam Vuk. Tražim vas.|Good day. I'm Vuk. I'm looking for you.
+>Milan|Zašto me tražiš?|Why are you looking for me?
+>Vuk|Imam sliku. Vidite li ga? To je moj deda Dušan.|I have a photo. Do you see him? That's my grandpa Dušan.
+>|Milan uzima sliku i dugo je gleda.|Milan takes the photo and looks at it for a long time.
+>Milan|Dušan... Čekam te trideset godina, dečko.|Dušan... I've been waiting for you for thirty years, boy.
+>Vuk|Mene?|For me?
+>Milan|Tebe. Imam nešto za tebe.|For you. I have something for you.
+q|Koga Milan čeka?|Who is Milan waiting for?|Vuka.|Jelenu.|Dušana.
+t|1|I see him.|Vidim ga. / Ja ga vidim.
+t|1|This is for you. (to a friend)|Ovo je za tebe. / To je za tebe.
+t|2|I am waiting for her.|Čekam je. / Ja je čekam.
+t|2|Do you know them? (to a friend)|Poznaješ li ih? / Da li ih poznaješ? / Znaš li ih? / Da li ih znaš?
+t|2|She doesn't love me.|Ne voli me. / Ona me ne voli.
+t|3|Him I know, but her I don't.|Njega znam, a nju ne. / Njega znam, a nju ne znam. / Njega poznajem, a nju ne. / Njega znam, ali nju ne.|Contrast calls for the long forms, and they can open the sentence.
+t|2|Are you calling me or him? (to a friend)|Zoveš li mene ili njega? / Zoveš mene ili njega? / Da li zoveš mene ili njega?
+write|Write a short scene with three people in it and never repeat a name after the first line.
+speak|Talk about your best friend without using the name after the first sentence.|Marko je moj drug. Znam ga dugo. Volim ga kao brata.|Marko is my friend. I've known him a long time. I love him like a brother.
+life|Replace every repeated name with a short pronoun in one phone call.
+gen|pron-short pron-long
+
+@ 26|questions-possessives|A1|Upitne i prisvojne reči; svoj, sebe|Questions, possessives, svoj and sebe
+can|I can ask any question and say whose anything is.
+field|pitanja
+words|ko šta gde kada zašto kako koliko čiji svoj sebe
+dia|hub|?|ko:who|šta:what|gde:where|kuda:where to|kad:when|zašto:why|kako:how|čiji:whose
+card|Yes-or-no questions|Two ways: verb plus *li*, or *da li* in front. *Imaš li vremena? Da li imaš vremena?* Same meaning. In fast speech the intonation alone does it. *Je li* and *jel* are everyday.
+ex|Imaš li vremena?|Do you have time?
+ex|Čija je ovo torba?|Whose bag is this?
+card|Svoj points back at the subject|*Marko voli svoju ženu*: his own wife. *Marko voli njegovu ženu*: some other man's wife. When the owner is the subject, use *svoj*. Same with people: *sebe* is long, *se* is short.
+dia|hooks|Marko:N|voli:-|svoju ženu:A
+ex|Marko voli svoju ženu.|Marko loves his (own) wife.
+ex|Kupio sam sebi knjigu.|I bought myself a book.
+text|Pitanja|Questions
+>Milan|Čiji si ti sin?|Whose son are you?
+>Vuk|Radmilin unuk. Moja majka je Vesna.|Radmila's grandson. My mother is Vesna.
+>Milan|Kako je Radmila? Šta radi? S kim živi?|How is Radmila? What is she doing? Who does she live with?
+>Vuk|Dobro je. Živi sama u svom stanu.|She's fine. She lives alone in her apartment.
+>Vuk|Mogu li i ja nešto da pitam?|Can I ask something too?
+>Milan|Pitaj.|Ask.
+>Vuk|Zašto niko u selu ne priča o školi?|Why does nobody in the village talk about the school?
+>Milan|Zato što se svi stide. Škola je bila Dušanova.|Because everyone is ashamed. The school was Dušan's.
+>Vuk|Kako njegova? Zar nije državna?|What do you mean, his? Isn't it the state's?
+>Milan|Sutra, sine. Večeras ste moji gosti.|Tomorrow, son. Tonight you are my guests.
+q|Čija je bila škola?|Whose was the school?|Dušanova.|Državna.|Milanova.
+t|1|Whose is this bag?|Čija je ovo torba? / Čija je ova torba? / Čija je to torba?
+t|1|Where are you going? (to a friend)|Kuda ideš? / Gde ideš? / Kud ideš?|Careful speakers use *kuda* for motion. In Belgrade you will mostly hear *gde ideš*.
+t|2|Marko loves his (own) wife.|Marko voli svoju ženu.|The owner is the subject, so it has to be *svoju*.
+t|2|Why are you not eating? (to a friend)|Zašto ne jedeš? / Što ne jedeš?
+t|2|Who are you going with? (to a friend)|S kim ideš? / Sa kim ideš?
+t|2|When does our bus leave?|Kada polazi naš autobus? / Kad polazi naš autobus? / Kada ide naš autobus? / Kad ide naš autobus? / Kad nam polazi autobus?
+t|3|I am looking for my keys, and she is looking for her book.|Tražim svoje ključeve, a ona traži svoju knjigu. / Ja tražim svoje ključeve, a ona traži svoju knjigu. / Tražim ključeve, a ona traži svoju knjigu.
+write|Interview a grandparent on paper: ten questions, ten different question words.
+speak|Ask five questions you would really ask on a first date.|Odakle si? Šta voliš da radiš? Čija je bila ideja za ovo mesto?|Where are you from? What do you like to do? Whose idea was this place?
+life|Ask one relative three real questions tonight and wait for the whole answer.
+gen|qwords poss svoj
+
+@ 27|time-days|A1|Vreme, dani, meseci|Time, days, months, seasons
+can|I can make plans: day, date, time, weather.
+field|kalendar
+words|ponedeljak sreda petak mesec godina jutro proleće zima sneg sutra
+dia|grid|pon:ponedeljak|uto:utorak|sre:sreda|čet:četvrtak|pet:petak|sub:subota|ned:nedelja
+card|On, in, at|On a day: *u* plus accusative: *u petak, u subotu*. Every week: *petkom, subotom*. In a month: *u* plus locative: *u maju*. In a season: *leti, zimi, u proleće, na jesen*. In a year: *2026. godine*.
+ex|U sredu idem kod lekara.|On Wednesday I'm going to the doctor.
+ex|Subotom igram fudbal.|On Saturdays I play football.
+card|Dates and ordinals|Dates are ordinals in genitive: *Danas je peti maj. Dolazim petog maja.* A dot after a number means ordinal: *5. maj*. Roman numerals mark centuries and kings: *XX vek* is *dvadeseti vek*.
+dia|grid|1.:prvi|2.:drugi|3.:treći|4.:četvrti|5.:peti|6.:šesti|7.:sedmi|8.:osmi|9.:deveti|10.:deseti
+card|Weather and directions|*Kakvo je vreme? Pada kiša. Pada sneg. Sunčano je. Hladno mi je.* Compass: *sever, jug, istok, zapad*. "In the south" is *na jugu*.
+ex|Zimi pada sneg.|It snows in winter.
+ex|Došli smo petog maja.|We came on the fifth of May.
+text|Zima na planini|Winter on the mountain
+>|Bila je oštra zima, januar.|It was a harsh winter, January.
+>Milan|Tog petka je padao sneg. Ceo dan.|That Friday it was snowing. All day.
+>Milan|Dušan je svako jutro dolazio u sedam. Tog jutra nije došao.|Every morning Dušan came at seven. That morning he didn't come.
+>Vuk|Koje godine je to bilo?|What year was that?
+>Milan|Osamdeset osme. Država je zatvorila školu u proleće.|Eighty-eight. The state closed the school in spring.
+>Milan|Ali Dušan je dolazio još dve zime. Bez plate.|But Dušan kept coming for two more winters. Without pay.
+>Jelena|Zbog koga?|For whom?
+>Milan|Zbog troje dece. Jedno od njih sam doveo ja.|For three children. One of them I brought myself.
+q|Kad je država zatvorila školu?|When did the state close the school?|U proleće.|U januaru.|U jesen.
+t|1|On Friday I am going to the city.|U petak idem u grad. / Idem u grad u petak.
+t|1|It is raining today.|Danas pada kiša. / Pada kiša danas.
+t|2|I play football on Saturdays.|Subotom igram fudbal. / Igram fudbal subotom. / Svake subote igram fudbal.
+t|2|My birthday is in May.|Moj rođendan je u maju. / Rođendan mi je u maju.
+t|3|We are coming on the fifth of May.|Dolazimo petog maja. / Stižemo petog maja. / Mi dolazimo petog maja.|A date answers "when" with genitive, no preposition.
+t|2|It is cold in winter, and hot in summer.|Zimi je hladno, a leti je vruće. / Zimi je hladno, a leti vruće. / Zimi je hladno, a leti je toplo.
+t|2|What day is it today?|Koji je danas dan? / Koji dan je danas? / Koji je dan danas?
+write|Write your calendar for next week, one sentence per day, plus one line of weather.
+speak|Say your birthday, your parents' birthdays and your favourite season, with a reason.|Rođen sam trećeg marta. Volim jesen jer nije vruće.|I was born on the third of March. I love autumn because it isn't hot.
+life|Say today's full date in Serbian before you unlock your phone.
+gen|days dates time-acc
+
+@ 28|food-shopping|A1|Hrana i kupovina|Food and shopping
+can|I can shop, order, pay and refuse a third helping.
+field|hrana
+words|hleb meso sir voće račun jelovnik cena popust konobar ukusan
+dia|slots|Ja:N:who|bih:-:would like|čašu vode:A:what
+card|Order like a grown-up|*Ja bih kafu* or *Hteo bih kafu* is the polite order. *Dajte mi* works at the market. *Može* means "sure, that works". To pay: *Račun, molim* or *Da platim, molim vas*.
+ex|Ja bih jednu kafu.|I would like a coffee.
+ex|Mogu li da dobijem račun?|Could I get the bill?
+card|At the market|*Pošto je? Koliko košta? Koliko koštaju jabuke?* Then quantity plus genitive: *kilo jabuka, pola kile sira, parče pite*. To refuse food politely, hand on heart: *Hvala, stvarno ne mogu više.*
+dia|cols|ask:Pošto je?;Koliko košta?;Ima li?|order:Ja bih...;Dajte mi...;Može...|pay:Račun, molim.;Zadržite kusur.;Mogu li karticom?
+ex|Pošto su jabuke?|How much are the apples?
+ex|Kilo jabuka, molim vas.|A kilo of apples, please.
+text|Večera kod Milana|Dinner at Milan's
+>|Milan stavlja na sto hleb, kajmak, sir i pršutu.|Milan puts bread, kajmak, cheese and prosciutto on the table.
+>Milan|Jedite, deco. Šta ćete da pijete?|Eat, kids. What will you drink?
+>Jelena|Ja bih čašu vode, molim vas.|I'd like a glass of water, please.
+>Milan|Vode? Voda je za ribe. Rakiju?|Water? Water is for fish. Rakija?
+>Vuk|Može jedna mala.|One small one, sure.
+>Milan|Uzmi još mesa, sine. Ništa nisi jeo!|Have some more meat, son. You haven't eaten a thing!
+>Vuk|Hvala, stvarno ne mogu više.|Thank you, I really can't any more.
+>Milan|Kako ne možeš? Ovo je samo predjelo!|What do you mean you can't? This is only the starter!
+q|Šta pije Jelena?|What is Jelena drinking?|Vodu.|Rakiju.|Kafu.
+t|1|The bill, please.|Račun, molim. / Račun, molim vas. / Molim vas, račun. / Molim račun.
+t|1|How much are the apples?|Pošto su jabuke? / Koliko koštaju jabuke? / Koliko su jabuke?
+t|2|I would like a coffee and a glass of water. (you, a man)|Ja bih kafu i čašu vode. / Hteo bih kafu i čašu vode. / Želeo bih kafu i čašu vode. / Ja bih jednu kafu i čašu vode.
+t|2|Two kilos of potatoes, please.|Dva kila krompira, molim. / Dva kila krompira, molim vas. / Dva kilograma krompira, molim. / Dva kilograma krompira, molim vas.
+t|2|Do you have fresh bread? (to a shopkeeper)|Imate li svež hleb? / Imate li svežeg hleba? / Da li imate svež hleb? / Da li imate svežeg hleba?
+t|2|The food is excellent, but I can't eat any more.|Hrana je odlična, ali ne mogu više. / Hrana je odlična, ali ne mogu više da jedem. / Jelo je odlično, ali ne mogu više.
+t|3|This is too expensive. Do you have something cheaper?|Ovo je preskupo. Imate li nešto jeftinije? / Preskupo je. Imate li nešto jeftinije? / Ovo je skupo. Imate li nešto jeftinije?
+write|Write a restaurant scene: you, a waiter, and a mistake in the order. Ten lines.
+speak|Order a full meal, ask what is good, and ask for the bill.|Dobar dan. Šta preporučujete? Ja bih ćevape i salatu. Račun, molim vas.|Good day. What do you recommend? I'd like ćevapi and a salad. The bill, please.
+life|Order an entire meal in Serbian, even if only to your own kitchen.
+gen|food gen-qty

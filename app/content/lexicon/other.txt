@@ -1,0 +1,300 @@
+# adverbs: word|pos|english|comparative
+dobro|r|well|bolje
+loše|r|badly|lošije/gore
+lepo|r|nicely, beautifully|lepše
+brzo|r|quickly|brže
+sporo|r|slowly|sporije
+polako|r|slowly, take it easy|
+lako|r|easily|lakše
+teško|r|hard, with difficulty|teže
+rano|r|early|ranije
+kasno|r|late|kasnije
+često|r|often|češće
+retko|r|rarely|ređe
+uvek|r|always|
+nikad|r|never|
+nikada|r|never|
+ponekad|r|sometimes|
+obično|r|usually|običnije
+sada|r|now|
+sad|r|now|
+odmah|r|right away|
+uskoro|r|soon|
+već|r|already|
+još|r|still, yet, more|
+danas|r|today|
+sutra|r|tomorrow|
+juče|r|yesterday|
+prekjuče|r|the day before yesterday|
+prekosutra|r|the day after tomorrow|
+večeras|r|tonight|
+sinoć|r|last night|
+noćas|r|tonight, during the night|
+jutros|r|this morning|
+ujutru|r|in the morning|
+uveče|r|in the evening|
+danju|r|by day|
+noću|r|at night|
+leti|r|in summer|
+zimi|r|in winter|
+letos|r|this past summer|
+zimus|r|this past winter|
+lane|r|last year|
+dugo|r|for a long time|duže
+kratko|r|briefly|kraće
+davno|r|long ago|davnije
+odavno|r|for a long time now|
+skoro|r|almost; recently|
+nedavno|r|recently|
+tada|r|then|
+onda|r|then|
+zatim|r|then, next|
+prvo|r|first|
+najpre|r|first of all|
+konačno|r|finally|
+najzad|r|at last|
+opet|r|again|
+ponovo|r|again|
+ovde|r|here|
+tu|r|here, there|
+tamo|r|there|
+ovamo|r|over here|
+onde|r|over there|
+gde|r|where|
+kuda|r|which way, where to|
+odakle|r|from where|
+otkud|r|how come, from where|
+negde|r|somewhere|
+nigde|r|nowhere|
+igde|r|anywhere|
+svuda|r|everywhere|
+svugde|r|everywhere|
+gore|r|up|
+dole|r|down|
+unutra|r|inside|
+napolju|r|outside|
+napolje|r|(to) outside|
+levo|r|left|
+desno|r|right|
+pravo|r|straight ahead|
+nazad|r|back|
+napred|r|forward|
+blizu|r|near|bliže
+daleko|r|far|dalje
+kući|r|(to) home|
+kod_kuće|r|at home|
+pešice|r|on foot|
+peške|r|on foot|
+zajedno|r|together|
+sasvim|r|quite, completely|
+potpuno|r|completely|
+vrlo|r|very|
+veoma|r|very|
+jako|r|very, strongly|jače
+baš|r|really, exactly|
+previše|r|too much|
+suviše|r|too|
+mnogo|r|much, many, a lot|više
+puno|r|a lot, plenty|
+malo|r|a little, few|manje
+dosta|r|enough, quite a lot|
+dovoljno|r|enough|
+nekoliko|r|several|
+koliko|r|how much, how many|
+toliko|r|so much|
+ovoliko|r|this much|
+bar|r|at least|
+barem|r|at least|
+samo|r|only|
+čak|r|even|
+takođe|r|also|
+isto|r|also, the same|
+kako|r|how|
+tako|r|so, like that|
+ovako|r|like this|
+onako|r|like that|
+nekako|r|somehow|
+nikako|r|no way, by no means|
+ikako|r|in any way|
+kad|r|when|
+kada|r|when|
+zašto|r|why|
+zato|r|that's why|
+stoga|r|therefore|
+možda|r|maybe|
+verovatno|r|probably|verovatnije
+sigurno|r|surely|sigurnije
+naravno|r|of course|
+svakako|r|certainly|
+zaista|r|really, indeed|
+stvarno|r|really|
+zapravo|r|actually|
+inače|r|otherwise; by the way|
+uopšte|r|at all|
+posebno|r|especially|
+pogotovo|r|especially|
+uglavnom|r|mostly|
+naročito|r|particularly|
+najviše|r|the most|
+najbolje|r|the best|
+najgore|r|the worst|
+najbrže|r|the fastest|
+najradije|r|most gladly|
+radije|r|rather|
+rado|r|gladly|
+srpski|r|Serbian, in Serbian|
+engleski|r|English, in English|
+glasno|r|loudly|glasnije
+tiho|r|quietly|tiše
+jasno|r|clearly|jasnije
+tačno|r|exactly, correctly|tačnije
+pažljivo|r|carefully|pažljivije
+slobodno|r|freely, go ahead|
+besplatno|r|for free|
+ozbiljno|r|seriously|ozbiljnije
+srdačno|r|cordially|srdačnije
+žao|r|sorry|
+hladno|r|cold|hladnije
+toplo|r|warm(ly)|toplije
+vruće|r|hot|
+skupo|r|expensively|skuplje
+jeftino|r|cheaply|jeftinije
+visoko|r|high|više
+duboko|r|deeply|dublje
+važno|r|important|važnije
+moguće|r|possible|
+potrebno|r|necessary|
+zabranjeno|r|forbidden|
+drugačije|r|differently|
+slučajno|r|by accident|
+namerno|r|on purpose|
+svejedno|r|all the same|
+dalje|r|further|
+međutim|r|however|
+dakle|r|so, therefore|
+pre_svega|r|above all|
+otprilike|r|roughly|
+oko#2|r|about|
+godišnje|r|yearly|
+nedeljno|r|weekly|
+dnevno|r|daily|
+srećno|r|good luck; happily|srećnije
+prijatno|r|enjoy your meal; pleasantly|
+prosto|r|simply|
+jednostavno|r|simply|jednostavnije
+direktno|r|directly|
+trenutno|r|currently|
+nemoguće|r|impossible|
+zanimljivo|r|interesting|zanimljivije
+smešno|r|funny|smešnije
+čudno|r|strange|čudnije
+dosadno|r|boring|dosadnije
+lepše|r|more nicely|
+nažalost|r|unfortunately|
+srećom|r|luckily|
+ubrzo|r|soon after|
+gotovo|r|almost; done|
+jedva|r|barely|
+nikud|r|nowhere (motion)|
+dosad|r|so far|
+odsad|r|from now on|
+dokle|r|how far, until when|
+donekle|r|to some extent|
+istovremeno|r|at the same time|
+navodno|r|allegedly|
+do_viđenja|x|goodbye|
+# conjunctions
+i|c|and, also|
+a|c|and, but (contrast)|
+ali|c|but|
+ili|c|or|
+pa|c|so, and then|
+te|c|and so|
+da|c|that; to; yes|
+jer|c|because|
+ako|c|if|
+što|c|that, which; why|
+iako|c|although|
+mada|c|although|
+dok|c|while, until|
+čim|c|as soon as|
+nego|c|but rather; than|
+već#2|c|but rather|
+ni|c|neither, not even|
+niti|c|nor|
+pošto|c|since, after; how much|
+kao|c|like, as|
+bez_obzira|c|regardless|
+zar|q|really? (surprise question)|
+budući#2|c|since, given that|
+premda|c|although|
+nek|q|let|
+neka|q|let|
+# particles
+ne|q|not, no|
+li|q|(question particle)|
+se|q|oneself; reflexive or impersonal marker|
+nemoj|q|don't|
+nemojte|q|don't (plural or polite)|
+hajde|q|come on|
+hajdemo|q|let's go|
+evo|q|here is|
+eto|q|there, see|
+eno|q|over there is|
+bilo|q|any (bilo ko: anyone)|
+god|q|ever (ko god: whoever)|
+bre|q|(emphasis, everyday)|
+čuj|x|listen|
+naime|r|namely|
+valjda|r|I suppose|
+hvala|x|thank you|
+molim|x|please; you're welcome; pardon?|
+izvolite|x|here you go; how can I help? (polite)|
+izvoli|x|here you go (familiar)|
+zdravo|x|hi|
+ćao|x|hi, bye|
+bravo|x|bravo|
+jao|x|oh no, ouch|
+e|x|hey, well|
+ej|x|hey|
+aha|x|aha|
+au|x|wow, ouch|
+ma|x|oh come on|
+ajde|x|come on (everyday)|
+važi|x|OK, deal|
+okej|x|okay|
+alo|x|hello (on the phone)|
+halo|x|hello (on the phone)|
+živeli|x|cheers|
+izvinite|x|excuse me (polite)|
+izvini|x|sorry (familiar)|
+oprostite|x|pardon me|
+pardon|x|pardon|
+bogami|x|honestly, by God|
+fala|x|thanks (nonstandard)|
+dobrodošli|x|welcome|
+hop|x|hop|
+bum|x|boom|
+mjau|x|meow|
+av|x|woof|
+ha|x|ha|
+eh|x|ah well|
+uh|x|phew|
+joj|x|oh dear|
+pola|r|half|
+nekuda|r|(to) somewhere|
+nikuda|r|(to) nowhere|
+odavde|r|from here|
+kud|r|where to|
+ikada|r|ever|
+odjednom|r|suddenly|
+sutradan|r|the next day|
+pomalo|r|a little, a bit|
+ipak|r|still, after all|
+svašta|r|all sorts of things|
+nekad|r|once, sometimes|
+upravo|r|just now, exactly|
+dvaput|r|twice|
+otkad|c|since (when)|
+otkako|c|since|
+l'|q|question word (spoken li)|

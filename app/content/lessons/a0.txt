@@ -1,0 +1,267 @@
+@ 1|spelling|A0|Latinica i pravopis|Alphabet and spelling
+can|I can write any Serbian word I hear, with the right letters.
+field|školske stvari
+words|škola đak čaša šolja žena ključ knjiga nedelja džemper reč
+dia|grid|Č č:čaša|Ć ć:kuća|Š š:škola|Ž ž:žena|Đ đ:đak|Dž dž:džemper|Lj lj:ljubav|Nj nj:knjiga
+card|One letter, one sound|Serbian spells exactly what it hears. There are 30 sounds and 30 letters, and nothing is silent. English lacks these eight. Two of them look like pairs, but *lj*, *nj* and *dž* each count as one letter.
+ex|Ovo je škola.|This is a school.
+ex|Ovo je ključ.|This is a key.
+card|Č or Ć, Đ or Dž|You can already hear the difference. On paper, learn it with the word: *kuća*, *noć* and *ćao* have the soft *ć*; *čaj*, *čovek* and *ključ* have the hard *č*. *Dž* is rare and mostly sits in borrowed words: *džemper*, *džep*.
+ex|Noć je.|It is night.
+ex|Čaj je vruć.|The tea is hot.
+text|Avion|The plane
+>|Ovo je Vuk.|This is Vuk.
+>|Vuk je u avionu.|Vuk is on the plane.
+>|Ovo je kofer, a ovo je pasoš.|This is a suitcase, and this is a passport.
+>|Noć je.|It is night.
+>|Beograd je blizu.|Belgrade is near.
+>|Vuk je umoran, ali srećan.|Vuk is tired, but happy.
+q|Gde je Vuk?|Where is Vuk?|U avionu.|U školi.|U kući.
+t|1|This is a school.|Ovo je škola.
+t|1|This is a glass.|Ovo je čaša.
+t|1|This is a key.|Ovo je ključ.
+t|2|The tea is hot.|Čaj je vruć. / Vruć je čaj.
+t|2|This is a woman, and this is a pupil.|Ovo je žena, a ovo je đak. / Ovo je žena, a ovo je učenik.|*A* joins two things you are contrasting. *I* simply adds.
+t|1|This is a book.|Ovo je knjiga.
+t|2|Belgrade is near.|Beograd je blizu. / Blizu je Beograd.
+write|Write five things you can see right now. Start each one with "Ovo je".
+speak|Name five things in the room. One breath each.|Ovo je sto. Ovo je knjiga. Ovo je ključ.|This is a table. This is a book. This is a key.
+life|Text one relative a word with č, ć, š, ž or đ in it, spelled with its proper marks.
+gen|spell nom-sg
+
+@ 2|greetings|A0|Pozdravi, ti i vi|Greetings, ti and vi
+can|I can greet anyone without insulting or flattering them by accident.
+field|pozdravi
+words|dan jutro veče noć gospođa gospodin baka komšija prijatelj hvala
+dia|people|ti:friends, family, kids:Kako si?|vi:strangers, elders, office:Kako ste?
+card|Two ways to say "you"|*Ti* is for people you are close to. *Vi* is for strangers, older people and anyone behind a counter. *Vi* always takes the plural verb, even when you are talking to one person: *Kako ste?*
+ex|Kako si, Marko?|How are you, Marko?
+ex|Kako ste, gospođo?|How are you, ma'am?
+card|Greeting by the clock|*Dobro jutro* until about ten, *dobar dan* until dusk, *dobro veče* after that. *Laku noć* only when someone is going to sleep. *Zdravo* and *ćao* are for people you call *ti*.
+ex|Dobro jutro, bako!|Good morning, Grandma!
+ex|Laku noć!|Good night!
+text|Aerodrom|The airport
+>Službenica|Dobro veče.|Good evening.
+>Vuk|Dobro veče. Izvolite, moj pasoš.|Good evening. Here you are, my passport.
+>Službenica|Hvala. Kako ste?|Thank you. How are you?
+>Vuk|Dobro sam, hvala. Kako ste vi?|I'm well, thank you. How are you?
+>Službenica|Odlično. Dobrodošli kući!|Excellent. Welcome home!
+>|Baka je ispred aerodroma.|Grandma is in front of the airport.
+>Baka|Vuče, sine! Kako si?|Vuk, my boy! How are you?
+>Vuk|Ćao, bako! Dobro sam! Kako si ti?|Hi, Grandma! I'm well! How are you?
+q|Kako Vuk pita baku?|How does Vuk ask his grandma?|Kako si ti?|Kako ste vi?|Ko si ti?
+t|1|Good morning, Grandma!|Dobro jutro, bako! / Dobro jutro, baba! / Dobro jutro, babo!
+t|1|How are you? (to a friend)|Kako si? / Kako si ti?
+t|1|How are you? (to a doctor)|Kako ste? / Kako ste vi?
+t|2|I am well, thank you.|Dobro sam, hvala. / (Ja) sam dobro, hvala. / Ja sam dobro, hvala.|*Sam* cannot open a sentence, so either *dobro* or *ja* has to go first.
+t|2|Good evening, ma'am. How are you?|Dobro veče, gospođo. Kako ste?
+t|1|Good night, Marko!|Laku noć, Marko!
+t|2|Here you are, ma'am. (handing her something)|Izvolite, gospođo.
+write|Write a greeting to three people: your grandma, your boss, your best friend. Ask each one how they are.
+speak|Greet a shop assistant, then greet your cousin. Hear the difference.|Dobar dan, gospođo. Kako ste? Ćao, Milice! Kako si?|Good day, ma'am. How are you? Hi, Milica! How are you?
+life|Next time you call an older relative who is not close family, use vi for the whole call.
+gen|tivi greet
+
+@ 3|biti|A0|Glagol biti: jesam, sam, nisam|To be: long, short and negative
+can|I can say who I am and who I am not.
+field|ljudi i poslovi
+words|biti student profesor lekar vozač Amerikanac Srbin umoran gladan spreman
+dia|train|Ja:0|sam:2|student:9
+card|Short is normal|The short forms do the daily work: *sam, si, je, smo, ste, su*. They are too light to stand first, so something else opens the sentence: *Ja sam gladan* or *Gladan sam*, never "Sam gladan".
+ex|Gladan sam.|I am hungry.
+ex|Mi smo ovde.|We are here.
+card|Long for questions and answers|The long forms *jesam, jesi, jeste, jesmo, jeste, jesu* can stand alone. Use them to ask and to answer yes. The negative is one word: *nisam, nisi, nije, nismo, niste, nisu*.
+dia|cols|short:sam;si;je;smo;ste;su|long:jesam;jesi;jeste;jesmo;jeste;jesu|not:nisam;nisi;nije;nismo;niste;nisu
+ex|Jesi li gladan? Jesam.|Are you hungry? I am.
+ex|Nisam umoran.|I am not tired.
+text|U kolima|In the car
+>Baka|Vuče, jesi li umoran?|Vuk, are you tired?
+>Vuk|Nisam umoran, ali sam gladan.|I'm not tired, but I am hungry.
+>Baka|Odlično! Ručak je spreman.|Excellent! Lunch is ready.
+>Vuk|Ko je vozač?|Who is the driver?
+>Zoran|Ja sam Zoran. Ja sam tvoj ujak!|I'm Zoran. I'm your uncle!
+>Vuk|Ujače! Nisi više mlad!|Uncle! You're not young any more!
+>Zoran|A ti nisi više mali.|And you're not little any more.
+>Baka|Vi ste isti. Obojica ste gladni.|You two are the same. You're both hungry.
+q|Ko je Zoran?|Who is Zoran?|Vukov ujak.|Vukov brat.|Lekar.
+t|1|I am hungry.|Gladan sam. / Ja sam gladan.
+t|1|I am not tired.|Nisam umoran. / Ja nisam umoran.
+t|2|Are you ready? (to a friend)|Jesi li spreman? / Jesi li ti spreman? / Da li si spreman?
+t|2|We are not students.|Nismo studenti. / Mi nismo studenti.
+t|2|She is a doctor.|Ona je lekar. / Ona je lekarka. / Ona je doktorka. / Ona je doktor.
+t|1|They are here.|Oni su ovde. / One su ovde. / Ovde su. / Oni su tu. / Tu su.
+t|3|I am an American, but I am also a Serb.|Ja sam Amerikanac, ali sam i Srbin. / Amerikanac sam, ali sam i Srbin. / Ja sam Amerikanac, ali ja sam i Srbin.|After *ali* the short form slides right in: *ali sam*. *Ali* counts as the first position.
+write|Write four sentences: two things you are, two things you are not.
+speak|Introduce yourself: who you are, what you do, what you are not.|Ja sam Marko. Ja sam student. Nisam lekar.|I'm Marko. I'm a student. I'm not a doctor.
+life|Answer someone's next yes-or-no question with a single long form: jesam or nisam.
+gen|biti
+
+@ 4|gender|A0|Rod imenica|Noun gender
+can|I can tell a noun's gender from its last letter.
+field|kuća
+words|sto stolica soba prozor vrata kuća selo more grad kafa
+dia|cols|muški (m):grad;stan;prozor;ends in a consonant|ženski (f):kuća;soba;kafa;ends in -a|srednji (n):selo;more;pivo;ends in -o or -e
+card|The last letter tells you|A consonant means masculine, *-a* means feminine, *-o* or *-e* means neuter. That covers over nine words in ten. Everything around the noun copies its gender: *moj grad, moja kuća, moje selo*.
+ex|Moj stan je mali.|My apartment is small.
+ex|Moja soba je mala.|My room is small.
+ex|Moje selo je malo.|My village is small.
+card|The rebels|Men are masculine even in *-a*: *tata, deda, kolega, komšija*. A handful of feminine words end in a consonant: *noć, reč, stvar, ljubav, so*. Learn those with *moja* glued to the front: *moja reč*.
+ex|Moj deda je bio učitelj.|My grandpa was a teacher.
+ex|Noć je hladna.|The night is cold.
+text|Bakin stan|Grandma's apartment
+>|Bakin stan je mali, ali lep.|Grandma's apartment is small but nice.
+>|Kuhinja je topla.|The kitchen is warm.
+>|Sto je veliki, a stolica je stara.|The table is big, and the chair is old.
+>|Moja soba je mala i čista.|My room is small and clean.
+>|Prozor je otvoren.|The window is open.
+>|More nije blizu, ali reka jeste.|The sea is not near, but the river is.
+>|Na zidu je slika. To je moj deda.|On the wall there is a picture. That is my grandpa.
+q|Ko je na slici?|Who is in the picture?|Deda.|Ujak.|Vuk.
+t|1|My room is small.|Moja soba je mala. / Soba mi je mala.
+t|1|My city is big.|Moj grad je veliki. / Moj grad je velik.
+t|2|The sea is cold.|More je hladno. / Hladno je more.
+t|2|My grandpa is old.|Moj deda je star. / Deda mi je star.|*Deda* ends in *-a* but he is a man, so *moj* and *star* are masculine.
+t|2|The night is long.|Noć je duga. / Noć je dugačka.|*Noć* ends in a consonant but is feminine.
+t|1|The coffee is hot.|Kafa je vruća. / Vruća je kafa.
+t|2|My village is beautiful.|Moje selo je lepo. / Moje selo je prelepo.
+write|Describe your home in five sentences. Use one masculine, one feminine and one neuter noun.
+speak|Walk around a room and say "moj", "moja" or "moje" before everything you see.|Moj sto. Moja stolica. Moje ogledalo.|My table. My chair. My mirror.
+life|Put a sticky note on three things at home with moj, moja or moje and the word.
+gen|gender adj-nom
+
+@ 5|nominative|A0|Nominativ: ovo je, to je|Nominative: this is, that is
+can|I can point at things and people and name them.
+field|porodica
+words|ovaj taj majka otac brat sestra porodica slika kutija čovek
+dia|slots|Baka:N:who does it|čita:-:does what
+card|The name form|Nominative is the dictionary form. It names whoever does the action. Ask *ko? šta?* The word after "is" is nominative too: *To je moja sestra.*
+ex|Baka čita.|Grandma is reading.
+ex|To je moja sestra.|That is my sister.
+card|Ovo je, to je, ono je|To point, use the neuter: *ovo* is near me, *to* is near you or already mentioned, *ono* is over there. It never changes, whatever comes after: *Ovo je brat. Ovo je sestra. Ovo su roditelji.*
+dia|scale|ovo:near me|to:near you|ono:over there
+ex|Ovo su moji roditelji.|These are my parents.
+ex|Ono je Dunav.|That over there is the Danube.
+text|Stara slika|The old picture
+>Vuk|Bako, ko je ovo?|Grandma, who is this?
+>Baka|To je tvoj deda Dušan.|That is your grandpa Dušan.
+>Vuk|A ko je ono?|And who is that over there?
+>Baka|Ono je njegova škola. Deda je bio učitelj.|That is his school. Grandpa was a teacher.
+>Vuk|A šta je ovo?|And what is this?
+>Baka|To je stara kutija.|That is an old box.
+>Vuk|Šta je unutra?|What is inside?
+>Baka|Ne znam, sine. Ključ nije ovde.|I don't know, dear. The key is not here.
+q|Šta je bio deda Dušan?|What was Grandpa Dušan?|Učitelj.|Lekar.|Vozač.
+t|1|This is my brother.|Ovo je moj brat. / To je moj brat.
+t|1|That is my mother.|To je moja majka. / To je moja mama. / Ono je moja majka. / Ono je moja mama.
+t|2|These are my parents.|Ovo su moji roditelji. / To su moji roditelji.|*Ovo* stays neuter singular. Only the verb becomes plural.
+t|1|Who is that?|Ko je to? / Ko je ono?
+t|1|What is this?|Šta je ovo? / Šta je to?
+t|2|The box is old, but the key is new.|Kutija je stara, ali ključ je nov. / Kutija je stara, ali je ključ nov. / Kutija je stara, a ključ je nov.
+t|2|That is not my father.|To nije moj otac. / To nije moj tata. / Ono nije moj otac.
+write|Describe a family photo. Who is who? Six sentences starting with ovo, to or ono.
+speak|Hold up a photo and explain who is in it.|Ovo je moja baka. To je moj brat. Ono je naša kuća.|This is my grandma. That's my brother. That over there is our house.
+life|Ask a parent about one old photo: Ko je ovo?
+gen|nom-sg gender
+
+@ 6|vocative|A0|Vokativ: dozivanje|Vocative: calling people
+can|I can call people by name the way natives do.
+field|porodica
+words|sestra brat sin drug gospodin gospođa komšija učiteljica prijatelj srce
+dia|fan|sestr|a:N:the name|o:V:calling her
+card|Calling is its own case|When you call out to someone, the ending changes. Feminine *-a* becomes *-o*: *sestra, sestro*. Longer words in *-ica* take *-e*: *učiteljice*. Masculine words add *-e*: *brate, gospodine*.
+ex|Sestro, gde si?|Sister, where are you?
+ex|Gospodine, izvolite!|Sir, here you are!
+card|Sound changes on the way|Before that *-e*, k becomes č, g becomes ž, h becomes š: *Vuk, Vuče; drug, druže; Bog, Bože*. After soft consonants use *-u*: *prijatelju, mužu*. Most two-syllable names stay put: *Ana, Marko, Jovana*.
+dia|fan|druž|e:V:drug + e, and g turns into ž
+ex|Vuče, dođi!|Vuk, come here!
+ex|Prijatelju, hvala!|Thank you, my friend!
+text|Pijaca|The market
+>Prodavac|Gospođo, izvolite! Jabuke su odlične!|Ma'am, how can I help? The apples are excellent!
+>Baka|Komšija, pošto su jabuke?|Neighbour, how much are the apples?
+>Prodavac|Sto dinara, komšinice.|A hundred dinars, neighbour.
+>Baka|Vuče, sine, gde si?|Vuk, dear, where are you?
+>Vuk|Ovde sam, bako!|I'm here, Grandma!
+>Milica|Brate! Jesi li to ti?|Brother! Is that you?
+>Vuk|Milice! Sestro! Kako si?|Milica! Sister! How are you?
+>Milica|Bože, kako si visok!|God, how tall you are!
+q|Kako Vuk zove Milicu?|What does Vuk call Milica?|Sestro.|Gospođo.|Bako.
+t|1|Sister, where are you?|Sestro, gde si?
+t|1|Good day, sir.|Dobar dan, gospodine.
+t|2|Vuk, come here!|Vuče, dođi! / Vuče, dođi ovamo! / Vuče, dođi ovde!
+t|2|Thank you, my friend! (to a man)|Hvala, prijatelju! / Hvala ti, prijatelju! / Hvala, druže! / Hvala, prijatelju moj!
+t|2|Brother, are you hungry?|Brate, jesi li gladan? / Brate, da li si gladan?
+t|2|Teacher, I am ready. (to a female primary teacher)|Učiteljice, spreman sam. / Učiteljice, ja sam spreman.
+t|2|Son, lunch is ready.|Sine, ručak je spreman. / Sine, ručak je gotov.
+write|Write one line each to your brother, your grandma, a waiter and your boss. Start with calling them.
+speak|Call five family members to the table.|Mama! Tata! Bako! Brate! Sestro! Ručak je spreman!|Mom! Dad! Grandma! Brother! Sister! Lunch is ready!
+life|Call someone by the proper vocative today: brate, sestro, bako, komšija.
+gen|voc
+
+@ 7|numbers|A0|Brojevi i koliko je sati|Numbers and telling time
+can|I can count to a thousand and tell the time.
+field|brojevi
+words|broj sat minut sto#2 hiljada jedan pola četvrt autobus sada
+dia|grid|1:jedan|2:dva|3:tri|4:četiri|5:pet|6:šest|7:sedam|8:osam|9:devet|10:deset|11:jedanaest|12:dvanaest|14:četrnaest|16:šesnaest|20:dvadeset
+card|Build them like bricks|11 to 19 end in *-naest*: *dvanaest, petnaest*. Tens end in *-deset*: *trideset, pedeset*. Watch four that shrink: *četrnaest, šesnaest, četrdeset, šezdeset*. Then just stack: *dvadeset pet, sto trideset dva*.
+ex|Imam dvadeset pet godina.|I am twenty-five years old.
+ex|Broj je sto trideset dva.|The number is a hundred and thirty-two.
+card|Telling the time|*Koliko je sati?* One is *jedan sat*, two to four are *sata*, five and up are *sati*. Half past: *osam i trideset* or *pola devet*, which means half an hour before nine.
+dia|clock|1:00:jedan sat|3:00:tri sata|8:00:osam sati|8:30:pola devet
+ex|Sada je osam sati.|It is eight o'clock now.
+ex|Autobus je u pola devet.|The bus is at half past eight.
+text|Autobus|The bus
+>|Sada je sedam i trideset.|It is seven thirty now.
+>|Vuk je na stanici.|Vuk is at the stop.
+>Vuk|Izvinite, koliko je sati?|Excuse me, what time is it?
+>Žena|Pola osam.|Half past seven.
+>Vuk|Hvala. Kad je autobus?|Thank you. When is the bus?
+>Žena|Autobus broj dvadeset šest je u osam manje pet.|Bus number twenty-six is at five to eight.
+>|Vuk broji: jedan, dva, tri, četiri.|Vuk counts: one, two, three, four.
+>|Osam sati je. Autobus nije ovde.|It is eight o'clock. The bus is not here.
+>Žena|To je Beograd, sine!|That's Belgrade for you, dear!
+q|Koji autobus Vuk čeka?|Which bus is Vuk waiting for?|Dvadeset šest.|Šesnaest.|Trideset dva.
+t|1|What time is it?|Koliko je sati?
+t|2|It is five o'clock now.|Sada je pet sati. / Sad je pet sati. / Pet sati je sada. / Sada je pet.
+t|2|It is three o'clock.|Tri sata je. / Sada je tri sata. / Tri je sata. / Sad je tri sata.|Two, three and four take *sata*. Five and up take *sati*.
+t|2|I am thirty years old.|Imam trideset godina. / Ja imam trideset godina.|Serbian *has* years: *imam*.
+t|3|The bus is at half past eight.|Autobus je u pola devet. / Autobus je u osam i trideset. / Autobus je u osam i po.|*Pola devet* looks forward: halfway to nine.
+t|1|A hundred and forty-six.|Sto četrdeset šest.
+t|2|It is one o'clock.|Jedan sat je. / Sada je jedan sat. / Sad je jedan sat. / Jedan je sat.
+write|Write out your phone number, your age and what time you get up, all in words.
+speak|Read the current time aloud, then say the time in one hour.|Sada je pola pet. Za jedan sat je pola šest.|It's half past four. In one hour it is half past five.
+life|Switch your phone's clock widget or voice assistant to 24-hour time and read it in Serbian all day.
+gen|num clock
+
+@ 8|imati|A0|Imati i nemati|To have and not have
+can|I can say what I have, what I lack, and what there is.
+field|svakodnevne stvari
+words|imati nemati vreme novac pas mačka telefon karta posao pitanje
+dia|slots|Vuk:N:who has|ima:-:has|ključ:A:what
+card|One verb, two jobs|*Imam* means "I have". On its own, *ima* also means "there is": *Ima li kafe?* The negative is one word: *nemam, nemaš, nema, nemamo, nemate, nemaju*.
+ex|Imam jedno pitanje.|I have one question.
+ex|Ima li ovde bioskop?|Is there a cinema here?
+card|Nema pulls the genitive|The thing you have is accusative: *imam vreme, imam psa*. The thing you do not have goes into the genitive: *nemam vremena, nemam psa*. You will drill this later. For now, learn the phrases whole.
+dia|cols|imam +:knjigu;brata;posao|nemam +:knjige;brata;posla
+ex|Nemam vremena.|I have no time.
+ex|Nema problema.|No problem.
+text|Šta ima?|What's up?
+>Milica|Ćao, Vuče! Šta ima?|Hi, Vuk! What's up?
+>Vuk|Nema ništa novo. Imam jedno pitanje.|Nothing new. I have one question.
+>Milica|Reci!|Tell me!
+>Vuk|Baka ima staru kutiju, ali nema ključ.|Grandma has an old box, but she doesn't have the key.
+>Milica|Tata ima ključeve. Ima ih dvadeset!|Dad has keys. He has twenty of them!
+>Vuk|Imaš li vremena danas?|Do you have time today?
+>Milica|Nemam danas. Imam posla. Imam vremena sutra.|Not today. I have work to do. I have time tomorrow.
+>Vuk|Nema problema. Do sutra!|No problem. Until tomorrow!
+q|Šta baka nema?|What doesn't Grandma have?|Ključ.|Kutiju.|Vremena.
+t|1|I have a question.|Imam pitanje. / Imam jedno pitanje. / Ja imam pitanje.
+t|1|I have a dog.|Imam psa. / Ja imam psa.
+t|2|I don't have time.|Nemam vremena. / Ja nemam vremena. / Nemam vreme.
+t|2|Do you have a brother? (to a friend)|Imaš li brata? / Da li imaš brata? / Imaš brata?
+t|2|There is no problem.|Nema problema. / Nije problem.
+t|2|She has a dog, but she doesn't have a cat.|Ona ima psa, ali nema mačku. / Ona ima psa, ali nema mačke. / Ima psa, ali nema mačku. / Ima psa, ali nema mačke.
+t|2|We have two tickets.|Imamo dve karte. / Mi imamo dve karte. / Imamo dve ulaznice.
+write|Write three things you have, three things you don't have, and one thing you wish there were in your city.
+speak|Empty your pockets or bag and say what you have.|Imam telefon, imam ključ i novčanik. Nemam kišobran.|I have a phone, I have a key and a wallet. I don't have an umbrella.
+life|Answer the next "Šta ima?" with something other than "ništa".
+gen|imati acc-sg

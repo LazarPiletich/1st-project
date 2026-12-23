@@ -1,0 +1,684 @@
+@ 53|koji-1|B1|Koji, koja, koje: nominativ i akuzativ|Which and who: nominative and accusative
+can|I can join two sentences about the same person or thing.
+field|ljudi koje znam
+words|koji čovek knjiga film pas komšija živeti upoznati voleti ponos
+dia|hook|Čovek|koji:N:radi ovde|koga:A:sam upoznao
+card|One word for who, which and that|*Koji* does all three jobs. Gender and number come from the word it points back to. Case comes from its own job inside its clause. Two bosses, one word.
+ex|To je žena koja živi ovde.|That is the woman who lives here.
+ex|Knjiga koju čitam je dobra.|The book that I'm reading is good.
+card|Subject or object?|If *koji* does the action, it is nominative: *film koji me zanima*. If the action hits it, accusative: *knjigu koju čitam*. A living masculine takes *koga* or *kojeg*: *čovek koga znam*.
+dia|cols|does it:čovek koji;žena koja;dete koje|gets it:čovek kojeg;žena koju;dete koje
+ex|Čovek koga čekam kasni.|The man I'm waiting for is late.
+card|Never drop it|English says "the book I'm reading". Serbian must say *koju*. There is no silent version. And little words jump right behind it: *film koji sam gledao, žena koja mi se javila*.
+ex|Film koji sam gledao bio je dug.|The film I watched was long.
+text|Ljudi oko stola|The people around the table
+>|Vuk piše spisak ljudi koji mogu da pomognu.|Vuk is writing a list of people who can help.
+>Vuk|Milan, koji sve pamti. Baka, koja sve kuva.|Milan, who remembers everything. Grandma, who cooks everything.
+>Milica|Stefan, koji sve naplaćuje.|Stefan, who charges for everything.
+>Stefan|Ja sam advokat kojeg si dobila besplatno.|I'm a lawyer you got for free.
+>Milica|A dečaci koje je deda učio? Gde su oni?|And the boys Grandpa taught? Where are they?
+>Baka|Jedan je umro. Drugi{Ns} živi{=živeti p} u Nemačkoj. Šalje čestitke koje niko ne razume.|One died. The other lives in Germany. He sends cards that nobody understands.
+>Vuk|Zašto?|Why?
+>Baka|Piše ih na nemačkom. Čovek kojeg je Dušan naučio da piše!|He writes them in German. A man Dušan taught to write!
+q|Šta šalje čovek iz Nemačke?|What does the man in Germany send?|Čestitke.|Novac.|Knjige.
+t|1|That is the woman who works here.|To je žena koja radi ovde. / To je žena koja ovde radi.
+t|2|The book that I am reading is interesting.|Knjiga koju čitam je zanimljiva. / Zanimljiva je knjiga koju čitam.|The book is what I read, so *koju*, even though *knjiga* itself is nominative.
+t|2|I know a man who speaks five languages.|Znam čoveka koji govori pet jezika. / Poznajem čoveka koji govori pet jezika.
+t|3|The man you are waiting for is not coming. (to a friend)|Čovek kojeg čekaš ne dolazi. / Čovek koga čekaš ne dolazi. / Čovek koga čekaš neće doći. / Čovek kojeg čekaš neće doći.
+t|2|The film that I watched was too long. (you, a man)|Film koji sam gledao bio je predug. / Film koji sam gledao je bio predug. / Film koji sam gledao bio je previše dug.
+t|3|Those are the people who helped me.|To su ljudi koji su mi pomogli. / Ovo su ljudi koji su mi pomogli.|Right after *koji* comes the train: *su mi*.
+t|2|Where are the keys I bought yesterday? (you, a man)|Gde su ključevi koje sam kupio juče? / Gde su ključevi koje sam juče kupio?
+write|Describe six people from your life in one sentence each, always with koji, koja or koje.
+speak|Describe a film without its name so a friend can guess it.|To je film u kome jedan čovek traži psa koji zna gde je blago.|It's a film in which a man looks for a dog that knows where the treasure is.
+life|Point at five things today and say "To je ... koji/koja/koje ...".
+gen|koji
+
+@ 54|koji-2|B1|Koji: genitiv i dativ|Which and who: genitive and dative
+can|I can say whose, about whom, to whom and from which.
+field|odnosi
+words|koji čiji grad firma prijatelj bojati verovati zavisiti sećati dugovati
+dia|hook|Žena|od koje:G:sam kupio auto|kojoj:D:verujem
+card|The preposition comes first|English leaves it dangling: "the man I bought it from". Serbian puts it in front: *čovek od koga sam kupio auto, grad iz kog dolazim*. A preposition can never end a sentence.
+ex|Čovek od koga sam kupio auto je pošten.|The man I bought the car from is honest.
+card|Genitive and dative forms|Masculine and neuter genitive: *kojeg, kog, koga*; dative *kojem, kom, kome*. Feminine: *koje* and *kojoj*. Plural: *kojih* and *kojima*. Which one is decided by the verb inside: *bojim se* wants G, *verujem* wants D.
+dia|cols|G:od kojeg;od koje;od kojih|D:kojem;kojoj;kojima
+ex|Žena kojoj verujem radi u opštini.|The woman I trust works at the municipality.
+card|Whose|"Whose" is *čiji, čija, čije*, and it agrees with the thing owned: *čovek čija je kuća gorela*. Bookish style also uses the genitive: *čovek kuća kojeg...*. Use *čiji*.
+ex|To je dečak čiji otac radi sa mnom.|That's the boy whose father works with me.
+text|Nemac iz sela|The German from the village
+>|Čovek kojem je Vuk pisao zove se Radovan.|The man Vuk wrote to is called Radovan.
+>|Živi u gradu iz kojeg dolaze najbolji automobili.|He lives in the city from which the best cars come.
+>|Odgovorio je posle tri dana, na srpskom kojeg se jedva seća.|He answered after three days, in a Serbian he barely remembers.
+>Radovan|„Dušan je bio čovek kojem dugujem sve.“|"Dušan was the man I owe everything to."
+>Radovan|„Imam papir od kojeg nikad nisam imao koristi. Možda će vama trebati.“|"I have a paper that was never any use to me. Maybe you will need it."
+>Vuk|Kakav papir?|What kind of paper?
+>|Na slici koju je poslao bio je pečat isti kao u arhivi.|In the photo he sent there was a stamp, the same as in the archive.
+>Stefan|Brate, to je ugovor. Onaj čija kopija leži kod Stane{=Stana}.|Brother, that's the contract. The one whose copy is at Stana's.
+q|Šta ima Radovan?|What does Radovan have?|Ugovor.|Ključ.|Sliku škole.
+t|2|The city I come from is small.|Grad iz kojeg dolazim je mali. / Grad iz kog dolazim je mali. / Grad iz koga dolazim je mali.|The preposition goes in front, never at the end.
+t|2|The woman I trust works here.|Žena kojoj verujem radi ovde. / Žena kojoj verujem ovde radi.
+t|3|That is the man I bought the car from. (you, a man)|To je čovek od kojeg sam kupio auto. / To je čovek od koga sam kupio auto. / To je čovek od kog sam kupio auto. / To je čovek od koga sam kupio kola. / To je čovek od kojeg sam kupio kola.
+t|2|I have a friend whose brother is a doctor.|Imam druga čiji je brat lekar. / Imam prijatelja čiji je brat lekar. / Imam prijatelja čiji brat je lekar. / Imam druga čiji je brat doktor. / Imam drugaricu čiji je brat lekar.
+t|3|The people to whom we sent the invitation did not answer.|Ljudi kojima smo poslali pozivnicu nisu odgovorili.
+t|3|The only thing I am afraid of is silence.|Jedina stvar koje se bojim je tišina. / Jedino čega se bojim je tišina.|*Bojati se* takes genitive, so *koje*.
+write|Write about someone you trust, someone you owe something to, and someone you can hardly remember.
+speak|Talk about the person who had the greatest influence on you.|To je čovek kojem dugujem sve i od kojeg sam mnogo naučio.|That's the man I owe everything to and from whom I learned a lot.
+life|Ask someone: Ko je osoba kojoj najviše veruješ?
+gen|koji-gd
+
+@ 55|koji-3|B1|Koji: instrumental i lokativ|Which and who: instrumental and locative
+can|I can say with whom, about which and in which.
+field|mesta i priče
+words|koji s kancelarija zgrada priča razgovarati sedeti kutija kolega problem
+dia|hook|Kuća|u kojoj:L:sam rastao|s kojom:I:nešto radiš
+card|Where it happened|*Kuća u kojoj živim, grad u kojem radim, sto na kojem je knjiga*. Locative forms: *kojem, kom* and *kojoj*, plural *kojima*. For places you can also just say *gde*: *kuća gde živim*.
+ex|Ovo je kuća u kojoj sam rastao.|This is the house I grew up in.
+card|With whom, with what|*Čovek s kojim radim, žena s kojom razgovaram, ljudi s kojima putujem*. A tool goes bare here too: *olovka kojom pišem*.
+dia|cols|I:s kojim;s kojom;s kojima|L:o kojem;o kojoj;o kojima
+ex|Ljudi s kojima radim su iz Niša.|The people I work with are from Niš.
+card|About|*Film o kojem svi pričaju, žena o kojoj sam ti pričao*. All of *koji* in one line: *koji, kojeg, kojem, kojeg, kojim, o kojem*. It bends just like *novi*.
+ex|To je film o kom svi pričaju.|That's the film everyone is talking about.
+text|Kancelarija broj jedan|Office number one
+>|Zgrada u kojoj radi firma „Tara Lux{?}“ ima fontanu u kojoj plivaju ribe.|The building where the company "Tara Lux" works has a fountain with fish swimming in it.
+>|Čovek s kojim su razgovarali zvao se Goran.|The man they talked to was called Goran.
+>Goran|Škola o kojoj pričate je ruševina, zar ne?|The school you're talking about is a ruin, isn't it?
+>Jelena|To je škola u kojoj je moja majka naučila da čita.|It's the school in which my mother learned to read.
+>Goran|Lepo. Nudimo cenu o kojoj se ne razgovara.|Nice. We're offering a price that is not up for discussion.
+>|Olovka kojom je potpisivao bila je od zlata.|The pen he signed with was made of gold.
+>Vuk|Hvala, ali vlasnik s kojim treba da razgovarate nije ovde.|Thanks, but the owner you need to talk to isn't here.
+>Goran|A gde je?|And where is he?
+>Vuk|Ima ih troje. Jedna od njih je baš ljuta.|There are three of them. One of them is really angry.
+q|O čemu Goran ne želi da razgovara?|What does Goran not want to discuss?|O ceni.|O ribama.|O školi.
+t|2|This is the house in which I grew up. (you, a man)|Ovo je kuća u kojoj sam rastao. / Ovo je kuća u kojoj sam odrastao. / Ovo je kuća gde sam odrastao. / To je kuća u kojoj sam odrastao.
+t|2|The people I work with are nice.|Ljudi s kojima radim su fini. / Ljudi sa kojima radim su fini. / Ljudi sa kojima radim su dobri. / Ljudi s kojima radim su dobri. / Ljudi s kojima radim su prijatni.
+t|2|That is the film everyone is talking about.|To je film o kojem svi pričaju. / To je film o kom svi pričaju. / To je film o kome svi pričaju.
+t|2|The pen I write with is old.|Olovka kojom pišem je stara.|A tool stays bare, even inside *koji*: *kojom*, no *sa*.
+t|3|The colleague I talked to yesterday is sick today. (a woman; you, a man)|Koleginica s kojom sam juče razgovarao danas je bolesna. / Koleginica sa kojom sam juče razgovarao danas je bolesna. / Koleginica s kojom sam juče razgovarao je danas bolesna. / Koleginica sa kojom sam juče razgovarao je danas bolesna. / Koleginica s kojom sam razgovarao juče je danas bolesna.
+t|3|The problems we are talking about are not new.|Problemi o kojima pričamo nisu novi. / Problemi o kojima govorimo nisu novi. / Problemi o kojima razgovaramo nisu novi.
+write|Describe your school: the building in which, the people with whom, the teacher about whom...
+speak|Describe the place where you feel best.|To je klupa na kojoj uvek sedim, pored reke u kojoj sam naučio da plivam.|It's the bench I always sit on, by the river where I learned to swim.
+life|Finish this aloud about a real person: To je čovek s kojim...
+gen|koji-il
+
+@ 56|sto-gde|B1|Rečenice sa što i gde|Clauses with što and gde
+can|I can refer to a whole idea, to everything, and to places.
+field|mišljenje
+words|što gde kad taj ništa mesto istina drag žao
+dia|cols|points at a noun:čovek koji;kuća koja|points at an idea:sve što;ono što;to što
+card|What, that which|After *sve, ništa, nešto, ono, to* use *što*, not *koji*: *sve što znam, ono što kažeš, ništa što vidim*. *Što* also picks up a whole sentence: *Kasnio je, što me nije iznenadilo.*
+ex|Sve što imam je ovde.|Everything I have is here.
+ex|Nije došao, što je čudno.|He didn't come, which is strange.
+card|Što bends too|*Ono čega se bojim* (G), *ono o čemu pričam* (L), *ono čime se bavim* (I). The verb inside decides, just as with *koji*.
+dia|hook|Ono|što:A:volim|čega:G:se bojim|o čemu:L:pričamo
+ex|Ono o čemu pričaš nije problem.|What you're talking about is not a problem.
+card|Glad that, sorry that|*Drago mi je što si došao. Žao mi je što kasnim. Hvala što ste zvali.* Feelings about a fact use *što*. And *gde* works for places: *mesto gde smo se upoznali*.
+ex|Drago mi je što si ovde.|I'm glad you're here.
+text|Ono što nije rekao|What he didn't say
+>|Sve što je Mira htela da kaže stalo je u jedno popodne.|Everything Mira wanted to say fit into one afternoon.
+>Mira|Ono što me je bolelo nije bila škola. Nego to što si ćutao.|What hurt me wasn't the school. It was that you kept silent.
+>Milan|Žao mi je što nisam znao da pričam.|I'm sorry I didn't know how to talk.
+>Mira|Otišla sam, a ti nisi rekao ništa što bi me zadržalo.|I left, and you didn't say anything that would have kept me.
+>Milan|Rekao sam: „Ponesi džemper.“|I said: "Take a sweater."
+>|Mira je zastala.|Mira paused.
+>Mira|To jeste nešto što bi ti rekao umesto „volim te“.|That is something you'd say instead of "I love you".
+>Milan|Je l' ga imaš još?|Do you still have it?
+>Mira|Na meni je, tata.|I'm wearing it, Dad.
+q|Šta je Mira obukla?|What is Mira wearing?|Stari džemper.|Novu haljinu.|Kaput.
+t|1|Everything I know, I learned here. (you, a man)|Sve što znam naučio sam ovde. / Sve što znam sam naučio ovde. / Sve što znam, naučio sam ovde.
+t|2|I am glad that you came. (to a male friend)|Drago mi je što si došao. / Drago mi je da si došao.
+t|2|He was late, which is strange.|Kasnio je, što je čudno. / Zakasnio je, što je čudno. / On je kasnio, što je čudno.
+t|2|What you are saying is not true. (to a friend)|To što kažeš nije istina. / Ono što kažeš nije istina. / To što govoriš nije istina. / Ono što govoriš nije istina.
+t|3|That is what I'm afraid of.|To je ono čega se bojim. / Toga se bojim. / Ovo je ono čega se bojim.|The idea is *ono*, and *bojati se* wants genitive: *čega*.
+t|2|Is this the place where they met?|Je li ovo mesto gde su se upoznali? / Da li je ovo mesto gde su se upoznali? / Je l' ovo mesto gde su se upoznali?
+t|2|Thank you for calling. (polite)|Hvala što ste zvali. / Hvala vam što ste zvali. / Hvala što ste se javili. / Hvala na pozivu.
+write|Finish ten times: Ono što volim kod... / Ono što ne podnosim...
+speak|Thank someone for three things and regret two.|Hvala ti što si me čekao. Žao mi je što nisam došao ranije.|Thank you for waiting for me. I'm sorry I didn't come earlier.
+life|Say "Drago mi je što..." to someone today and mean it.
+gen|sto
+
+@ 57|conditional-1|B1|Potencijal: bih, bi, bismo|The conditional: forms
+can|I can be polite, hypothetical and wishful.
+field|želje i ljubaznost
+words|biti voleti želeti moći hteti pitati ljubazan restoran račun čaša
+dia|train|Ja:0|bih:2|ti:3|to:4|rekao:9
+card|Bih plus the past form|*Ja bih, ti bi, on bi, mi bismo, vi biste, oni bi* plus the same *-o, -la* form as the past: *ja bih došao, ona bi došla*. *Bih* rides in car two, like *sam*.
+ex|Ja bih kafu.|I'd like a coffee.
+ex|Voleo bih da putujem.|I would like to travel.
+card|Belgrade shortcut|You will hear *mi bi, vi bi* and *ja bi* everywhere. In writing and in an interview, keep *bih, bismo, biste*. Your ear says "bi" for all of them. Your pen should not.
+dia|cols|write:ja bih;mi bismo;vi biste|hear:ja bi;mi bi;vi bi
+ex|Mi bismo platili, molim vas.|We'd like to pay, please.
+card|Soft questions|*Da li biste mi pomogli? Mogli biste da sednete. Hteo bih da vas pitam...* It turns an order into a request. Aspect still counts: *pomogao bih ti* is once, *pomagao bih ti* is again and again.
+dia|scale|Daj mi to:blunt|Možeš li mi dati:normal|Da li biste mi dali:polite
+ex|Da li biste zatvorili prozor?|Would you close the window?
+text|Večera kod Mire|Dinner at Mira's
+>|Vuk upoznaje Jelenine roditelje. Nosi cveće i kravatu.|Vuk is meeting Jelena's parents. He's carrying flowers and wearing a tie.
+>Petar|Dobro veče. Izvolite, sedite. Šta biste popili?|Good evening. Please, sit down. What would you like to drink?
+>Vuk|Popio bih vodu, ako može.|I'd have some water, if I may.
+>Petar|Vodu? Ja bih na vašem mestu uzeo rakiju.|Water? In your place I'd take a rakija.
+>Jelena|Tata, on bi najradije pobegao kući.|Dad, he'd most like to run away home.
+>Mira|Pustite čoveka. Vuče, da li bi ti probao moju sarmu?|Leave the man alone. Vuk, would you try my sarma?
+>Vuk|Probao bih, gospođo. I pojeo bih sve.|I'd try it, ma'am. And I'd eat all of it.
+>Petar|E, tako bi i ja odgovorio!|Now that's how I'd answer too!
+q|Šta je Vuk tražio da popije?|What did Vuk ask to drink?|Vodu.|Rakiju.|Kafu.
+t|1|I would like a coffee, please. (you, a man; with "voleo" or without a verb)|Ja bih kafu, molim. / Ja bih kafu, molim vas. / Voleo bih kafu, molim. / Hteo bih kafu, molim vas. / Hteo bih kafu, molim. / Želeo bih kafu, molim vas.
+t|2|We would like to pay.|Mi bismo platili. / Mi bismo da platimo. / Hteli bismo da platimo. / Želeli bismo da platimo. / Voleli bismo da platimo. / Platili bismo.|*Mi bismo* in writing, even if everyone around you says *mi bi*.
+t|2|Would you help me? (polite)|Da li biste mi pomogli? / Biste li mi pomogli?
+t|2|She would come, but she is sick.|Došla bi, ali je bolesna. / Ona bi došla, ali je bolesna.
+t|2|I would never say that. (you, a man)|Nikad to ne bih rekao. / Nikada to ne bih rekao. / Ja to nikad ne bih rekao. / Ne bih to nikad rekao. / Nikad ne bih to rekao.
+t|3|What would you do in my place? (to a male friend)|Šta bi ti uradio na mom mestu? / Šta bi uradio na mom mestu? / Šta bi ti radio na mom mestu? / Šta bi radio na mom mestu?
+t|2|I would like to ask you something. (polite; you, a man)|Hteo bih nešto da vas pitam. / Hteo bih da vas pitam nešto. / Želeo bih da vas pitam nešto. / Želeo bih nešto da vas pitam. / Voleo bih da vas pitam nešto. / Hteo bih da vas nešto pitam. / Želeo bih da vas nešto pitam.
+write|Write a polite email to a hotel. Five requests, all in the conditional.
+speak|Order a full dinner without one imperative.|Ja bih ribu, a ona bi salatu. Da li biste nam doneli još hleba?|I'd have the fish, and she'd have the salad. Would you bring us some more bread?
+life|Swap one "hoću" for "hteo bih" or "ja bih" at a till or in a café.
+gen|conditional
+
+@ 58|conditional-2|B1|Stvarni i nestvarni uslovi: ako, da, kad bi|Real and unreal conditions
+can|I can say if it rains, if I had, and if I were you.
+field|šta bi bilo
+words|ako kad biti imati znati reći doći zakasniti šansa sreća
+dia|fork|Can it still happen?|yes:ako + present: Ako dođe...|no:da / kad bi: Da je došao...
+card|Three ifs|Real: *Ako dođeš, idemo.* Dreaming about now: *Da imam pare, kupio bih kuću*, or *Kad bih imao pare...*. Too late: *Da sam znao, došao bih.*
+ex|Ako padne kiša, ostajemo kod kuće.|If it rains, we're staying home.
+ex|Da imam vremena, došao bih.|If I had time, I would come.
+card|Da does the pretending|*Da* plus the present means "if it were so, but it isn't": *Da sam na tvom mestu...* *Da* plus the past means "if it had been": *Da si me pitao, rekao bih ti.* The second half always has *bih, bi*.
+dia|cols|now, not true:Da znam...;Kad bih znao...|then, not true:Da sam znao...
+ex|Da sam znao, ne bih pitao.|Had I known, I wouldn't have asked.
+card|A trap for English ears|Never put *bih* after *ako* for "if I were": not "ako bih imao". Use *da imam* or *kad bih imao*. *Ako* is for things that may really happen.
+ex|Kad bih mogao, ostao bih.|If I could, I'd stay.
+text|Da je ostao|If he had stayed
+>|Vuk i Jelena šetaju posle večere.|Vuk and Jelena are walking after dinner.
+>Jelena|Da se tvoji nisu odselili, išli bismo u istu školu.|If your parents hadn't moved away, we'd have gone to the same school.
+>Vuk|Da se nisu odselili, ne bih te ni primetio.|If they hadn't moved, I wouldn't even have noticed you.
+>Jelena|Molim?|Excuse me?
+>Vuk|Imao sam sedam godina. Primećivao sam samo sladoled.|I was seven. I only noticed ice cream.
+>Jelena|A kad bi mogao da biraš? Ovde ili tamo?|And if you could choose? Here or there?
+>Vuk|Ako dobijemo školu, ovde.|If we get the school, here.
+>Jelena|A ako ne dobijemo?|And if we don't get it?
+>Vuk|Onda opet ovde. Samo bez krova.|Then here again. Just without a roof.
+q|Gde bi Vuk živeo?|Where would Vuk live?|Ovde.|Tamo.|Nigde.
+t|1|If it rains, we are staying home.|Ako padne kiša, ostajemo kod kuće. / Ako bude padala kiša, ostajemo kod kuće. / Ako pada kiša, ostajemo kod kuće. / Ako padne kiša, ostaćemo kod kuće.
+t|2|If I had time, I would come. (you, a man; but you don't)|Da imam vremena, došao bih. / Kad bih imao vremena, došao bih. / Došao bih da imam vremena. / Kada bih imao vremena, došao bih.|It is not true now, so *da imam*, not *ako imam*.
+t|3|If I had known, I would have come. (you, a man)|Da sam znao, došao bih. / Došao bih da sam znao.
+t|2|If you see her, tell her that I called. (to a friend; you, a man)|Ako je vidiš, reci joj da sam zvao. / Ako je vidiš, kaži joj da sam zvao.
+t|3|If I were in your place, I wouldn't say anything. (to a friend; you, a man)|Da sam na tvom mestu, ne bih rekao ništa. / Da sam na tvom mestu, ne bih ništa rekao. / Da sam na tvom mestu, ništa ne bih rekao.
+t|3|If they had not been late, we would have caught the train.|Da nisu kasnili, stigli bismo na voz. / Da nisu zakasnili, stigli bismo na voz. / Da nisu kasnili, uhvatili bismo voz. / Da nisu zakasnili, uhvatili bismo voz.
+write|Write five things that would be different if your family had never moved, or had moved.
+speak|You win a million. What would you do first, second, third?|Prvo bih platio dugove. Onda bih kupio kuću. Da ostane nešto, putovao bih.|First I'd pay my debts. Then I'd buy a house. If something were left, I'd travel.
+life|Ask someone: Šta bi radio da ne moraš da radiš?
+gen|if
+
+@ 59|da-clauses|B1|Da + prezent ili infinitiv|Da-clauses and the infinitive
+can|I can say I want to, I want you to, and in order to.
+field|namere
+words|da hteti početi prestati nastaviti pokušati odlučiti zaboraviti obećati uspeti
+dia|slots|Hoću:-:I want|da idem:-:me|Hoću:-:I want|da ideš:-:you
+card|Da carries the person|*Hoću da idem* has two verbs and one person. *Hoću da ideš* has two people. English needs "you to". Serbian just changes the ending. That's why *da* beats the infinitive in Belgrade.
+ex|Hoću da ideš sa mnom.|I want you to come with me.
+card|When the infinitive lives|Same person in both halves? Then either works: *moram ići* or *moram da idem*. Infinitive only: as a subject, *Pušiti je štetno*, and in the glued future, *ići ću*.
+dia|cols|same person:želim da spavam;želim spavati|two people:želim da spavaš
+ex|Počeo je da pada sneg.|It started to snow.
+card|So that, in order to|*Došao sam da te vidim. Govori glasnije da te čujemo.* Same little word, meaning purpose. After *početi, prestati, nastaviti* only an imperfective verb can follow: *počeo sam da učim*, never "da naučim".
+ex|Prestani da vičeš!|Stop shouting!
+text|Plan|The plan
+>Stefan|Hoću da me svi slušate. Imamo dva problema.|I want you all to listen to me. We have two problems.
+>Stefan|Prvo: treba da dokažemo da je škola bila njihova.|First: we need to prove that the school was theirs.
+>Vuk|A drugo?|And second?
+>Stefan|Drugo: treba da nateram Miru i Radovana da potpišu.|Second: I need to get Mira and Radovan to sign.
+>Mira|Ja sam odlučila da potpišem čim sam ušla u nju.|I decided to sign as soon as I walked into it.
+>Jelena|A Radovan? On se boji da leti.|And Radovan? He's afraid to fly.
+>Milan|Pustite mene da ga zovem. Počeću da plačem i doći će.|Let me call him. I'll start crying and he'll come.
+>Mira|Tata, prestani da manipulišeš ljudima.|Dad, stop manipulating people.
+>Milan|Dobro. Samo ću malo da kašljem.|All right. I'll just cough a little.
+q|Čega se Radovan boji?|What is Radovan afraid of?|Boji se da leti.|Boji se Milana.|Boji se suda.
+t|2|I want you to come with me. (to a friend)|Hoću da ideš sa mnom. / Želim da ideš sa mnom. / Hoću da dođeš sa mnom. / Želim da dođeš sa mnom. / Hoću da pođeš sa mnom.|Two people, so the second verb changes: *ideš*.
+t|1|It started to snow.|Počeo je da pada sneg. / Sneg je počeo da pada.
+t|2|Stop shouting! (to a friend)|Prestani da vičeš!
+t|2|I came to see you. (you, a man, to a friend)|Došao sam da te vidim.
+t|2|She decided to stay.|Odlučila je da ostane. / Ona je odlučila da ostane.
+t|3|They want us to pay for everything.|Hoće da mi platimo sve. / Žele da mi platimo sve. / Hoće da mi sve platimo. / Žele da mi sve platimo. / Oni hoće da mi sve platimo. / Hoće da platimo sve.
+t|2|I forgot to call him. (you, a man)|Zaboravio sam da ga zovem. / Zaboravio sam da ga pozovem. / Zaboravio sam da mu se javim.
+write|Write what your parents wanted you to do, what you wanted, and who won.
+speak|Persuade a friend to start learning a language with you.|Hoću da počnemo zajedno. Ne moraš da budeš dobar, samo da ne prestaneš.|I want us to start together. You don't have to be good, just don't stop.
+life|Make one request with "Hoću da" plus another person's verb.
+gen|da-pres
+
+@ 60|indirect|B1|Neupravni govor|Reported speech
+can|I can tell people what others said, asked and ordered.
+field|prepričavanje
+words|reći pitati odgovoriti tvrditi obećati zamoliti zašto vest objasniti poruka
+dia|slots|Rekla je:-:she said|da:-:that|dolazi:-:is coming, same tense
+card|No tense shift|English moves back: "She said she was coming". Serbian keeps the original tense: *Rekla je da dolazi.* Whatever tense she used, you use. Only the person changes.
+ex|Rekao je da nema vremena.|He said he had no time.
+ex|Rekla je da će doći.|She said she would come.
+card|Three kinds of message|Statements: *da*. Yes-no questions: *da li* or *li*: *Pitala me je da li radim.* Orders: *da* plus present: *Rekao mi je da sačekam.* Question words simply stay: *Pitao je gde živim.*
+dia|cols|statement:Rekao je da radi|question:Pitao je da li radim|order:Rekao mi je da radim
+ex|Pitala me je gde živim.|She asked me where I live.
+card|Ask or ask for|*Pitati nekoga* is to ask a question: *pitao sam ga*. *Tražiti* or *moliti* is to ask for something: *Tražio je pare. Zamolio me je da mu pomognem.*
+ex|Zamolio me je da mu pomognem.|He asked me to help him.
+text|Šta je rekao Radovan|What Radovan said
+>Milan|Zvao sam ga. Rekao je da ne dolazi.|I called him. He said he isn't coming.
+>Mira|Jesi li ga pitao zašto?|Did you ask him why?
+>Milan|Rekao je da nema šta da obuče.|He said he has nothing to wear.
+>Mira|I šta si mu odgovorio?|And what did you answer?
+>Milan|Da ni Dušan nije imao, pa je ipak svaki dan dolazio.|That Dušan didn't either, and still came every day.
+>Mira|A on?|And he?
+>Milan|Pitao me je da li pas još ujeda. Rekao sam mu da je to drugi pas.|He asked me whether the dog still bites. I told him it's a different dog.
+>Milan|Onda je ćutao, pa je pitao kad ide autobus.|Then he was quiet, and then he asked when the bus leaves.
+q|Zašto je Radovan prvo rekao da ne dolazi?|Why did Radovan first say he wasn't coming?|Nema šta da obuče.|Nema novca.|Boji se Milana.
+t|1|He said that he had no time.|Rekao je da nema vremena. / On je rekao da nema vremena.|Serbian keeps the tense he used: *nema*, not *nije imao*.
+t|2|She said that she would come.|Rekla je da će doći. / Ona je rekla da će doći. / Rekla je da će da dođe.
+t|2|They asked me where I live. (you, a man)|Pitali su me gde živim. / Oni su me pitali gde živim.
+t|2|She asked me whether I speak Serbian.|Pitala me je da li govorim srpski. / Pitala me je govorim li srpski. / Pitala me je da li pričam srpski.
+t|3|The doctor told me to drink more water.|Lekar mi je rekao da pijem više vode. / Doktor mi je rekao da pijem više vode. / Lekar mi je rekao da pijem više vodu. / Rekao mi je lekar da pijem više vode.
+t|3|He asked me to wait for him.|Zamolio me je da ga sačekam. / Zamolio me je da ga čekam. / Zamolio me je da ga pričekam.|A request, not a question, so *zamoliti*.
+t|2|I explained to them that it wasn't my fault. (you, a man)|Objasnio sam im da nije moja krivica. / Objasnio sam im da to nije moja krivica. / Objasnio sam im da nisam ja kriv. / Objasnio sam im da nisam kriv.
+write|Retell a phone call you had this week, sentence by sentence.
+speak|Pass on a message: what the boss said, asked and ordered.|Rekao je da kasni, pitao je ko je došao i zamolio nas da počnemo bez njega.|He said he's late, asked who had come and asked us to start without him.
+life|Retell one piece of family news to someone else using "rekla je da".
+gen|reported
+
+@ 61|aspect-modals|B1|Vid uz modalne glagole i imperativ|Aspect after modals and in commands
+can|I can hear the difference between moraš učiti and moraš naučiti.
+field|obaveze i zabrane
+words|morati učiti naučiti otvarati otvoriti zaboraviti zaboravljati brinuti ostaviti dirati
+dia|fork|Do you care about the result?|yes:perfective: Moraš da naučiš.|no:imperfective: Moraš da učiš.
+card|Process or result after must|*Moram da učim*: there is work ahead. *Moram da naučim*: I need to know it by the end. *Hoću da čitam* is an evening plan. *Hoću da pročitam ovo* has a finish line.
+ex|Moram da naučim ove reči.|I have to learn these words.
+card|Don't flips the aspect|Positive order, one time: dot. *Otvori! Kupi! Reci!* Negative order: line. *Ne otvaraj! Ne kupuj! Ne govori!* *Nemoj da otvaraš.* The dot with *nemoj* is a warning about an accident: *Nemoj da zaboraviš! Nemoj da padneš!*
+dia|cols|do it:Otvori!;Kupi!;Uzmi!|don't:Ne otvaraj!;Ne kupuj!;Ne uzimaj!
+ex|Nemoj da zaboraviš ključ!|Don't forget the key!
+card|Can and can't|*Ne mogu da nađem ključ* is no result, so the dot. *Ne mogu da spavam* is the state, so the line. *Ne mogu da gledam* means it is unbearable.
+ex|Ne mogu da nađem telefon.|I can't find my phone.
+text|Pravila za sud|Rules for court
+>Stefan|Sutra je sud. Morate da naučite tri pravila.|Tomorrow is court. You have to learn three rules.
+>Stefan|Prvo: ne pričajte dok vas ne pitaju.|First: don't talk until they ask you.
+>Stefan|Drugo: nemojte da se smejete. Treće: nemojte da zakasnite!|Second: don't laugh. Third: don't be late!
+>Milan|Smem li da povedem psa?|May I bring the dog?
+>Stefan|Ne smete da vodite psa na sud!|You may not bring a dog to court!
+>Milan|On ume da ćuti. Mira ne ume.|He knows how to be quiet. Mira doesn't.
+>Mira|Tata, nemoj da počinješ.|Dad, don't start.
+>Stefan|Morate da se dogovorite do jutra. Molim vas.|You have to come to an agreement by morning. Please.
+q|Koga Milan želi da povede?|Who does Milan want to bring?|Psa.|Miru.|Radovana.
+t|2|I have to learn these words by tomorrow.|Moram da naučim ove reči do sutra. / Do sutra moram da naučim ove reči.|By tomorrow they must be in your head: a result, so *naučiti*.
+t|2|Don't open the window! (to a friend)|Ne otvaraj prozor! / Nemoj da otvaraš prozor! / Nemoj otvarati prozor!
+t|2|Don't forget the key! (to a friend)|Nemoj da zaboraviš ključ! / Ne zaboravi ključ! / Nemoj zaboraviti ključ!|A slip, not a choice, so here the dot stays.
+t|2|I can't find my phone.|Ne mogu da nađem telefon. / Ne mogu da nađem svoj telefon. / Ne mogu naći telefon.
+t|2|I can't sleep.|Ne mogu da spavam. / Ne mogu spavati.
+t|3|You should read more, but you don't have to read everything. (to a friend)|Treba da čitaš više, ali ne moraš da pročitaš sve. / Treba više da čitaš, ali ne moraš sve da pročitaš. / Treba da čitaš više, ali ne moraš sve da pročitaš.
+t|2|Take this, but don't take that! (to a friend)|Uzmi ovo, ali ne uzimaj ono! / Uzmi ovo, ali nemoj da uzimaš ono! / Uzmi ovo, ali ne uzimaj to! / Uzmi ovo, ali nemoj ono! / Uzmi ovo, ali nemoj da uzimaš to!
+write|Write the rules of your home for a dog, a guest and a teenager.
+speak|Give a nervous friend advice before an exam.|Moraš da spavaš. Nemoj da učiš celu noć i nemoj da zaboraviš olovku.|You have to sleep. Don't study all night and don't forget a pen.
+life|Notice every "nemoj" you hear or say today and which twin follows it.
+gen|imperative-neg aspect
+
+@ 62|aspect-clauses|B1|Vid u zavisnim rečenicama|Aspect in subordinate clauses
+can|I can order events: after, before, while, until, as soon as.
+field|redosled
+words|kad dok čim nakon pošto stići završiti čekati jesti pojesti
+dia|time|dok je jeo:line:while he was eating|kad je pojeo:point:when he had finished|izašao je:point:he left
+card|Same moment or one after the other|*Dok sam jeo, zvonio je telefon*: overlapping, so the line. *Kad sam pojeo, izašao sam*: one after the other, so the dot. The aspect alone tells the order.
+ex|Dok sam čekao, čitao sam novine.|While I was waiting, I read the paper.
+card|Until|*Dok* plus line is "while": *dok čekam*. *Dok ne* plus dot is "until": *dok ne dođeš*. That *ne* does not negate anything: *Čekaću dok ne dođeš* means I'll wait until you come.
+dia|cols|while:dok jedem;dok radiš|until:dok ne pojedem;dok ne završiš
+ex|Čekaj ovde dok se ne vratim.|Wait here until I come back.
+card|After and before|*Pošto* and *nakon što* plus dot: *Pošto smo večerali, izašli smo.* *Pre nego što* plus dot: *Pre nego što odeš, zatvori prozor.* *Čim* is "as soon as", nearly always the dot.
+ex|Pre nego što odeš, zatvori prozor.|Before you leave, close the window.
+text|Sudnica|The courtroom
+>|Dok je sudija čitao, svi su ćutali. I pas je ćutao, ispred vrata.|While the judge was reading, everyone was silent. The dog too, outside the door.
+>|Pre nego što je stigao Radovan, stvari nisu išle dobro.|Before Radovan arrived, things weren't going well.
+>|Kad je ušao, bio je mokar i nosio je staru torbu.|When he came in, he was wet and carrying an old bag.
+>Radovan|Izvinite što kasnim. Čekao sam autobus dok nije prestala kiša.|Sorry I'm late. I waited for the bus until the rain stopped.
+>|Pošto je seo, izvadio je original ugovora.|After he sat down, he took out the original contract.
+>|Čim ga je video, Goran je prestao da se smeje.|As soon as he saw it, Goran stopped smiling.
+>Sudija|Dok ne pregledam dokument, niko ne ide kući.|Until I examine the document, nobody goes home.
+>|Čekali su dva sata. Milan je zaspao pre nego što su ga pozvali.|They waited two hours. Milan fell asleep before they called him.
+q|Šta je Radovan izvadio iz torbe?|What did Radovan take out of the bag?|Original ugovora.|Knjigu.|Kišobran.
+t|2|While I was waiting, I read. (you, a man)|Dok sam čekao, čitao sam.
+t|2|Wait here until I come back. (to a friend)|Čekaj ovde dok se ne vratim. / Čekaj me ovde dok se ne vratim. / Sačekaj ovde dok se ne vratim. / Čekaj tu dok se ne vratim.|Until is *dok ne* plus the dot. The *ne* is not a real "not".
+t|2|As soon as I finish, I'll call you. (to a friend)|Čim završim, zvaću te. / Čim završim, pozvaću te. / Zvaću te čim završim. / Javiću ti se čim završim. / Čim završim, javiću ti se.
+t|3|Before you leave, turn off the light. (to a friend)|Pre nego što odeš, ugasi svetlo. / Pre nego što izađeš, ugasi svetlo. / Ugasi svetlo pre nego što odeš. / Ugasi svetlo pre nego što izađeš.
+t|3|After we had dinner, we went out.|Pošto smo večerali, izašli smo. / Nakon što smo večerali, izašli smo. / Kad smo večerali, izašli smo. / Izašli smo pošto smo večerali.
+t|3|While he was speaking, everyone was silent, but when he had finished, they started to laugh.|Dok je govorio, svi su ćutali, ali kad je završio, počeli su da se smeju. / Dok je govorio, svi su ćutali, a kad je završio, počeli su da se smeju. / Dok je pričao, svi su ćutali, a kad je završio, počeli su da se smeju. / Dok je pričao, svi su ćutali, ali kad je završio, počeli su da se smeju.
+write|Describe your morning using dok, čim, pre nego što, pošto and dok ne, once each.
+speak|Explain step by step how you get ready for a trip.|Pre nego što spakujem torbu, napravim spisak. Čim završim, izgubim spisak.|Before I pack my bag, I make a list. As soon as I finish, I lose the list.
+life|Tell someone "Čekaj dok ne..." once today.
+gen|when-clauses
+
+@ 63|passive|B1|Trpni pridev|The passive participle
+can|I can say that something is written, closed, sold or forbidden.
+field|natpisi i obaveštenja
+words|otvoren zatvoren napisati prodati zabraniti slomiti potpisati završiti zauzet umoran
+dia|flip|Milan:N je otvorio vrata:A|Vrata:N su otvorena
+card|Done to it|Verbs in *-ati* take *-an*: *napisan, prodan, pozvan*. Verbs in *-iti* take *-en*, often with a softened sound: *kupljen, vraćen, plaćen*. A few take *-t*: *otet, uzet, popijen*. It bends like any adjective.
+ex|Prodavnica je zatvorena.|The shop is closed.
+ex|Pismo je napisano.|The letter is written.
+card|Perfective only|Results come from finished actions, so the form is made from the dot: *pročitana knjiga, slomljena čaša*. By whom, if you must, is *od strane* plus genitive, but that's office language. People say it actively.
+dia|cols|verb:napisati;kupiti;zabraniti;uzeti|done:napisan;kupljen;zabranjen;uzet
+ex|Pušenje je zabranjeno.|Smoking is forbidden.
+card|Is closed or was closed|*Zatvoreno je* is the state now. *Bilo je zatvoreno* is then. *Biće zatvoreno* is later. Watch *prodat* and *prodan*, *dat* and *dan*: in Belgrade say *prodat, dat*.
+ex|Sve karte su prodate.|All the tickets are sold.
+text|Presuda|The verdict
+>|Sala je bila puna. Prozori su bili zatvoreni, a vazduh težak.|The hall was full. The windows were closed and the air heavy.
+>Sudija|Dokument je pregledan. Pečat nije falsifikovan.|The document has been examined. The stamp is not forged.
+>Sudija|Zgrada je kupljena i plaćena 1988. godine.|The building was bought and paid for in 1988.
+>Sudija|Upisana je na troje dece. Dvoje živih je prisutno.|It is registered to three children. The two living ones are present.
+>Goran|A naš ugovor? Potpisan je prošle nedelje!|And our contract? It was signed last week!
+>Sudija|Potpisan je sa čovekom koji nije vlasnik. Poništen je.|It was signed with a man who is not the owner. It is annulled.
+>|Mira je sedela kao zaleđena. Radovan je plakao.|Mira sat as if frozen. Radovan was crying.
+>Milan|Da li je gotovo? Je li pas pušten?|Is it over? Has the dog been let in?
+q|Kakav je pečat?|What about the stamp?|Pravi je.|Falsifikovan je.|Izgubljen je.
+t|1|The shop is closed.|Prodavnica je zatvorena. / Radnja je zatvorena.
+t|2|Smoking is forbidden.|Pušenje je zabranjeno. / Zabranjeno je pušenje. / Zabranjeno je pušiti.
+t|2|All the tickets are sold.|Sve karte su prodate. / Sve su karte prodate. / Karte su sve prodate.
+t|2|The glass is broken.|Čaša je slomljena. / Čaša je razbijena.
+t|3|The letter was written a long time ago, but it was never sent.|Pismo je napisano davno, ali nikad nije poslato. / Pismo je davno napisano, ali nikad nije poslato. / Pismo je napisano davno, ali nikada nije poslato. / Pismo je bilo napisano davno, ali nikad nije poslato. / Pismo je davno napisano, ali nikada nije poslato.
+t|2|Is this seat taken?|Je li ovo mesto zauzeto? / Da li je ovo mesto zauzeto? / Je l' ovo mesto zauzeto? / Je li zauzeto ovo mesto?|The thing is neuter, *mesto*, so *zauzeto*.
+t|2|The house was built in the last century.|Kuća je izgrađena u prošlom veku. / Kuća je sagrađena u prošlom veku. / Kuća je izgrađena prošlog veka. / Kuća je sagrađena prošlog veka.
+write|Write six signs for a strange museum: what is forbidden, closed, reserved, sold.
+speak|Describe your room after a party, using only what has been done to things.|Prozor je otvoren, čaša je razbijena, sve je pojedeno, a niko nije kriv.|The window is open, a glass is broken, everything has been eaten, and nobody is to blame.
+life|Find three signs around you and translate them with -no or -to.
+gen|passive
+
+@ 64|passive-se|B1|Pasiv sa se|The se-passive
+can|I can say things get done without saying who does them.
+field|uputstva i običaji
+words|govoriti praviti kuvati jesti prodavati čuti videti tražiti lako obično
+dia|flip|Ljudi:N prave rakiju:A|Rakija:N se pravi od šljiva
+card|It makes itself|*Rakija se pravi od šljiva. Ovde se govori srpski. Stan se izdaje.* The thing becomes the subject and the verb agrees: *Karte se kupuju unapred*. This is the everyday passive. The *-n* form gives results, *se* gives processes and rules.
+ex|Rakija se pravi od šljiva.|Rakija is made from plums.
+ex|Karte se kupuju ovde.|Tickets are bought here.
+card|Which passive?|*Kuća se gradi*: it is being built. *Kuća je sagrađena*: it stands. Line and dot again.
+dia|time|kuća se gradi:line:is being built|kuća je sagrađena:point:has been built
+ex|Most se gradi već tri godine.|The bridge has been under construction for three years.
+card|I feel like|A lovely Serbian trick: dative plus *se* means "I feel like": *Spava mi se. Jede mi se. Ne radi mi se. Ide mi se na more.* The verb is third person, you are the one it happens to.
+ex|Spava mi se.|I'm sleepy.
+text|Kako se pravi rakija|How rakija is made
+>Milan|Rakija se ne pije pre nego što se zasluži.|Rakija isn't drunk before it's earned.
+>|Prvo se beru šljive. Beru se rukama i ne žuri se.|First the plums are picked. They're picked by hand and there's no rushing.
+>|Šljive se stavljaju u bure i čeka se tri nedelje.|The plums are put into a barrel and you wait three weeks.
+>Radovan|U Nemačkoj se to kupuje u prodavnici.|In Germany you buy that in a shop.
+>Milan|U Nemačkoj se svašta radi.|All sorts of things are done in Germany.
+>|Onda se kuva u kazanu. Peva se, jede se i priča se cele noći.|Then it's distilled in a still. There's singing, eating and talking all night.
+>Vuk|Meni se spava.|I'm sleepy.
+>Milan|Dok se kuva rakija, ne spava se.|While rakija is being made, nobody sleeps.
+q|Od čega se pravi rakija?|What is rakija made from?|Od šljiva.|Od krompira.|Od meda.
+t|1|Serbian is spoken here.|Ovde se govori srpski. / Ovde se priča srpski. / Srpski se govori ovde.
+t|2|How is that done?|Kako se to radi?
+t|2|Tickets are sold at the entrance.|Karte se prodaju na ulazu. / Na ulazu se prodaju karte.|Several tickets, plural verb: *prodaju se*.
+t|2|I'm sleepy.|Spava mi se. / Meni se spava. / Pospan sam. / Pospana sam.
+t|3|I don't feel like working today.|Danas mi se ne radi. / Ne radi mi se danas.
+t|2|The bridge has been under construction for three years.|Most se gradi već tri godine. / Most se gradi tri godine. / Već tri godine se gradi most. / Most se već tri godine gradi.
+write|Explain how one dish or drink from your family is made. No "ja" and no imperatives.
+speak|Say what you feel like doing and what you don't.|Jede mi se nešto slatko, a ne kuva mi se.|I feel like something sweet, and I don't feel like cooking.
+life|Next time you are tired, say "Spava mi se" instead of "umoran sam".
+gen|se
+
+@ 65|verbal-adverb-1|B1|Glagolski prilog sadašnji: radeći|Doing: the present verbal adverb
+can|I can say while doing and by doing in one word.
+field|dve stvari odjednom
+words|raditi učiti gledati slušati sedeti hodati ćutati plakati čitati smejati
+dia|chain|rade-|ći
+card|Take they, add ći|From the "they" form: *rade, radeći; čitaju, čitajući; idu, idući*. It means "while doing" or "by doing". It never bends, and only imperfective verbs have it.
+ex|Učim jezik slušajući muziku.|I learn the language by listening to music.
+card|Same person, please|Both actions must belong to the same person: *Hodajući ulicom, video sam ga* means I was walking. For two different people use *dok*: *Dok je hodao, video sam ga.*
+dia|fork|Same person does both?|yes:hodajući, video sam...|no:dok je on hodao, ja...
+ex|Sedela je ćuteći.|She sat in silence.
+card|Mostly for writing|In speech *dok* wins. On paper *-ći* sounds neat. A few live as plain adjectives, and those do bend: *sledeći, budući, tekuća voda*.
+ex|Idući kući, sreo sam komšiju.|Going home, I met a neighbour.
+text|Pismo Jeleni|A letter to Jelena
+>|Vuk je otputovao na nedelju dana. Piše joj sedeći na aerodromu.|Vuk has gone away for a week. He's writing to her while sitting at the airport.
+>Vuk|„Draga Jelena, pišem ti gledajući avione i misleći na planinu.|"Dear Jelena, I'm writing to you while watching the planes and thinking of the mountain.
+>Vuk|Učim srpski slušajući ljude oko sebe.|I'm learning Serbian by listening to the people around me.
+>Vuk|Jedan čovek priča telefonom vičući, kao da avion ne postoji.|One man is talking on the phone, shouting, as if the plane didn't exist.
+>Vuk|Jedna žena plače smejući se. Ne znam da li odlazi ili dolazi.|One woman is crying and laughing. I don't know whether she's leaving or arriving.
+>Vuk|Ranije sam odlazio ne okrećući se. Sada se okrećem.“|I used to leave without turning around. Now I turn around."
+>|Jelena je pročitala pismo stojeći, a onda je sela.|Jelena read the letter standing up, and then she sat down.
+q|Gde Vuk piše pismo?|Where is Vuk writing the letter?|Na aerodromu.|U vozu.|Na planini.
+t|2|I am learning Serbian by listening to music.|Učim srpski slušajući muziku. / Slušajući muziku učim srpski.
+t|2|She answered laughing.|Odgovorila je smejući se. / Ona je odgovorila smejući se.
+t|2|Going home, I met a neighbour. (you, a man)|Idući kući, sreo sam komšiju. / Idući kući sreo sam komšiju. / Idući kući, sreo sam komšinicu.
+t|2|He sat there without saying a word.|Sedeo je ne govoreći ni reč. / Sedeo je tamo ne govoreći ni reč. / Sedeo je tu ne govoreći ni reč.
+t|3|He learned the language by living with his grandmother.|Naučio je jezik živeći s bakom. / Naučio je jezik živeći sa bakom. / Živeći s bakom, naučio je jezik. / Živeći sa bakom, naučio je jezik.
+t|3|While she was speaking, I was looking out of the window. (you, a man)|Dok je ona govorila, ja sam gledao kroz prozor. / Dok je govorila, gledao sam kroz prozor. / Dok je pričala, gledao sam kroz prozor. / Dok je ona pričala, ja sam gledao kroz prozor.|Two different people, so *-ći* is impossible. Use *dok*.
+write|Describe a scene in a park in eight sentences, half of them with -ći.
+speak|Say how you learn best.|Najbolje učim pričajući i praveći greške.|I learn best by talking and making mistakes.
+life|Learn something today "slušajući", even if only one song.
+gen|vadv
+
+@ 66|verbal-adverb-2|B1|Glagolski prilog prošli: završivši|Having done: the past verbal adverb
+can|I can recognise and write završivši, došavši, rekavši.
+field|pisana priča
+words|završiti doći reći videti ostaviti pročitati uzeti sesti vratiti ustati
+dia|chain|završi-|vši
+card|Having done|From perfective verbs: past form without *-o*, plus *-vši*: *završio, završivši; rekao, rekavši; došao, došavši*. It means "having done", and that always came first.
+ex|Završivši posao, otišao je kući.|Having finished work, he went home.
+card|Where you meet it|Books, news, reports, serious letters. In talk say *kad je završio* or *pošto je završio*. Recognise it always, write it sometimes, say it almost never.
+dia|scale|kad je došao:talk|pošto je došao:neutral|došavši:book
+ex|Videvši ga, zaplakala je.|Seeing him, she burst into tears.
+card|The pair|*Radeći* is during. *Uradivši* is after. Line and dot, one last time. Same rule: both actions belong to the same person.
+dia|time|čitajući:line:while reading|pročitavši:point:having read
+ex|Ne rekavši ništa, izašao je.|Without saying anything, he went out.
+text|Povratak|The return
+>|Sletevši u Beograd, Vuk nije otišao u hotel.|Having landed in Belgrade, Vuk did not go to a hotel.
+>|Uzevši taksi, rekao je samo ime ulice.|Having taken a taxi, he said only the name of the street.
+>|Stigavši pred zgradu, video je svetlo na trećem spratu.|Arriving in front of the building, he saw a light on the third floor.
+>|Popevši se uz stepenice, zastao je pred vratima.|Having climbed the stairs, he paused at the door.
+>|Čuvši korake, Jelena je otvorila pre nego što je pokucao.|Hearing footsteps, Jelena opened before he knocked.
+>Jelena|Okrenuo si se.|You turned around.
+>Vuk|Okrenuo sam se i vratio.|I turned around and came back.
+>|Zatvorivši vrata, prestali su da pišu pisma.|Closing the door, they stopped writing letters.
+q|Gde je Vuk otišao s aerodroma?|Where did Vuk go from the airport?|Kod Jelene.|U hotel.|Kod bake.
+t|2|Having finished work, he went home.|Završivši posao, otišao je kući. / Završivši posao, on je otišao kući.
+t|2|Seeing the dog, the cat ran away.|Videvši psa, mačka je pobegla. / Ugledavši psa, mačka je pobegla. / Videvši psa, mačka je pobegla.
+t|3|Having read the letter, she sat down and was silent.|Pročitavši pismo, sela je i ćutala. / Pročitavši pismo, sela je i zaćutala.
+t|2|Without saying anything, he left.|Ne rekavši ništa, otišao je. / Otišao je ne rekavši ništa. / Ne rekavši ništa, izašao je.
+t|3|When he came home, he realised that he had no key. (as you would say it aloud)|Kad je došao kući, shvatio je da nema ključ. / Kada je došao kući, shvatio je da nema ključ. / Kad je stigao kući, shvatio je da nema ključ. / Kad je došao kući, shvatio je da nema ključa.|Aloud nobody says *došavši*. Use *kad je došao*.
+t|2|Having returned from Serbia, he started to learn.|Vrativši se iz Srbije, počeo je da uči.
+write|Write a half-page detective scene. Use three -vši forms and one -ći form.
+speak|Tell the same scene as if to a friend, with no -vši at all.|Kad je ušao, video je otvoren prozor. Odmah mu je bilo jasno.|When he came in, he saw an open window. It was immediately clear to him.
+life|Find one -vši word in a Serbian news article.
+gen|vadv
+
+@ 67|collective|B1|Zbirne i množinske imenice; neodređene zamenice|Collective and plural-only nouns
+can|I can handle deca, braća, lišće, vrata, pantalone, neko and niko.
+field|odeća i porodica
+words|braća deca lišće vrata pantalone makaze naočare neko niko nešto
+dia|cols|looks singular, means many:deca;braća;gospoda;lišće|looks plural, means one:vrata;pantalone;makaze;naočare
+card|Many in disguise|*Deca, braća, gospoda* bend like a feminine singular but take a plural verb: *Deca su došla. Vidim decu. Igram se s decom.* Leaves and stones too: *lišće, kamenje, grožđe*, with a singular verb: *lišće pada*.
+ex|Moja braća žive u Kanadi.|My brothers live in Canada.
+ex|Lišće pada.|The leaves are falling.
+card|One thing, plural word|*Vrata su otvorena. Ove pantalone su nove. Gde su mi naočare?* To count them use *jedne, dvoje, troje*: *dvoje pantalona, jedna vrata, troje makaza*.
+ex|Gde su moje naočare?|Where are my glasses?
+card|Some, any, no|*Neko, nešto, neki* for some. *Niko, ništa, nijedan* for none, with a negative verb. *Iko, išta, ikad* for any, in questions and doubts. Prepositions split the *ni-* words: *ni s kim, ni o čemu, ni za koga*.
+dia|cols|some:neko;nešto;negde|none:niko;ništa;nigde|any:iko;išta;igde
+ex|Ne pričam ni s kim.|I'm not talking to anyone.
+text|Prvi dan|The first day
+>|Prve jeseni deca su opet došla u školu. Bilo ih je troje.|That first autumn, children came to the school again. There were three of them.
+>|Vrata su bila obojena, a lišće je pokrilo dvorište.|The door had been painted, and leaves covered the yard.
+>Radovan|Nekad smo i mi bili troje.|We were once three, too.
+>Dete|Čiko, da li je neko živeo ovde?|Mister, did anyone live here?
+>Radovan|Niko. Ali svi smo spavali kad je padao sneg.|No one. But we all slept here when it snowed.
+>Dete|A je l' imao neko telefon?|And did anyone have a phone?
+>Radovan|Niko nije imao ništa. Imali smo makaze i jedne naočare za sve.|Nobody had anything. We had scissors and one pair of glasses for everyone.
+>|Dete ga je pogledalo kao da dolazi s Marsa.|The child looked at him as if he came from Mars.
+q|Koliko dece je došlo prvi dan?|How many children came on the first day?|Troje.|Desetoro.|Niko.
+t|2|The children are sleeping.|Deca spavaju.
+t|2|My brothers live in Canada.|Moja braća žive u Kanadi. / Braća mi žive u Kanadi.|*Braća* looks feminine singular (*moja braća*) but the verb is plural.
+t|1|Where are my glasses?|Gde su moje naočare? / Gde su mi naočare?
+t|2|I bought two pairs of trousers. (you, a man)|Kupio sam dvoje pantalona. / Kupio sam dva para pantalona.
+t|3|I didn't talk to anyone about anything. (you, a man)|Nisam ni s kim pričao ni o čemu. / Ni s kim nisam pričao ni o čemu. / Nisam ni s kim razgovarao ni o čemu. / Nisam pričao ni s kim ni o čemu. / Nisam razgovarao ni s kim ni o čemu.|The preposition cuts *nikim* and *ničemu* in half: *ni s kim, ni o čemu*.
+t|2|Is anyone here?|Ima li koga ovde? / Je li neko ovde? / Ima li nekog ovde? / Ima li ikoga ovde? / Da li je neko ovde? / Ima li koga?
+t|2|The door is open and nobody is home.|Vrata su otvorena i nikog nema kod kuće. / Vrata su otvorena, a nikog nema kod kuće. / Vrata su otvorena, a niko nije kod kuće. / Vrata su otvorena i niko nije kod kuće. / Vrata su otvorena, a nikoga nema kod kuće. / Vrata su otvorena i nikoga nema kod kuće.
+write|Describe an abandoned house: doors, scissors, leaves, nobody, nothing.
+speak|Describe your brothers, sisters and all the children in the family.|Braća su mi stariji. Deca su glasna. Niko nikog ne sluša.|My brothers are older. The kids are loud. Nobody listens to anyone.
+life|Look for your glasses or keys out loud: Gde su mi naočare?
+gen|collective neg-pron
+
+@ 68|diminutives|B1|Umanjenice i uvećanice|Diminutives and augmentatives
+can|I can make things small, sweet, big or ugly.
+field|osećanja u rečima
+words|kućica kafica sunašce mačkica gradić kućerina ljudina psić klupica bakica
+dia|scale|kućica:tiny, cute|kuća:house|kućerina:huge, ugly
+card|Small and dear|*-ić* and *-čić* for masculine, *-ica* for feminine, *-ce* for neuter: *gradić, kućica, selce, sunašce*. In Serbian it is not about size. *Kafica* is a coffee with affection, *samo minutić* is a plea.
+ex|Hoćemo na kaficu?|Shall we go for a little coffee?
+card|Big and rough|*-ina, -čina, -etina*: *kućerina, ručerda, knjižurina*. Often an insult, but *ljudina* is a compliment: a great guy. Tone decides.
+dia|cols|sweet:kafica;kućica;mačkica|rough:kućerina;ručerda;glavurda|praise:ljudina;momčina
+ex|On je ljudina.|He's a great guy.
+card|Names too|*Jelena, Jeca; Milan, Mića; Milica, Mica; Dragan, Gagi*. And family: *baka, bakica; brat, brale, bata*. Do not use them with a clerk. Do use them with your aunt.
+ex|Imaju malu kućicu na moru.|They have a little house by the sea.
+text|Bakica i Garov|Granny and Garov
+>|Baka je prvi put posle pedeset godina došla na Taru.|For the first time in fifty years, Grandma came to Tara.
+>Milan|Bakice{Vs}, samo polako. Evo stepenica, evo klupice{Gs}.|Easy, granny. Here's a step, here's a little bench.
+>Baka|Koja bakica? Starija sam od tebe dve godine, a ne dvesta.|What granny? I'm two years older than you, not two hundred.
+>|Garov je bio psina od pedeset kila, ali pred bakom je postao psić.|Garov was a fifty-kilo beast, but in front of Grandma he turned into a puppy.
+>Baka|Lepotice{Vs} moja{Vs}. Ko te hrani{=hraniti}? Ovaj matori{Ns}?|My beauty. Who feeds you? This old man?
+>|Milan je skuvao kaficu, a baka je sela{=sesti} za Dušanov stočić.|Milan made a little coffee, and Grandma sat down at Dušan's little table.
+>Baka|Mali je. Ja sam ga zamišljala velikog.|It's small. I had imagined it big.
+>Milan|I on je tebe zamišljao svakog dana.|And he imagined you every day.
+q|Kakav je Garov pred bakom?|How does Garov behave in front of Grandma?|Kao mali pas.|Kao vuk.|Kao dete.
+t|1|Shall we go for a little coffee?|Hoćemo na kaficu? / Hoćemo li na kaficu? / Idemo na kaficu?
+t|2|They have a little house by the sea.|Imaju kućicu na moru. / Oni imaju kućicu na moru. / Imaju malu kućicu na moru. / Imaju kućicu pored mora. / Imaju kuću na moru.
+t|2|He is a great guy. (one word for it)|On je ljudina. / Ljudina je.
+t|2|Just a little minute, please.|Samo minutić, molim vas. / Samo minutić, molim. / Samo minutić, molim te. / Samo trenutak, molim vas. / Samo malo, molim vas.
+t|2|The kitten is sleeping on my book.|Mačkica spava na mojoj knjizi. / Mače spava na mojoj knjizi. / Mačka spava na mojoj knjizi.
+t|3|In that little town everyone knows everyone.|U tom gradiću svako svakog zna. / U tom gradiću svi se znaju. / U tom gradiću svako zna svakoga. / U tom gradiću se svi znaju. / U tom gradiću svako zna svakog.
+write|Write a sentimental letter to a pet, then an insulting one to a printer.
+speak|Describe your home first as a cosy nest, then as a ruin.|Imam kućicu s bašticom. Imam kućerinu bez krova.|I have a little house with a little garden. I have a monster of a house without a roof.
+life|Invite someone "na kaficu".
+gen|dimin
+
+@ 69|word-order|B1|Red reči i naglašavanje|Word order and emphasis
+can|I can move words to change what matters, without breaking anything.
+field|naglašavanje
+words|biti ja ti ovaj baš samo čak ipak upravo niko
+dia|cols|neutral:Marko je kupio auto|who?:Auto je kupio Marko|what?:Marko je auto kupio
+card|New goes last|The endings hold the roles, so order is free to carry news. Known things come first, the news comes last. *Marko je kupio auto* answers "what did he buy?" *Auto je kupio Marko* answers "who bought it?"
+ex|Auto je kupio Marko.|It was Marko who bought the car.
+card|Pronouns appear for contrast|The verb already says who. *Idem* is "I'm going". *Ja idem* is "I'm the one going". Saying *ja* in every sentence sounds self-important. Long forms do the same: *Mene je zvao*, "it was me he called".
+dia|scale|Zvao me je:neutral|Zvao je mene:me, not you|Mene je zvao:me of all people
+ex|Ja ću platiti.|I'll pay, not you.
+card|Spotlights|*Baš* is "exactly" or "really", *čak* "even", *samo* "only", *upravo* "just now", *ipak* "after all". They stand right before the word they light up: *baš on, samo danas, čak i ja*.
+ex|Baš tebe tražim.|You're exactly who I'm looking for.
+text|Ko je kriv|Who is to blame
+>Petar|Ko je pojeo tortu? Tortu je pojeo neko od vas.|Who ate the cake? Somebody here ate the cake.
+>Jelena|Ja nisam. Ja sam jela samo sladoled.|It wasn't me. I only had ice cream.
+>Mira|Čak ni ja nisam, a ja sam je pravila.|Not even I did, and I made it.
+>Petar|Znači, Vuk.|So, Vuk.
+>Vuk|Mene uvek krivite! Tortu je video i pas.|You always blame me! The dog saw the cake too.
+>Petar|Pas je bio napolju.|The dog was outside.
+>Milan|Sad je napolju. Tada je bio baš pored torte.|He's outside now. Back then he was right next to the cake.
+>|Svi su pogledali Garova. Garov je pogledao Vuka.|Everyone looked at Garov. Garov looked at Vuk.
+q|Ko je bio pored torte?|Who was next to the cake?|Garov.|Mira.|Petar.
+t|2|It was Marko who bought the car. (start with the car)|Auto je kupio Marko. / Kola je kupio Marko.|The news goes last, so *Marko* closes the sentence.
+t|2|I will pay! (not you; you are fighting over the bill)|Ja ću platiti! / Ja ću da platim! / Ja plaćam!
+t|2|You are exactly who I'm looking for. (to a friend)|Baš tebe tražim. / Tebe baš tražim. / Upravo tebe tražim.
+t|2|Not even he knows.|Ni on ne zna. / Čak ni on ne zna.
+t|3|It's me he called, not you. (to a friend)|Mene je zvao, a ne tebe. / Zvao je mene, a ne tebe. / Mene je zvao, ne tebe. / Zvao je mene, ne tebe.|Contrast needs the long forms, *mene* and *tebe*.
+t|2|I have only one question.|Imam samo jedno pitanje.
+write|Take the sentence "Ana je juče dala Marku knjigu". Write it six ways, and say what question each one answers.
+speak|Tell the same story twice: first with the focus on who did it, then on what was done.|Prozor je razbio Marko. Marko je razbio prozor.|It was Marko who broke the window. Marko broke the window.
+life|Drop "ja" from your messages today unless you mean "me, not someone else".
+gen|order
+
+@ 70|phone-work|B1|Telefon i posao|Phone calls and the workplace
+can|I can call an office, leave a message and survive a meeting.
+field|posao
+words|poziv sastanak poruka firma šef kolega rok plata iskustvo poslati
+dia|chain|Dobar dan|ovde...|da li je tu...|možete li da mu prenesete...|prijatno
+card|Phone formulas|*Dobar dan, ovde Vuk. Mogu li da dobijem gospođu Ilić{?}? Trenutak, molim. Nije tu. Mogu li da ostavim poruku? Javiću se kasnije. Prijatno.* You never say "ja sam Vuk" on the phone. You say *ovde Vuk*.
+ex|Mogu li da ostavim poruku?|Can I leave a message?
+card|At work|*Imati sastanak, poslati ponudu, ispoštovati rok, dati otkaz, dobiti otkaz, uzeti slobodan dan, raditi od kuće.* Learn these as blocks. The verb is half of the meaning.
+dia|cols|you leave:dati otkaz|they fire you:dobiti otkaz|time off:uzeti slobodan dan
+ex|Sastanak je pomeren za sredu.|The meeting has been moved to Wednesday.
+card|Titles and distance|*Gospodine Iliću, gospođo Ilić, kolega, koleginice, direktore*. Start with *vi*. Whoever is older or higher offers *ti*: *Možemo da pređemo na ti.* Women's surnames do not bend; men's do.
+ex|Možemo li da pređemo na ti{?}?|Can we switch to first names?
+text|Poziv iz firme|A call from a company
+>Sekretarica|Dobar dan, ovde Ivana, firma „Most“. Da li je to gospodin Vuk?|Good afternoon, this is Ivana from the company "Most". Is that Mr. Vuk?
+>Vuk|Jeste, izvolite.|It is, go ahead.
+>Sekretarica|Zovem zbog konkursa. Da li biste mogli da dođete na razgovor?|I'm calling about the job opening. Could you come for an interview?
+>Vuk|Mogao bih. Kog dana?|I could. What day?
+>Sekretarica|U sredu u deset. Ponesite radnu biografiju.|On Wednesday at ten. Bring your CV.
+>Vuk|Hvala. Izvinite, na kom spratu?|Thank you. Sorry, on which floor?
+>Sekretarica|Na četvrtom. Lift ne radi.|The fourth. The lift doesn't work.
+>Vuk|Naravno da ne radi.|Of course it doesn't.
+q|Kad je razgovor?|When is the interview?|U sredu u deset.|U četvrtak.|Sutra u četiri.
+t|1|Good afternoon, this is Marko. Can I speak to Mrs Ilić? (on the phone)|Dobar dan, ovde Marko. Mogu li da dobijem gospođu Ilić{?}? / Dobar dan, ovde Marko. Mogu li da razgovaram s gospođom Ilić{?}? / Dobar dan, ovde Marko. Mogu li da razgovaram sa gospođom Ilić{?}? / Dobar dan, ovde Marko. Da li mogu da dobijem gospođu Ilić{?}?
+t|1|Can I leave a message?|Mogu li da ostavim poruku? / Mogu li ostaviti poruku? / Da li mogu da ostavim poruku?
+t|2|The meeting has been moved to Wednesday.|Sastanak je pomeren za sredu. / Sastanak je pomeren na sredu.
+t|2|I will send you the offer by Friday. (polite)|Poslaću vam ponudu do petka. / Do petka ću vam poslati ponudu.
+t|3|She quit because the boss never listened to her.|Dala je otkaz jer je šef nikad nije slušao. / Dala je otkaz zato što je šef nikad nije slušao. / Dala je otkaz jer je šef nikada nije slušao. / Dala je otkaz jer šef nju nikad nije slušao.|*Dati otkaz* is to quit, *dobiti otkaz* is to be fired.
+t|2|I have five years of experience.|Imam pet godina iskustva. / Imam pet godina radnog iskustva.
+t|2|Could you repeat that, please? (polite)|Možete li to da ponovite, molim vas? / Da li biste mogli da ponovite, molim vas? / Možete li da ponovite, molim vas? / Da li biste to mogli da ponovite, molim vas? / Da li možete da ponovite, molim vas?
+write|Write a message to your boss: you are ill, who covers for you, when you return.
+speak|Leave a thirty-second voicemail for an office.|Dobar dan, ovde Marko. Zovem zbog stana. Molim vas, javite mi se posle pet.|Good afternoon, this is Marko. I'm calling about the flat. Please call me back after five.
+life|Make one real or pretend phone call in Serbian, standing up.
+gen|formulas-work
+
+@ 71|office|B1|Šalter i papiri|Offices and bureaucracy
+can|I can get a document from a Serbian counter.
+field|birokratija
+words|dokument potvrda pasoš zahtev šalter taksa izvod prijava adresa rok
+dia|chain|zahtev|taksa|izvod|pečat|čekanje
+card|What you need|*Izvod iz matične knjige rođenih* is a birth certificate, *uverenje o državljanstvu* proof of citizenship, *lična karta* the ID, *prijava boravka* registration of residence. *Podneti zahtev* is to file a request, *platiti taksu* to pay the fee.
+ex|Treba mi izvod iz matične knjige rođenih.|I need a birth certificate.
+card|Which form is this?|Office Serbian loves nouns: *radi podnošenja zahteva* simply means "to file a request". Unpack it: *podnošenje* comes from *podneti*. *Radi* and *zbog* both take genitive.
+dia|cols|office:radi podnošenja zahteva;usled bolesti|human:da podnesem zahtev;jer sam bolestan
+ex|Gde se podnosi zahtev?|Where do you file the request?
+card|Survival phrases|*Ko je poslednji?* when you join the line. *Šta mi još treba? Koliko dugo se čeka? Da li može preko reda?* And, with a smile: *Možete li da mi pomognete, prvi put sam ovde.*
+ex|Ko je poslednji?|Who is last in line?
+text|Potvrda o potvrdi|A certificate of the certificate
+>Vuk|Dobar dan. Treba mi potvrda da živim ovde.|Good afternoon. I need a certificate that I live here.
+>Službenica|Za to vam treba prijava boravka.|For that you need a registration of residence.
+>Vuk|A za prijavu?|And for the registration?
+>Službenica|Potvrda da živite ovde.|A certificate that you live here.
+>|Vuk je pogledao u plafon. Onda je izvadio kutiju kolača.|Vuk looked at the ceiling. Then he took out a box of pastries.
+>Vuk|Ovo je baka pravila. Prvi put sam ovde i ništa ne razumem.|My grandmother made these. It's my first time here and I don't understand anything.
+>Službenica|Sedite, sinko. Popunite ovo, a ja ću da nađem pečat.|Sit down, son. Fill this in, and I'll find the stamp.
+>|Za dvadeset minuta imao je četiri dokumenta i jedan recept.|In twenty minutes he had four documents and one recipe.
+q|Šta je Vuk doneo službenici?|What did Vuk bring the clerk?|Kolače.|Cveće.|Rakiju.
+t|1|Who is last in line?|Ko je poslednji? / Ko je poslednji u redu?
+t|2|I need a birth certificate.|Treba mi izvod iz matične knjige rođenih. / Potreban mi je izvod iz matične knjige rođenih. / Treba mi izvod iz matične knjige rođenih.
+t|2|Where do I pay the fee?|Gde se plaća taksa? / Gde plaćam taksu? / Gde da platim taksu? / Gde mogu da platim taksu?
+t|2|What else do I need?|Šta mi još treba? / Šta još treba? / Šta mi je još potrebno?
+t|2|I submitted the request two weeks ago. (you, a man)|Podneo sam zahtev pre dve nedelje. / Pre dve nedelje sam podneo zahtev. / Predao sam zahtev pre dve nedelje. / Zahtev sam podneo pre dve nedelje.
+t|3|They told me that my passport would be ready in ten days.|Rekli su mi da će pasoš biti gotov za deset dana. / Rekli su mi da će mi pasoš biti gotov za deset dana. / Rekli su mi da će moj pasoš biti gotov za deset dana.|Serbian keeps the original future: *da će biti*. And *za deset dana* is "in ten days".
+write|Write a request (zahtev) for a document: who you are, what you need, why.
+speak|Explain at a counter that you are missing one paper and ask what to do.|Nemam uverenje, ali imam pasoš. Može li tako ili moram ponovo da dolazim?|I don't have the certificate, but I have a passport. Is that all right or do I have to come again?
+life|Ask family where the old documents are: izvodi, pasoši, diplome.
+gen|formulas-office
+
+@ 72|doctor|B1|Kod lekara|At the doctor
+can|I can describe symptoms, understand instructions and buy medicine.
+field|zdravlje
+words|bol temperatura lekar recept lek kašljati alergija pritisak pregled apoteka
+dia|people|Ja:boli me...|Lekar:od kada?|Apoteka:na recept
+card|Saying what is wrong|*Boli me stomak. Imam temperaturu. Kašljem već nedelju dana. Muka mi je. Vrti mi se u glavi. Alergičan sam na penicilin.* The body part does the hurting, you are its victim in accusative.
+ex|Boli me grlo i imam temperaturu.|My throat hurts and I have a fever.
+card|What the doctor says|*Od kada vas boli? Udahnite. Ne dišite. Svucite se do pojasa. Pijte lek tri puta dnevno, posle jela. Dođite na kontrolu za deset dana.* All imperative and all *vi*.
+dia|cols|when:tri puta dnevno;pre jela;na osam sati|what:tablete;kapi;sirup;mast
+ex|Pijte ovaj lek tri puta dnevno.|Take this medicine three times a day.
+card|You drink medicine|In Serbian you *drink* pills: *pijem lekove, popio sam tabletu*. The *recept* is a prescription here and a recipe in the kitchen. *Hitna pomoć* is the ambulance: 194.
+ex|Da li je ovaj lek na recept?|Is this medicine by prescription?
+text|Milanovo srce|Milan's heart
+>Lekarka|Šta vas muči, gospodine?|What's troubling you, sir?
+>Milan|Ništa. Ćerka me je dovela.|Nothing. My daughter brought me.
+>Mira|Boli ga u grudima već mesec dana, a krije.|His chest has been hurting for a month, and he hides it.
+>Lekarka|Od kada tačno?|Since when exactly?
+>Milan|Od kad se ona vratila. Ranije me ništa nije bolelo.|Since she came back. Before that nothing hurt.
+>Lekarka|Udahnite. Ne dišite. Dobro. Pritisak vam je visok.|Breathe in. Hold your breath. Good. Your blood pressure is high.
+>Lekarka|Pićete ove tablete jednom dnevno, ujutru. I ništa{?} rakija{Ns}.|You'll take these pills once a day, in the morning. And no rakija.
+>Milan|Ni za praznike?|Not even on holidays?
+>Lekarka|Jednu, malu, za praznike.|One, small, on holidays.
+>Milan|Doktorka, kod nas je svaki dan nečija slava.|Doctor, where I live it's someone's slava every day.
+q|Koliko puta dnevno Milan pije tablete?|How many times a day does Milan take the pills?|Jednom.|Dvaput.|Triput.
+t|1|My throat hurts and I have a fever.|Boli me grlo i imam temperaturu. / Grlo me boli i imam temperaturu.
+t|2|I have been coughing for a week.|Kašljem već nedelju dana. / Kašljem nedelju dana. / Već nedelju dana kašljem. / Kašljem već sedam dana.|It is still going on, so the present tense: *kašljem*.
+t|2|I am allergic to penicillin. (you, a man)|Alergičan sam na penicilin. / Ja sam alergičan na penicilin.
+t|2|Take these pills twice a day, after meals. (polite)|Pijte ove tablete dva puta dnevno, posle jela. / Pijte ove tablete dvaput dnevno, posle jela. / Uzimajte ove tablete dva puta dnevno, posle jela. / Uzimajte ove tablete dvaput dnevno, posle jela.
+t|2|Is this medicine by prescription?|Da li je ovaj lek na recept? / Je li ovaj lek na recept? / Ide li ovaj lek na recept?
+t|3|My back has hurt since I fell off the chair. (you, a man)|Bole me leđa od kad sam pao sa stolice. / Bole me leđa otkad sam pao sa stolice. / Leđa me bole otkad sam pao sa stolice. / Bole me leđa otkako sam pao sa stolice.
+t|2|I feel better, thank you.|Osećam se bolje, hvala. / Bolje mi je, hvala. / Bolje sam, hvala. / Bolje se osećam, hvala.
+write|Write an email to a doctor: what hurts, since when, what you have taken.
+speak|Explain three symptoms to a pharmacist and ask what they recommend.|Dobar dan, boli me grlo i kašljem. Šta mi preporučujete, bez recepta?|Hello, my throat hurts and I'm coughing. What do you recommend, without a prescription?
+life|Learn the Serbian name of any medicine you or your family takes.
+gen|boleti formulas-doctor
